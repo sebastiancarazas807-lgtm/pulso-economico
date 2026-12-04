@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T18:35:14.130998-05:00",
+ "generado": "2026-12-04T07:50:03.264230-05:00",
  "saludo": "Sebastián, tus noticias del día son…",
  "secciones": [
   {
@@ -7,179 +7,179 @@
    "titulo": "🇵🇪 Economía del Perú",
    "noticias": [
     {
-     "titulo": "Terrenos industriales en el norte: precios llegan hasta US$ 600 por m², ¿en qué zonas?",
-     "enlace": "https://gestion.pe/economia/empresas/trujillo-piura-y-chiclayo-disparan-precios-en-terrenos-industriales-noticia/",
-     "resumen": "",
-     "fecha": "2026-12-03T23:30:00+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "PCM felicita a Carlos Arias Lazarte por su designación como presidente del Poder Judicial",
-     "enlace": "https://andina.pe/agencia/noticia-pcm-felicita-a-carlos-arias-lazarte-su-designacion-como-presidente-del-poder-judicial-1102492.aspx",
-     "resumen": "La Presidencia del Consejo de Ministros saludó la elección del juez supremo titular Carlos Arias Lazarte en el cargo de presidente del Poder Judicial para el periodo 2027-2028, así como a las nuevas autoridades elegidas en ese poder del Estado.",
-     "fecha": "2026-12-03T18:29:08-05:00",
+     "titulo": "Fiebre y sarpullido: conoce las diferencias entre el dengue y el sarampión",
+     "enlace": "https://andina.pe/agencia/noticia-fiebre-y-sarpullido-conoce-las-diferencias-entre-dengue-y-sarampion-1102556.aspx",
+     "resumen": "En noviembre del 2026, el Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC) reportó 132,850 casos de dengue en el país, entre confirmados y probables. En ese mismo periodo, la Diresa del Callao informó de 3086 casos confirmados de sarampión a nivel naci",
+     "fecha": "2026-12-04T07:49:45-05:00",
      "medio": "Andina"
     },
     {
-     "titulo": "Ministro Elmer Cuba cuestiona ampliar el retiro de la CTS por el fenómeno de El Niño",
-     "enlace": "https://elcomercio.pe/economia/elmer-cuba-cuestiona-ampliar-el-retiro-de-la-cts-por-el-nino-noticia/",
-     "resumen": "Elmer Cuba cuestionó ampliar el retiro de la CTS por El Niño y reiteró su oposición a un noveno retiro de las AFP. ¿Hasta cuándo se puede retirar la CTS?",
-     "fecha": "2026-12-03T23:28:31+00:00",
+     "titulo": "Fondo de Seguro de Depósitos ahora cubre tus ahorros hasta por S/ 125,100",
+     "enlace": "https://andina.pe/agencia/noticia-fondo-seguro-depositos-ahora-cubre-tus-ahorros-hasta-s-125100-1102554.aspx",
+     "resumen": "La Superintendencia de Banca, Seguros y AFP (SBS) subió a 125,100 soles el monto máximo de cobertura del Fondo de Seguro de Depósitos (FSD), que rige en el sistema financiero, correspondiente al trimestre de diciembre del 2026 a febrero del 2027.",
+     "fecha": "2026-12-04T07:48:20-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Fenómeno El Niño en Áncash: lluvias intensas afectan casas, escuela y un puente en Carhuaz",
+     "enlace": "https://andina.pe/agencia/noticia-fenomeno-nino-ancash-lluvias-intensas-afectan-casas-escuela-y-un-puente-carhuaz-1102557.aspx",
+     "resumen": "Las lluvias intensas ocasionaron daños en viviendas e infraestructura pública en el distrito de Marcará, provincia de Carhuaz, en la sierra de Áncash. En esta región del país ya se registran 1,203 emergencias por lluvias y peligros asociados en lo que va del presente año.",
+     "fecha": "2026-12-04T07:42:08-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "OCDE eleva proyección de crecimiento de la economía peruana de 2.9% a 3.1% para este año",
+     "enlace": "https://andina.pe/agencia/noticia-ocde-eleva-proyeccion-crecimiento-de-economia-peruana-29-a-31-para-este-ano-1102555.aspx",
+     "resumen": "La Organización para la Cooperación y el Desarrollo Económicos (OCDE) elevó en dos décimas la proyección de crecimiento del producto interior bruto (PIB) de Perú para el presente año, de 2.9% a 3.1%, y la mantuvo en 2.9 % para el 2027, debido a la sólida inversión privada y a los",
+     "fecha": "2026-12-04T07:27:18-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Perú: aprueban protocolo para proteger a los turistas ante desastres naturales",
+     "enlace": "https://andina.pe/agencia/noticia-peru-aprueban-protocolo-para-proteger-a-los-turistas-ante-desastres-naturales-1102553.aspx",
+     "resumen": "El Ministerio de Comercio Exterior y Turismo (Mincetur) aprobó un protocolo de actuación para proteger y defender a los turistas nacionales y extranjeros frente a desastres asociados a peligros de origen natural, mediante el cual se busca fortalecer la coordinación entre las inst",
+     "fecha": "2026-12-04T07:17:26-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "700 extranjeros intervenidos en operativo de control migratorio en Lima Metropolitana",
+     "enlace": "https://andina.pe/agencia/noticia-700-extranjeros-intervenidos-operativo-control-migratorio-lima-metropolitana-1102552.aspx",
+     "resumen": "Más de 700 ciudadanos extranjeros fueron intervenidos en un operativo de verificación y fiscalización migratoria ejecutado en diversos puntos de Lima Metropolitana por agentes de la Superintendencia Nacional de Migraciones y la Policía Nacional del Perú.",
+     "fecha": "2026-12-04T07:08:25-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "JEE Lima Centro entrega hoy credencial a Jeanette Alonzo como alcaldesa de Lima",
+     "enlace": "https://andina.pe/agencia/noticia-jee-lima-centro-entrega-hoy-credencial-a-jeanette-alonzo-como-alcaldesa-lima-1102393.aspx",
+     "resumen": "El Jurado Electoral Especial (JEE) Lima Centro 1 realizará hoy, viernes 4 de diciembre, la ceremonia de entrega de la credencial como alcaldesa de la Municipalidad Provincial de Lima 2027-2030 a Jeanette Evangelina Alonzo Contreras en en el Colegio de Abogados de Lima.",
+     "fecha": "2026-12-04T07:06:22-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Destino Perú",
+     "enlace": "https://elcomercio.pe/economia/opinion/destino-peru-por-estuardo-ortiz-opinion-jetsmart-noticia/",
+     "resumen": "“En 2027, Lima será sede de los Juegos Panamericanos y Parapanamericanos, y la región continuará ampliando su flota”, opina Estuardo Ortiz, CEO y Fundador de JetSmart Airlines.",
+     "fecha": "2026-12-04T12:00:00+00:00",
      "medio": "El Comercio"
     },
     {
-     "titulo": "Construcción del centro de salud de Quiñota en Cusco alcanza 78.64 % de avance",
-     "enlace": "https://andina.pe/agencia/noticia-construccion-del-centro-salud-quinota-cusco-alcanza-7864-avance-1102499.aspx",
-     "resumen": "El Centro de Salud de Quiñota, ubicado en la provincia de Chumbivilcas, región Cusco, registra un avance físico de 78,64 % al cierre de octubre. El Programa Nacional de Inversiones en Salud (Pronis), del Ministerio de Salud (Minsa), continúa con la ejecución de los trabajos, como",
-     "fecha": "2026-12-03T18:27:44-05:00",
+     "titulo": "Precio del dólar en Perú: cotización en compra y venta del viernes 4 de diciembre",
+     "enlace": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-2026-a-cuanto-esta-el-dolar-este-viernes-4-de-diciembre-tipo-de-cambio-segun-el-bcrp-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/",
+     "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 4 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+     "fecha": "2026-12-04T12:00:00+00:00",
+     "medio": "El Comercio"
+    },
+    {
+     "titulo": "Ingenieros de la UNI desarrollan tecnología de realidad mixta para rehabilitación física",
+     "enlace": "https://andina.pe/agencia/noticia-ingenieros-de-uni-desarrollan-tecnologia-realidad-mixta-para-rehabilitacion-fisica-1102451.aspx",
+     "resumen": "Ingenieros egresados de la Universidad Nacional de Ingeniería (UNI) desarrollaron FISIORACULUS, una herramienta de realidad mixta que busca apoyar la rehabilitación de la marcha en adultos mayores, personas con Parkinson y pacientes que han sufrido un accidente cerebrovascular (A",
+     "fecha": "2026-12-04T07:00:00-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "“Perú Nebraska”, 15 años después",
+     "enlace": "https://elcomercio.pe/economia/opinion/peru-nebraska-15-anos-despues-por-flavio-pantigoso-opinion-zavalita-brand-building-noticia/",
+     "resumen": "“El Perú no necesita otra campaña. Necesita volver a tener algo que decir. Lo otro, sabemos hacerlo”, escribe Flavio Pantigoso, fundador y Chief Creative Officer de Zavalita Brand Building.",
+     "fecha": "2026-12-04T11:58:00+00:00",
+     "medio": "El Comercio"
+    },
+    {
+     "titulo": "JEE Cusco entrega credenciales a gobernadora Verónika Mendoza para el periodo 2027 - 2030",
+     "enlace": "https://andina.pe/agencia/noticia-jee-cusco-entrega-credenciales-a-gobernadora-veronika-mendoza-para-periodo-2027-2030-1102551.aspx",
+     "resumen": "El Jurado Electoral Especial (JEE) de Cusco entregó las credenciales a la flamante gobernadora de la región Cusco Verónika Fanny Mendoza Frisch, al vicegobernador al ciudadano Álvaro Campana Ocampo y a los 22 consejeros regionales para el periodo 2027-2030.",
+     "fecha": "2026-12-04T06:52:54-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Dólar, cotización HOY en Perú: ¿cuál es el tipo de cambio este viernes 4 de diciembre de 2026?",
+     "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVmhCUHJxZ2ZFeHVQcXNXV3B1Zy1QYWlfTGEydUlYMHZhRXczN2RWWkw4ZHRWdHdQVlkxeGNpZlhJZWx4SmlqY3I5M2VPbTBSMTVTWUhIYzhHcmFrUUwzVWR1Wm1jQ0doUjRYUmtRZzV0akRrcjR6ZVB1bEpIVFJTZUFYek1tVlpDMU1XMTIzczV4cWFHMlBLbFdDUTdaUk16ZEVIS2xSMHBabFhvLVFkYWxqM0U4bEU0SHUtQVREMEtCMjVSSmgyLUxRNVNhZjFVM1dabmJCN2QyLWN5aWNndVlyWU5kMWR6bWk1a0c5RmxHVmNtcXM1S2dxYzUtMWIyWC1FRE9LU3VpQ2VNaWZzWEZzc082RVBHWDRKclc1eVp0QWZnYkJLTDI1U3k?oc=5",
+     "resumen": "Dólar, cotización HOY en Perú: ¿cuál es el tipo de cambio este viernes 4 de diciembre de 2026? Diario Expreso",
+     "fecha": "2026-12-04T11:51:12+00:00",
+     "medio": "Diario Expreso"
+    },
+    {
+     "titulo": "Estas son las normas legales más importantes del viernes 4 de diciembre de 2026",
+     "enlace": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-viernes-4-diciembre-2026-1102548.aspx",
+     "resumen": "El boletín Normas Legales del Diario Oficial El Peruano difunde una serie de dispositivos de interés público y de impacto para la marcha del país. Conoce a continuación cuáles son las normas legales más relevantes de hoy.",
+     "fecha": "2026-12-04T06:47:33-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Presidenta Fujimori asistirá a ceremonia por el XXXVIII Aniversario de la Policía Nacional",
+     "enlace": "https://andina.pe/agencia/noticia-presidenta-fujimori-asistira-a-ceremonia-por-xxxviii-aniversario-de-policia-nacional-1102550.aspx",
+     "resumen": "La presidenta de la república, Keiko Fujimori, asistirá hoy a la ceremonia conmemorativa por el XXXVIII Aniversario de la Policía Nacional del Perú (PNP).",
+     "fecha": "2026-12-04T06:42:37-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Vacuna gratis contra el dengue: dónde recibirla, a qué edad y cuánto protege [interactivo]",
+     "enlace": "https://andina.pe/agencia/noticia-vacuna-gratis-contra-dengue-donde-recibirla-a-edad-y-cuanto-protege-interactivo-1098289.aspx",
+     "resumen": "El Ministerio de Salud (Minsa) continúa la campaña de vacunación gratuita contra el dengue en las zonas priorizadas del país, con el fin de reducir las complicaciones y hospitalizaciones por esta enfermedad, que aparece tras la picadura del mosquito Aedes aegypti infectado.",
+     "fecha": "2026-12-04T06:41:27-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Corte de agua del 4 de diciembre afectará a Ate, Lince, SJL y Puente Piedra",
+     "enlace": "https://andina.pe/agencia/noticia-corte-agua-del-4-diciembre-afectara-a-ate-lince-sjl-y-puente-piedra-1101301.aspx",
+     "resumen": "La Empresa de Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) realizará una serie de interrupciones programadas del servicio de agua potable para hoy viernes 4 de diciembre en distintos distritos de Lima, debido principalmente a trabajos de limpieza y desinfección de ",
+     "fecha": "2026-12-04T06:35:22-05:00",
+     "medio": "Andina"
+    },
+    {
+     "titulo": "Ingenieros peruanos de Google DeepMind, Perplexity y Nvidia regresan a Lima para conectar con el talento local",
+     "enlace": "https://elcomercio.pe/economia/peru/ingenieros-peruanos-de-google-deepmind-perplexity-y-nvidia-regresan-a-lima-para-conectar-con-el-talento-local-noticia/",
+     "resumen": "La iniciativa busca generar redes de mentoría, colaboración y oportunidades para el ecosistema tecnológico nacional.",
+     "fecha": "2026-12-04T11:30:00+00:00",
+     "medio": "El Comercio"
+    },
+    {
+     "titulo": "Temblor hoy en Perú, viernes 4 de diciembre: sismo de magnitud 3.6 se registra en Puno",
+     "enlace": "https://andina.pe/agencia/noticia-temblor-hoy-peru-viernes-4-diciembre-sismo-magnitud-36-se-registra-puno-1102549.aspx",
+     "resumen": "Un sismo de magnitud 3.6, con una profundidad de 11 kilómetros, se registró en la madrugada de hoy viernes 4 de diciembre, en la selva de la región Puno, informó el Centro Sismológico Nacional (Censis) del Instituto Geofísico del Perú (IGP).",
+     "fecha": "2026-12-04T06:25:56-05:00",
      "medio": "Andina"
     },
     {
      "titulo": "MEF: Reinfo es un régimen caduco que permite a la minería ilegal seguir operando",
-     "enlace": "https://andina.pe/agencia/noticia-mef-reinfo-es-un-regimen-caduco-permite-a-mineria-ilegal-seguir-operando-1102498.aspx",
-     "resumen": "El ministro de Economía y Finanzas, Elmer Cuba, señaló hoy que el Registro Integral de Formalización Minera (Reinfo) es un sistema caduco que permite a la minería ilegal seguir operando y por ello exhortó al Congreso a respalda la propuesta del Ejecutivo que plantea “una ley supe",
-     "fecha": "2026-12-03T18:23:31-05:00",
-     "medio": "Andina"
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ25VMDNLOFY5cXN2V2xrRmphZlFEQXNKY25TWGdiTmFwVlA1OXNwSGM5QWFIdVpFd25mSWJQX1QtajRQTEIzZ1F4UkE2OE5EZktscFBxa21tZlpQMzRfZjBzY3pqQ2NSQ3N4TXlndFlsVUlGM3dXTTI1eFZwN0ZFamx3TXJVYkk2ZDFRcXV4Tm03blhlcVdVNWk2NjFZVkZSU05GbTRtQk5xZTFfZ1lvUml1ck52U2FIWTZJ?oc=5",
+     "resumen": "MEF: Reinfo es un régimen caduco que permite a la minería ilegal seguir operando Agencia Andina",
+     "fecha": "2026-12-04T11:25:49+00:00",
+     "medio": "Agencia Andina"
     },
     {
-     "titulo": "Nacimientos andinos llenan de espíritu navideño la plaza de armas de Cajamarca",
-     "enlace": "https://andina.pe/agencia/noticia-nacimientos-andinos-llenan-espiritu-navideno-plaza-armas-cajamarca-1102495.aspx",
-     "resumen": "La plaza de armas de Cajamarca luce adornada con nacimientos andinos instalados por instituciones públicas y empresas locales. También destaca un árbol navideño de 18 metros de altura, cuyas luces serán encendidas este jueves, a las 19:00 horas, por el alcalde provincial Eduardo ",
-     "fecha": "2026-12-03T18:21:44-05:00",
-     "medio": "Andina"
-    },
-    {
-     "titulo": "Bono preventivo frente a efectos de El Niño se entregará desde tercera semana diciembre",
-     "enlace": "https://andina.pe/agencia/noticia-bono-preventivo-frente-a-efectos-de-nino-se-entregara-desde-tercera-semana-diciembre-1102497.aspx",
-     "resumen": "El Gobierno entregará un bono preventivo de S/200 por persona mayor de edad en condición de pobreza o pobreza extrema y otro de S/500 por hogar damnificado ante los efectos del fenómeno El Niño, informó la ministra de Desarrollo e Inclusión Social, Maritza Canales. ¿Cuándo y cómo",
-     "fecha": "2026-12-03T18:13:37-05:00",
-     "medio": "Andina"
-    },
-    {
-     "titulo": "André Esteves, Chairman y socio sénior de BTG Pactual: “Ahora, el Perú es aún más estable y abierto a los negocios”",
-     "enlace": "https://elcomercio.pe/economia/dia-1/andre-esteves-chairman-y-socio-senior-de-btg-pactual-ahora-el-peru-es-aun-mas-estable-y-abierto-a-los-negocios-noticia/",
-     "resumen": "“Acabamos de traer US$100 millones al Perú, la primera mayor inversión del nuevo Gobierno, de lo que estamos muy orgullosos”, dice Esteves a Día1. En esta entrevista, nos comparte su balance regional y sus expectativas para nuestro país.",
-     "fecha": "2026-12-03T23:09:22+00:00",
+     "titulo": "AlaCena apunta a duplicar el consumo per cápita de salsas envasadas hacia el 2028, ¿cuál es su estrategia?",
+     "enlace": "https://elcomercio.pe/economia/dia-1/alacena-apuesta-por-la-innovacion-para-sostener-su-crecimiento-a-doble-digito-noticia/",
+     "resumen": "Este año, la marca ha incorporado ocho novedades entre perfiles de sabores y formatos, con propuestas que buscan responder a las nuevas demandas del consumidor.",
+     "fecha": "2026-12-04T11:24:00+00:00",
      "medio": "El Comercio"
     },
     {
-     "titulo": "Gobierno repotenciará medidas para mitigar el impacto del fenómeno El Niño",
-     "enlace": "https://andina.pe/agencia/noticia-gobierno-repotenciara-medidas-para-mitigar-impacto-del-fenomeno-nino-1102496.aspx",
-     "resumen": "El Gobierno está implementando medidas e implementará algunas más para mitigar el impacto del fenómeno El Niño que es mucho más intenso que los eventos ocurridos en los años 1982 y 1997, subrayó el ministro de Desarrollo Agrario y Riego y presidente de la Comisión Nacional de Ges",
-     "fecha": "2026-12-03T18:09:02-05:00",
+     "titulo": "Dengue en el Perú: revisa aquí cuántos casos se han reportado en tu distrito",
+     "enlace": "https://andina.pe/agencia/noticia-dengue-el-peru-revisa-aqui-cuantos-casos-se-han-reportado-tu-distrito-1102474.aspx",
+     "resumen": "El dengue continúa siendo una preocupación de salud pública de primer orden en el Perú debido al incremento de las temperaturas y las intensas lluvias vinculadas al fenómeno El Niño, lo cual ha favorecido la proliferación del zancudo vector en diversas zonas del país, principalme",
+     "fecha": "2026-12-04T06:16:54-05:00",
      "medio": "Andina"
     },
     {
-     "titulo": "Precio del dólar en Perú: cuál fue el tipo de cambio del jueves 3 de diciembre",
-     "enlace": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-jueves-3-de-diciembre-a-cuanto-esta-el-dolar-y-tipo-de-cambio-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia/",
-     "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, jueves 3 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-     "fecha": "2026-12-03T23:06:27+00:00",
-     "medio": "El Comercio"
+     "titulo": "Precio del dólar Perú y tipo de cambio hoy 04 de diciembre del 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHhtQVBaV1VkV3dvcmVHWjM4Y1BaenYxeXdDUGg4WmZLbk05R2NRXzVwOWo4azNVc2FGODRfYlJzYnpBNUNDcHJqdDViQUVVdkx2VVNidjhpUExyYWRBQ09Dbi1hNG9YMTlyTW1zNmI2NHpkMDBXWXkzWmdLNENycDJkTmtDX3RiN0VERE85UVlkOGxwNWUxZDk2QTd1UzRsZlNSaUpzN0hzeWN0Y3pJdUFBbGtNMWs?oc=5",
+     "resumen": "Precio del dólar Perú y tipo de cambio hoy 04 de diciembre del 2026 RPP Noticias",
+     "fecha": "2026-12-04T11:05:39+00:00",
+     "medio": "RPP Noticias"
     },
     {
-     "titulo": "Minem prioriza el SITGAS y evalúa la conveniencia de desarrollar el ducto costero de TGP",
-     "enlace": "https://elcomercio.pe/economia/peru/tgp-el-minem-prioriza-el-sitgas-y-evalua-la-conveniencia-de-desarrollar-el-ducto-costero-de-tgp-noticia/",
-     "resumen": "“Si es viable saldrá adelante, pero si no es viable no sale”, manifestó Guillermo Shinno, ministro de Energía y Minas, sobre la iniciativa de Transportadora de Gas del Perú (TGP).",
-     "fecha": "2026-12-03T23:05:02+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Lemon apunta a expandirse en Perú tras recibir US$ 14.5 millones de emisora de criptomonedas",
-     "enlace": "https://gestion.pe/economia/empresas/lemon-recibe-us-145-millones-de-tether-para-ampliar-sus-operaciones-en-peru-noticia/",
-     "resumen": "El financiamiento comprende una inversión directa de US$ 5 millones y US$ 9.5 millones en incentivos. La billetera digital destinará los recursos a ampliar su oferta de productos financieros y desarrollar su infraestructura tecnológica en el mercado peruano.",
-     "fecha": "2026-12-03T23:03:58+00:00",
+     "titulo": "Autorizan aumento de la cuota del Perú en el FMI: ¿Cuántos millones se aportará ahora?",
+     "enlace": "https://gestion.pe/economia/autorizan-aumento-de-la-cuota-del-peru-en-el-fmi-cuanto-se-aportara-ahora-el-pais-noticia/",
+     "resumen": "Autorizan aumento de la cuota del Perú en el FMI: ¿Cuánto se aportará ahora el país? Propuesta del BCRP para aumentar la cuota del Perú en el FMI ahora deberá ser debatida por el Senado.",
+     "fecha": "2026-12-04T11:00:01+00:00",
      "medio": "Gestión"
     },
     {
-     "titulo": "Bono de S/200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
-     "enlace": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
-     "resumen": "La identificación de los beneficiarios del bono preventivo de S/200 estará a cargo del Estado y no requerirá ningún trámite por parte de los ciudadanos, informó Maritza Canales Martínez, ministra de Desarrollo e Inclusión Social.",
-     "fecha": "2026-12-03T23:00:55+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "ONU: El Niño actual es el más potente jamás observado y podría alargarse hasta mayo",
-     "enlace": "https://andina.pe/agencia/noticia-onu-nino-actual-es-mas-potente-jamas-observado-y-podria-alargarse-hasta-mayo-1102493.aspx",
-     "resumen": "El actual episodio de El Niño, un fenómeno natural que acentúa el calor y altera los patrones climáticos, es el más potente jamás observado y podría alargarse hasta mayo del 2027 tras alcanzar su máximo entre diciembre y enero, advirtió el jueves la ONU.",
-     "fecha": "2026-12-03T17:50:07-05:00",
+     "titulo": "Arequipa celebrará el Día del Wititi este lunes con colorido pasacalle concurso",
+     "enlace": "https://andina.pe/agencia/noticia-arequipa-celebrara-dia-del-wititi-este-lunes-colorido-pasacalle-concurso-1102547.aspx",
+     "resumen": "Este lunes 7 de diciembre, el Centro Histórico de Arequipa se convertirá en el escenario del pasacalle concurso \"Bailemos por el Día Nacional del Wititi\", danza típica del valle de.Colca.",
+     "fecha": "2026-12-04T06:00:00-05:00",
      "medio": "Andina"
-    },
-    {
-     "titulo": "Gobierno anuncia bono preventivo de S/200 por adulto y S/500 por hogar damnificado por El Niño: lo que debe saber",
-     "enlace": "https://elcomercio.pe/economia/gobierno-anuncia-bono-preventivo-de-s200-por-adulto-y-s500-por-hogar-damnificado-por-el-nino-noticia/",
-     "resumen": "El Gobierno anunció un bono preventivo de S/200 por adulto elegible y otro de S/500 por hogar damnificado por El Niño. Conoce los requisitos y cómo se pagarán.",
-     "fecha": "2026-12-03T22:41:38+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "INSN advierte sobre señales tempranas de trastornos neurológicos en niños [video]",
-     "enlace": "https://andina.pe/agencia/noticia-insn-advierte-sobre-senales-tempranas-trastornos-neurologicos-ninos-video-1102432.aspx",
-     "resumen": "La detección temprana de señales físicas y conductuales en los niños constituye un factor determinante para el tratamiento oportuno de afecciones neurológicas de alta complejidad, aseguró el doctor Johnny Montiel Blanco, jefe del Servicio de Neurología Pediátrica del Instituto Na",
-     "fecha": "2026-12-03T17:38:47-05:00",
-     "medio": "Andina"
-    },
-    {
-     "titulo": "🔴🔵 ¡Participa en la #PreguntaExitosa! 🚨📢 Además de entregar el bono económico de 500 soles, ¿qué otras medidas debería adoptar el Gobierno para ayudar a las familias afectadas por el fenómeno El Niño? 📲 Tu comentario saldrá en nuestra programació",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM3ptVGlEejFTUVE0WTI0dURFQkhqOTkyblZiZzktM0VVM2c3S0pVR3FZMkxIT1NhSVZha2dTcHNEME1ZMXNhZDhIMU9PbnJOMjE1aHcyc3E3NkhYaDVvcWI5ZmJOMzVfYUNreUNsRmFBbldUX1BYQnpYWGRLMHQ0UTRWWGtZSHdUQ0Q1OGExa193ZlRJMEhzM29MS1ZfMmItaEU5VkVRVkZPWkhhcXlqYU1QNEV0cTlOUEgyeXlTY01oTDhjYXpOM0l2Mm5rOUdnWDhnLXJOSkg2TU9XZ0NMWG1laklzQjJzVnlfQg?oc=5",
-     "resumen": "🔴🔵 ¡Participa en la #PreguntaExitosa! 🚨📢 Además de entregar el bono económico de 500 soles, ¿qué otras medidas debería adoptar el Gobierno para ayudar a las familias afectadas por el fenómeno El Niño? 📲 Tu comentario saldrá en nuestra programació Facebook",
-     "fecha": "2026-12-03T22:35:59+00:00",
-     "medio": "Facebook"
-    },
-    {
-     "titulo": "Presidenta Fujimori saluda a Carlos Arias por su elección como titular del Poder Judicial",
-     "enlace": "https://andina.pe/agencia/noticia-presidenta-fujimori-saluda-a-carlos-arias-su-eleccion-como-titular-del-poder-judicial-1102491.aspx",
-     "resumen": "La presidenta de la república, Keiko Fujimori, saludó hoy al juez supremo Carlos Arias Lazarte por su elección como titular del Poder Judicial para el periodo 2027-2028.",
-     "fecha": "2026-12-03T17:35:53-05:00",
-     "medio": "Andina"
-    },
-    {
-     "titulo": "Keiko Fujimori anuncia más de S/ 530 millones en bonos para afectados por El Niño",
-     "enlace": "https://gestion.pe/economia/keiko-fujimori-entrega-de-bonos-es-gracias-a-la-fortaleza-macroeconomica-del-peru-noticia/",
-     "resumen": "",
-     "fecha": "2026-12-03T22:35:01+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "Warren Buffett: ¿Qué pasará con Berkshire Hathaway y la fortuna del empresario tras su fallecimiento?",
-     "enlace": "https://elcomercio.pe/economia/que-pasara-con-berkshire-hathaway-y-la-fortuna-de-warren-buffett-tras-su-fallecimiento-noticia/",
-     "resumen": "Greg Abel dirige Berkshire Hathaway y Howard Buffett preside su directorio. Las acciones de Warren Buffett se destinarán a cuatro fundaciones hasta 2034.",
-     "fecha": "2026-12-03T22:30:45+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Suspensión perfecta, tolerancia en horario de ingreso y las otras medidas laborales del Gobierno ante el FEN: ¿Qué opinan los expertos?",
-     "enlace": "https://elcomercio.pe/economia/peru/suspension-perfecta-de-labores-ante-el-fen-que-establece-el-nuevo-decreto-del-gobierno-noticia/",
-     "resumen": "El decreto también establece nuevas obligaciones para los empleadores, como asumir los gastos de alimentación y hospedaje del personal de transporte afectado o los costos de traslado cuando cambie la provincia del centro de labores.",
-     "fecha": "2026-12-03T22:30:25+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Suspensión perfecta de labores ante el FEN: ¿qué establece el nuevo decreto del Gobierno?",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlMyR0JuNVc1ZDl1d244ZDljaWJ2Qi10WmVzaVBLdlFQZl8yZnA2c05id0pMcl9VQXAxMl9NNG5OMXdyQTVRelVQcUMwcjRKU1pjQTN4V1B6T0NVaHhaaDNOWVYwZ0NsRXllaktDTzBKeUtLaXNrYS1jNy1UOUZGa3BtRWtwMHVvMWNQemowTFdTR25wcFFLQ3lkV3gxZ0R1eVA4MEJ3bUg1LW5lNzZvWW5LM2lSdFZDX1RsOFJfSHJOTGxCRW9WYjZSTQ?oc=5",
-     "resumen": "Suspensión perfecta de labores ante el FEN: ¿qué establece el nuevo decreto del Gobierno? El Comercio Perú",
-     "fecha": "2026-12-03T22:30:25+00:00",
-     "medio": "El Comercio Perú"
-    },
-    {
-     "titulo": "Grupo Transmeridian apunta a que la minería represente hasta el 25% de sus servicios",
-     "enlace": "https://elcomercio.pe/economia/grupo-transmeridian-apunta-a-que-la-mineria-represente-hasta-el-25-de-sus-servicios-noticia/",
-     "resumen": "La meta se traza hasta el 2030. Facturación para el cierre del año alcanzaría los S/548 millones.",
-     "fecha": "2026-12-03T22:30:04+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "BBVA: PBI se desacelerará en verano del 2027 por El Niño, ¿cuándo podría recuperarse?",
-     "enlace": "https://gestion.pe/economia/bbva-research-pbi-se-desacelerara-en-verano-del-2027-por-el-nino-cuando-podria-recuperarse-noticia/",
-     "resumen": "El BBVA Research proyecta que la economía peruana alcanzará un crecimiento de 2.9% en 2026 y 2027.",
-     "fecha": "2026-12-03T22:28:37+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "¿Y si Warren Buffett hubiese nacido en el Perú? La reflexión del “Oráculo de Omaha” sobre la riqueza y la vez que mencionó a nuestro país",
-     "enlace": "https://elcomercio.pe/economia/y-si-warren-buffett-hubiese-nacido-en-el-peru-la-reflexion-del-oraculo-de-omaha-sobre-la-riqueza-y-la-vez-que-menciono-a-nuestro-pais-noticia/",
-     "resumen": "El legendario inversionista estadounidense reconoció, durante una charla con estudiantes de MBA de la Universidad de Carolina del Norte en 1996, que la sociedad y el sistema económico tuvieron un papel determinante en su éxito.",
-     "fecha": "2026-12-03T22:22:07+00:00",
-     "medio": "El Comercio"
     }
    ]
   },
@@ -188,179 +188,179 @@
    "titulo": "🌎 Economía internacional",
    "noticias": [
     {
-     "titulo": "Precio de la plata hoy, 4 de diciembre de 2026: Cambia de rumbo y se dispara al alza.",
-     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yVGtoalVHRGQwSTMySVZnTEFMMUE4R3RNUlJGaFlqTk1vV3p1T3dwYjlrX0JxRUx3UkJHVjRtQ0dKUXZ4M3ZfUWMzdUJBTnJVbGFSYWpQdUtXLW96VWlIRkxCOF9wZkpOckNmMEF2ZkhXa2ZlSE15RndB?oc=5",
-     "resumen": "Precio de la plata hoy, 4 de diciembre de 2026: Cambia de rumbo y se dispara al alza. Vietnam.vn",
-     "fecha": "2026-12-03T23:15:49+00:00",
+     "titulo": "Esta es la diferencia entre un fondo indexado y un fondo gestionado activamente",
+     "enlace": "https://elpais.com/economia/branded/ya-sabes-de-inversion/2026-12-04/esta-es-la-diferencia-entre-un-fondo-indexado-y-un-fondo-gestionado-activamente.html",
+     "resumen": "Los fondos indexados y los de gestión activa siguen estrategias distintas para invertir en los mercados. Para elegir entre unos u otros hay que tener en cuenta las comisiones, el riesgo y la rentabilidad que puede obtener el ahorrador. Estas son sus principales diferencias y las ",
+     "fecha": "2026-12-04T11:53:40+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
+     "enlace": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
+     "resumen": "El mercado español contabiliza 52 proyectos y 3.095 viviendas valoradas en su conjunto en más de 5.500 millones de euros",
+     "fecha": "2026-12-04T11:42:02+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Trump revela conversación con Kevin Warsh sobre la economía de EE. UU.",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMENFMWxuSFk5SkhUUVE5VTBod2hVZnBSSl8ySmJWTHRyZ2pucWNhRmhLUENwUDcxbHJ3aG5XN2t2MnZ5MHFoY1RnZUswN0VFQmNqUXMxcm55aVJrcTNkQ3VZaXFTb0RtSHFBTjBoVFRSSi0wZXRHTmxGcmVfWE5Db21PMWQ4RjVEQ1ZNMTNyQURObC1NcEpCRVRZOW1rZlFUR3FRWHZXWnZRMDZ3eFAxbGpfV3ZmWmJoS2tDZ1dPYw?oc=5",
+     "resumen": "Trump revela conversación con Kevin Warsh sobre la economía de EE. UU. IDNFinancials",
+     "fecha": "2026-12-04T11:40:00+00:00",
+     "medio": "IDNFinancials"
+    },
+    {
+     "titulo": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
+     "enlace": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
+     "resumen": "La organización mantiene la previsión de PIB en el 2,6% para 2026 y eleva la inflación una décima, hasta el 3,8%",
+     "fecha": "2026-12-04T10:26:03+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "El presidente Trump revela la evaluación del presidente de la Reserva Federal sobre la economía estadounidense.",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDBFdG5WNld1MDVfdEEtVUt2SmZZWkFFS0ozNV9QUVI3dmhoeW8zcUdRT19uYzJfakNmZ1JnZ09TOVk4RzhZVURwci1DcTFGdHZwdzc1dHdkSUNxMHY1U1YwZkh0UGFOT3RIMC01SlRIMHFrR3ZtTnJ4djJZY0NVbXQ2NlZBNWdlOXJQZktqcDBTOW9j?oc=5",
+     "resumen": "El presidente Trump revela la evaluación del presidente de la Reserva Federal sobre la economía estadounidense. Vietnam.vn",
+     "fecha": "2026-12-04T10:07:26+00:00",
      "medio": "Vietnam.vn"
     },
     {
-     "titulo": "Trump: \"¿Por qué subir las tasas de interés si la economía de EE. UU. va bien?\": presión por recortar los tipos",
-     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCZkY2cjV5S1hTN3VmZDY0allrNnFEazc4SVlMdVJrR0JteDMyUUZiU1lCVmcxVHFRaXlPci1KR01WbmRJZGU1WEF6WHVCUEJyTlBud3F0Y2lmam52N2Y5Uy1B?oc=5",
-     "resumen": "Trump: \"¿Por qué subir las tasas de interés si la economía de EE. UU. va bien?\": presión por recortar los tipos 재경일보",
-     "fecha": "2026-12-03T22:40:00+00:00",
-     "medio": "재경일보"
-    },
-    {
-     "titulo": "Trump afirma que Warsh lo llamó antes de la reunión de la Fed y pide bajar las tasas",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUVmYjRqbUotSkprTEFzSXNhNWVtY25KWkx1cWVkaXZRV1d6emxvUlNlQUlONWhrbzN1aXJwUGpudl9BUTJWUkphSzROdjQyTkZIalU4YllSNmxIaDZCY2lxZnpRUm96WFNISGZ2MDJkY2NYSllDTHlPQzNacGYwa3MwUnhaY1o0RmNPd0pKWWFTTlR2MXhyVFg1T3lXT2tIdVF4VW1oQWc4b0p1YWwySkdMaVFZcFIyTFZFTmRkb19NSDFvNExRLXp3?oc=5",
-     "resumen": "Trump afirma que Warsh lo llamó antes de la reunión de la Fed y pide bajar las tasas DiarioBitcoin",
-     "fecha": "2026-12-03T21:40:33+00:00",
-     "medio": "DiarioBitcoin"
-    },
-    {
-     "titulo": "Trump afirma que habló con el presidente de la Reserva Federal sobre la solidez de economía EEUU",
-     "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nMnBYSnJJMjFLc3dNVDQ0c1dGYkpWQ21CaFoxMFlvb2JJemNqYkRuRVNDaW9NVGFmME05YlR1SWc1aDg4aDMxM1Q1bUluOWlrdDhXSE1pQnZfcTNVY2UxU1RJTmd5RF9RU2Vpb3hKUGdkUHNmQzhlag?oc=5",
-     "resumen": "Trump afirma que habló con el presidente de la Reserva Federal sobre la solidez de economía EEUU TradingView",
-     "fecha": "2026-12-03T21:31:42+00:00",
-     "medio": "TradingView"
-    },
-    {
-     "titulo": "Previa de las NFP: ¿Está la economía estadounidense creando DEMASIADOS empleos?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjVDRDVCYUxldGFmclhRTm5pQ3pQX0lHTjRkbDVFQWpKS1dGbjhvS3FSTmJKQ1VPU1lqVE56VG84NXJQMnRKVmZ3S01zUFRvbVhDM21KT2FDTXctZ1RSVUpJUWNfR25zMjZFMFdfMnlpSVRLZ3BKWnBrVEpZeUNMRndBNEpESjNaajdCbHdUT0Y0cDZxbkRQYXpkR3FXUndaRU55YnE3X19qMnFBMi04Ulo2T09LTVVsekhVaTRUZ2RhNzBNUmVaQdIByAFBVV95cUxQSjVDRDVCYUxldGFmclhRTm5pQ3pQX0lHTjRkbDVFQWpKS1dGbjhvS3FSTmJKQ1VPU1lqVE56VG84NXJQMnRKVmZ3S01zUFRvbVhDM21KT2FDTXctZ1RSVUpJUWNfR25zMjZFMFdfMnlpSVRLZ3BKWnBrVEpZeUNMRndBNEpESjNaajdCbHdUT0Y0cDZxbkRQYXpkR3FXUndaRU55YnE3X19qMnFBMi04Ulo2T09LTVVsekhVaTRUZ2RhNzBNUmVaQQ?oc=5",
-     "resumen": "Previa de las NFP: ¿Está la economía estadounidense creando DEMASIADOS empleos? FOREX.com",
-     "fecha": "2026-12-03T21:18:49+00:00",
-     "medio": "FOREX.com"
-    },
-    {
-     "titulo": "Trump afirma que ha hablado con el presidente de la Reserva Federal, Warsh, sobre la solidez de la economía estadounidense",
-     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Uc19tNzcxd2xRU0k0MGxaeGdVZjNDaTVOZF9ROGl2Vzd1cm1UN3dvWldDZTZMU0g1U3pjcWtfTWVNT2RzX3BuUklETjBiOWM2Zm1CWjJ5Vnk3X3hpOS1aQ0pBamxUb0MzX2otQ01MSzZQZXhKMVdz?oc=5",
-     "resumen": "Trump afirma que ha hablado con el presidente de la Reserva Federal, Warsh, sobre la solidez de la economía estadounidense TradingView",
-     "fecha": "2026-12-03T21:05:30+00:00",
-     "medio": "TradingView"
-    },
-    {
-     "titulo": "Dólar abre al alza en Chile y alcanza los $1.025 ante fortalecimiento de la moneda estadounidense",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWtFOEUxVk1BbUdzOG1zRllEOHlYODhURU9wUmFScTZ1akpKNXA3bXhINVlKVVVxdXdpZXFsNWxGclJuWkhHX2pueEVfeTlWNUZoSmkxUmJob252aU9IbWRtNmdMay1ncEZLQzBmajRPSVBrUXVxNHFMcG15NFBmMDMyVmgtYS1hNjJGZEZSZjZjUQ?oc=5",
-     "resumen": "Dólar abre al alza en Chile y alcanza los $1.025 ante fortalecimiento de la moneda estadounidense Prensa Digital",
-     "fecha": "2026-12-03T20:54:51+00:00",
-     "medio": "Prensa Digital"
-    },
-    {
-     "titulo": "Precio del dólar hoy 3 de diciembre de 2026: peso mexicano pierde ante la debilidad del carry trade",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2hZRll6dlFTSWt5ZzBjTUxxT1dPNmprdjJBU3pjSXpvcF9pcTM5QVBuNjNSMUd0d1QydTg5N0F4WmxzV04tWTJRMlRQQUxWeExBcUNWMVNUc3lJX1RCek9LendrcVRwWjBqay1UdVhVUHRwb2xiaUlldXhZTy1PTEM3RXFOZG8?oc=5",
-     "resumen": "Precio del dólar hoy 3 de diciembre de 2026: peso mexicano pierde ante la debilidad del carry trade EL CEO",
-     "fecha": "2026-12-03T20:53:47+00:00",
-     "medio": "EL CEO"
-    },
-    {
-     "titulo": "Informe de empleo de EE.UU. pondrá a prueba las expectativas de tasas de la Fed",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXNfT21Ddjk3ZC0wTUJCZm1IVHFwbEdSMkJGVWNmTC1Kd0NqZFlyRWpFMzJoNVM1SXByQlJHQmw3NEQ5UFRGeVppWGNreHpld3JON1ZRQjIxNUd4b191UnB1MGpLOHpDMW5XQlp4dXNJODRGQUtXTjZyUDU0bHlsOHRnamcwV3pwUUZ5TVBPOVV0a1ZCbG9oNkE0eEVwbjk1dVoxN2d3aWttYmloWmpiMQ?oc=5",
-     "resumen": "Informe de empleo de EE.UU. pondrá a prueba las expectativas de tasas de la Fed Revista Economía",
-     "fecha": "2026-12-03T20:34:41+00:00",
-     "medio": "Revista Economía"
-    },
-    {
-     "titulo": "Una economía dinámica y resistente espera al nuevo Gobierno",
-     "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/una-economia-dinamica-y-resistente-espera-al-nuevo-gobierno.html",
-     "resumen": "Esperamos que los valores del centroderecha de raíz democristiana, liberal y europeísta prevalezcan sobre los del populismo. Estaremos vigilantes, nunca desde el prejuicio, siempre desde la independencia",
-     "fecha": "2026-12-03T20:04:39+00:00",
+     "titulo": "Marc Murtra defiende que Telefónica “trabaja con los gobiernos” pese a los procesos electorales",
+     "enlace": "https://elpais.com/economia/2026-12-04/marc-murtra-defiende-su-continuidad-al-frente-de-telefonica-pese-al-cambio-de-gobierno.html",
+     "resumen": "El directivo catalán asegura en una reunión con directivos y empleados que los comicios en España y Brasil no les influyen porque son una empresa “institucionalmente fiable”",
+     "fecha": "2026-12-04T09:44:03+00:00",
      "medio": "El País"
     },
     {
-     "titulo": "Arthur Hayes advierte que Bitcoin podría caer aún más",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWXh3ZkZJcEpsbVBnaFA5ZFJid1ZWRzBYZXJGTDFINmdSQ0xVZmFIazNNZ2NwZXJKdXd3R2lFTXBfS250ZFI0cFR0RXN1Vy0tWEpiRV9DOXFjdzl1R2RMOG5WWUxmNks1a005UHRBSGVVZHh2bHJnWGpXc094V194VUd1RVE3ckc4bDBrMmdETE9TUEhJdDlGN0xXSjRKV0Jqc2tRaVVn0gGmAUFVX3lxTE1ZeHdmRklwSmxtUGdoUDlkUmJ3VlZHMFhlckZMMUg2Z1JDTFVmYUhrM01nY3Blckp1d3dHaUVNcF9LbnRkUjRwVHRFc3VXLS1YSmJFX0M5cWN3OXVHZEw4blZZTGY2SzVrTTlQdEFIZVVkeHZscmdYaldzT3hXX3hVR3VFUTdyRzhsMGsyZ0RMT1NQSEl0OUY3TFdKNEpXQmpza1FpVWc?oc=5",
-     "resumen": "Arthur Hayes advierte que Bitcoin podría caer aún más iProUP",
-     "fecha": "2026-12-03T20:00:00+00:00",
-     "medio": "iProUP"
-    },
-    {
-     "titulo": "El dólar: ¿Más rápido, más alto, más fuerte?",
-     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WaVhvUEJKQWJ2Yzd2NkNaVUVjemlyd1lPYVUtUlNqSk91WURPakw1S0l2cUxPNjROVUFKYUlBTkRGaGxHbjN5RDFqb3ZrQjFZSVNIVVJVRDhsVHhzMEZscTZQWk5oeklLMnVTbm5FdjhEN21XSWx2UUdsOA?oc=5",
-     "resumen": "El dólar: ¿Más rápido, más alto, más fuerte? Ex-ante",
-     "fecha": "2026-12-03T19:56:33+00:00",
-     "medio": "Ex-ante"
-    },
-    {
-     "titulo": "Dólar global en máximos de nueve meses por apuestas a la Fed y refugio en turbulencias tecnológicas",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVzIxd3ZCdTAwQ2wwUUQwMTh5R0w5UkN3a3V4XzFCclRoeFJmTlB6dEo5ZThzSjUxM0NkRDlUWXdlampJLTlVYzBDTy1qcG1HbXlIWF9sRm5sUVpIcXdLN0lKaHJ4ZGNSWGtORG80VjBKc3N0Z2hHb2ZQdm1KanQzT25QYTR4T25XVzU2TUQ4NEF4dWV4SmZ3bmtXcjdJbXFWQ1JZYU5SaVBUVzdkeUJlcUQxSFRiaktPTWdjbWNMTUpwcUJGeUJISjhNWUNyM2F1?oc=5",
-     "resumen": "Dólar global en máximos de nueve meses por apuestas a la Fed y refugio en turbulencias tecnológicas Rosario Finanzas",
-     "fecha": "2026-12-03T19:38:00+00:00",
-     "medio": "Rosario Finanzas"
-    },
-    {
-     "titulo": "S&P 500 apunta a un rendimiento de doble dígito en 2027 pese a la volatilidad de la IA: Sura Investments",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnFfMWwtYW93UVRXcXNvRi1XeUVpZWc3Q0tQN2VkODdxY0RaaldJWVl5VWU1Qkk0TXJXZV9pa2FzU29vVWd4Q3ZydExUZjcxTEF3dk5nUGJhSWlLb1c3X0p4S1ZWbW1ZQWxUY1ExMGpQWlRvMHdiWUswTzVsU3BoaWZqLXRQZWJIYWRDcmhjZjhkcHhsSmhB?oc=5",
-     "resumen": "S&P 500 apunta a un rendimiento de doble dígito en 2027 pese a la volatilidad de la IA: Sura Investments EL CEO",
-     "fecha": "2026-12-03T19:03:41+00:00",
-     "medio": "EL CEO"
-    },
-    {
-     "titulo": "Bank of America reveló sus 10 pronósticos económicos para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmxoaWM1T2JFODlsMzdMT0hSckpkaHNlOC1VUnhRcTdLZlQwOEJySW05UU91VnRuV1c5Q1Vta21PeThNek1uVE9PbmlHSFRkZ2YwTEZQRlZGUkoyY1lsbng3Y0g1dWR0NWxyWE81T3VQWnlHNGxFQU1aNUQ4cXpnMHlROV9lY0RWUlhSdnIyQUY2ZFRCTjNqN1g1TmZyX0gyNXfSAacBQVVfeXFMT0F5WWxWNUkxdml3R0E3Ul9yNXVDVXFtTURvMDZ3dWVEUVhvV3F2NTJfeWhjM3llTzlEcnF6V2k0LXVOOFpWZlZ0c3paRXNLenlaWHZ4OWdRUklPZzRSRS03bjJGRmtjVHlNSlhGYnVLUEx4QWNoR0RCdG1NbkNWVkJ2NkFfVVBIcGI5SDNwcXpVc21GN184VG90VDBTei1ONjNVX2d6ZXc?oc=5",
-     "resumen": "Bank of America reveló sus 10 pronósticos económicos para 2027 iProUP",
-     "fecha": "2026-12-03T17:40:00+00:00",
-     "medio": "iProUP"
-    },
-    {
-     "titulo": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
-     "enlace": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
-     "resumen": "Las operadoras mantienen la venta de reservas para viajar en el corredor Sur de alta velocidad a partir del 13 de diciembre",
-     "fecha": "2026-12-03T17:25:33+00:00",
+     "titulo": "La vivienda se encarece un 11,9% en el tercer trimestre de 2026 mientras aumentan las ejecuciones hipotecarias",
+     "enlace": "https://elpais.com/economia/vivienda/2026-12-04/la-vivienda-se-encarece-un-119-en-el-tercer-trimestre-de-2026-mientras-aumentan-las-ejecuciones-hipotecarias.html",
+     "resumen": "Los inmuebles de segunda mano aumentan un 12,1% y los nuevos un 10,4% con respecto al mismo periodo del año anterior",
+     "fecha": "2026-12-04T09:33:54+00:00",
      "medio": "El País"
     },
     {
-     "titulo": "El dólar global sigue al alza ante la expectativa de una suba de tasas de la Reserva Federal",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdkl5N0M5dTVRd2w5Z1UyeVlOcFJTalFDTWxIbzE1WkxoOGExcVp6a1RZdHFxSUhSdnNPS19PTW5HaDJWT19RRDY4X2Fab3NPd25sZnBfS3lSd3lIOXR0TnpGTEFyV3J5OThOckNHTWZad1FsYzVZZ1lVSEpvUk9NcGtnbW9za2FkYkgtSnFqVXFLT0t1ZDJlTlZoRVhKTjI0UGZBcG83MHRfN0tNZ1ZyaWpXT2FWR3FJb3h3bm83blF2UDlGUFNNWXBkU2VNQQ?oc=5",
-     "resumen": "El dólar global sigue al alza ante la expectativa de una suba de tasas de la Reserva Federal FM Alpina",
-     "fecha": "2026-12-03T17:20:39+00:00",
-     "medio": "FM Alpina"
+     "titulo": "La economía estadounidense mantiene su dinamismo al cierre del año.",
+     "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hczVINGtJUWdlQUVYMUVzbXNQajFwN2lsdTVNRkc3RU41b0RpWHcySEs3aU5Va1pLd0JaMkxsRl9TYjI4VzZBcXNYNmNvcTUtT1BZbm5lajlkTHczejBEWlVhOHVwc0s2S3lnQlR3?oc=5",
+     "resumen": "La economía estadounidense mantiene su dinamismo al cierre del año. Vietnam.vn",
+     "fecha": "2026-12-04T09:09:00+00:00",
+     "medio": "Vietnam.vn"
     },
     {
-     "titulo": "El euro cae a un mínimo desde hace 20 meses pero se mantiene cerca de los 1.08 dólares",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0lKSml2bjFxLUJLSWg0di12MDNCWENsU3NjRzFBWFpneE9QdU1ELWJhNzJNNUxDVGRMWUJFWVVFcUlNQnhoUDFySlpxcDRIUGhXSGJkbGUxREIxZ05sN0UycVpPWUFRRW1hYUxDcWpLenY3Z2xSRGRqdHlyUkVjR2l4SW5pWktFczlEb29TNFJXTVNiWVU0QlBfUmR6WFlYWG4yR0dpUHVGamVGcHB0QjFjVGjSAbwBQVVfeXFMTU9rTTZxX01QX0RHRW9nOUxNMGktaXNaY0xZdHlIcHBJekFmdDVDM1hiVWJwcFhwZ2paY0stZUU5ZXByVzJ1TUFkcFU5US1GN1MzYm9lVnpBanFJcWVySkltNEJfTXU0cmJTcVlkSWZ6Y000TWVyTjd4eDNLd0JnWmQxVlo3b1RORDBFOEN2MExUMnI2OW9ZaUNkZllTZFkxbGNDcWF6RHJ6U0EyOEthN0dpU1Q5Z3R6MGdGaEI?oc=5",
-     "resumen": "El euro cae a un mínimo desde hace 20 meses pero se mantiene cerca de los 1.08 dólares Noticias SIN",
-     "fecha": "2026-12-03T16:37:39+00:00",
-     "medio": "Noticias SIN"
+     "titulo": "El presidente de la Reserva Federal ofrece una valoración positiva del crecimiento económico estadounidense.",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONm9MNnpNQlIzUnU0NlJaaWV5THVWaVdqVDhicW91bDRDNTdEUDBIVHB6OE5fLVNjX19EdGxjTFF5aE5qUmxacE45Wk9BOUxLeWFMMHRmeTlYZHdVVW5sdllRcVJvZUxwb1YtdV9XSFdxWGVUemRTdW4xb2k2ZXRCZHNuX0dUa1ltb3c?oc=5",
+     "resumen": "El presidente de la Reserva Federal ofrece una valoración positiva del crecimiento económico estadounidense. Vietnam.vn",
+     "fecha": "2026-12-04T08:57:24+00:00",
+     "medio": "Vietnam.vn"
     },
     {
-     "titulo": "(VIDEO) Crisis global total: PetrÃ³leo, inflaciÃ³n y el choque de Trump con 14 paÃ­ses",
-     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpVl9LLVdodTB5TUYzS0hHQnI2UjljVU5XOUhNenYtUVJHVXhiTGl6Zks5MXZqeHQta1lKMnFfRTVwUThHWUlOZDJoY2lfbWhYMVJGVkNVaFpVOVIycndvR0VB0gFnQVVfeXFMT24ydXh4a0xZNDllWk50UXZXR3c3TW4tNWR2blBYVkVmcWNBNUVHc3M3VXhYX0JaV1RIb0hJVDFhTUdIWExObjZuMC0yWlY4cWxkYUJBSmlSVnZRcGRMZGFfS0xwVUI0OA?oc=5",
-     "resumen": "(VIDEO) Crisis global total: PetrÃ³leo, inflaciÃ³n y el choque de Trump con 14 paÃ­ses Aporrea",
-     "fecha": "2026-12-03T16:37:31+00:00",
-     "medio": "Aporrea"
+     "titulo": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+     "enlace": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+     "resumen": "Los ministros de Economía más exitosos en democracia no han tenido carnet del partido, pero la polarización estrecha cada vez más el perfil del candidato",
+     "fecha": "2026-12-04T08:06:18+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "Dólar sube en Perú y suma dos días consecutivos al alza",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzhKdXpJMEUtM0xtQUpWazlnNFR2Zk1rbnE4V0ducFV2bFQ0WWE3RXU3LU40QUNpdjY4RE1lLWd1aUFWQURQMVJOX0xnTmhGWGpxWEYtbTQ0SXlpSXVERjhPVFhFMVRoTnlkQW9LN3hBTzljVUcxa054RDBrdkRkS2MwLTZuSjBRZXRZTENB?oc=5",
-     "resumen": "Dólar sube en Perú y suma dos días consecutivos al alza El Tiempo | Diario de Piura",
-     "fecha": "2026-12-03T16:16:12+00:00",
-     "medio": "El Tiempo | Diario de Piura"
+     "titulo": "¿Quién trabajará en las viñas del futuro?",
+     "enlace": "https://elpais.com/economia/formacion/2026-12-04/quien-trabajara-en-las-vinas-del-futuro.html",
+     "resumen": "El envejecimiento y las dificultades para rentabilizar las explotaciones amenazan el relevo generacional de un sector que necesita profesionales cualificados en las bodegas",
+     "fecha": "2026-12-04T06:30:00+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "Las solicitudes de subsidio por desempleo en EEUU caen a mínimos desde 1969 pese al repunte de los despidos",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWTh6T05QeEJNYllQaFIwQVJ3V2ZQRXhSNEdaSFRwWGkzaDN5blNFNUZvVFRaLTEzTGpnQ3dnWnNJWmlIbU05MHNvMlZtYTI1WlJ1NVlsWFRNQ1FQR0plSU05TkJmZWozM1EyYmNIZ1dwR1dIY0Nkektsd3VELXc1VmM4ZFNCTHRLX3RzWFExbGRPa3NGRXVpX3JSX0poOWtLcjNrU3FNTkhubjFCY0drYWlHZk5CRk1Fd21md2xocVJRdkRfVE5zclRUcmpIMlnSAdQBQVVfeXFMTi1BbEc0ekxEVVNYc0d2WG0tbGN4bW94a1dfM1FMcEh6WWNheG1ic1F3SWZHMDc2U0w4dE0tWFZSSlNvRWp6Q2lIR29FaUw5YXhVYTMxTnZlOWJoYzZqYWJpN2hHS0FGakJOSlg1QTVWUzhDb3QwaEN0NmRmVV9VaUFIVU1IYUlhbk4tWGxoLUxSQm5YQjVJcXROWEVoUmZ6eGVHR2FXR3VxbnZWb0xLM2o0UnZ1NVA0ZHVHbF9ON3JsSnlQc190cnNyS19sd3N5RkttYVQ?oc=5",
-     "resumen": "Las solicitudes de subsidio por desempleo en EEUU caen a mínimos desde 1969 pese al repunte de los despidos el boletin",
-     "fecha": "2026-12-03T16:16:04+00:00",
-     "medio": "el boletin"
+     "titulo": "El empleo de EEUU dicta sentencia: ¿dará luz verde a la subida de tipos de la Fed?",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXB1NmpkaUpJZmx1ZWJNZWNFdzcyTDEtNElvWE4yUUxTWjk1Z2NoQlRuZVFHaWN2Q3lYYlIzS0NVTUxpUDdwVlZDQ1M2VHBsWVZoLWVfakx5c1F1M2xacUtRbU9XTG1temk1bVlGamJ0cjZERk01cDRlWkt3bTl5OEROcjZaSGQyTV9zc0I4c1JGMXFadEVVbnR3MGlZMGlpcXhGQkJuZG1EcGdhVmRGbW9SZWRiWldjTEFN0gHAAUFVX3lxTE1qN1AycEZEc0dDbWpfeThSV0lJYUw3aE1aWUVkSERrS29CMUtlU25COE5veHVoM3pxSFk4VWRzQTBET3d5V2hnbmdpcHF2RHRwQUtzUGp4SlI3UXIxajdBcDQxbDNwVE5WNF9uc0ljcGwxeVZ4X3hVSU1rWkR5czk4QnB1SWhLMlRiTmJDVy0tUGpka3dEbGYxeXFieG14RWpaaURSN3BfaG83b043bmZEM3RHQ2ZFc05Jem1NTTg5SA?oc=5",
+     "resumen": "El empleo de EEUU dicta sentencia: ¿dará luz verde a la subida de tipos de la Fed? Bolsamania",
+     "fecha": "2026-12-04T05:00:00+00:00",
+     "medio": "Bolsamania"
     },
     {
-     "titulo": "Dólar abrió $52 al alza y vuelve a los $3.400: mercado sigue atento a la Reserva Federal y la Ley de Rescate | El Colombiano",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZm4tbEV2N3RBTkRodU9iY04yR2lSMlhDaG5DZkMzUnRWWlN2YjhyZ1BSMGRjMTNXVFBWck9PcmVZdFI3d3RqZEVMV1pqcmVjaHJ5MmlxNFp4NXZuN3o2RlF1Q0lURUdfb2QzVEVjQ0prcngxMk82OEdqX2ZvYVZaY3VucmVmc2t3RWdGc0dYVEV1cWRFVVkzRk13SnFfUm_SAaQBQVVfeXFMTS1USGNZa3VUYWxhZWlXRzZ6allQTmtHUUlpbHNweHMzWEpkQnRpaHM0TXEyVFZMZDg5UTVvSXoyNDBIS0ptTm81VkN2alo5ZE94Y2tVS2g5ZnRKMjFzWVVDSEx4RWxWUU5ZdHo5TzhYNFFKS0cwUnV3Q0xqRmZWT081LTVmUWVsdS1DQW5ncGZJZDJPUXZ4a2xVS1QzMndDQk40NlE?oc=5",
-     "resumen": "Dólar abrió $52 al alza y vuelve a los $3.400: mercado sigue atento a la Reserva Federal y la Ley de Rescate | El Colombiano El Colombiano",
-     "fecha": "2026-12-03T15:57:46+00:00",
-     "medio": "El Colombiano"
+     "titulo": "El fiasco de Fly2Galicia: la operadora suspende vuelos y venta de billetes pero aún aspira a despegar",
+     "enlace": "https://elpais.com/economia/2026-12-04/el-fiasco-de-fly2galicia-la-operadora-suspende-vuelos-y-venta-de-billetes-pero-aun-aspira-a-despegar.html",
+     "resumen": "La compañía, que no pudo inaugurar sus conexiones desde Santiago por falta de aviones, tiene 15.000 reservas en el aire. Busca otro socio para operar pero admite que no sabe cuándo lo encontrará",
+     "fecha": "2026-12-04T04:45:01+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "La Fed subiría las tasas el 9 de diciembre: qué cambia para tus deudas",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUjQwc3NNQjltQXFaSll5S2k2N19mTVVsUVIxdUp5N3lsa04xMGZiNVlaOXRTX0R4ZTUwMURrZFNYMWRwZ3NPSTVjMTRZWlhSeXRNTWpKeWdMWXFEMnVUZjBrS3FNbHh4dC1ial9YVDFFcDM1MkxHME9kTFpZQUV5NjYzcmVTMk0xMlltZ3pyYjdzNFJzVW5GdGhzNG1sckdMMktSN01sQ1Byb09HTFh5UnE4eXE5ZHht?oc=5",
-     "resumen": "La Fed subiría las tasas el 9 de diciembre: qué cambia para tus deudas El Tiempo Latino",
-     "fecha": "2026-12-03T15:43:45+00:00",
-     "medio": "El Tiempo Latino"
+     "titulo": "El curioso caso del perro de la IA que no ha ladrado",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
+     "resumen": "La OPV de Anthropic revela que ni sus dueños esperan que este tecnología conquiste pronto los mercados",
+     "fecha": "2026-12-04T04:40:00+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "El peso mexicano cae ante la fortaleza del dólar este jueves",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGVFcWdGbG1YNkxLZWdQaHI0MU9vVmNSM3haWmkyT29ZWGljSFpvTmJZMC1pTmlPbEZOejMxc2ZiNHBrcllkcHJIWVYxOUFTRVFUNUVEZEFLVnJxWWZkZ0N0RG5yQzRfeEF2ZHBKNXItR3A1V2ZLUV94dmQ4cUtHd0lTMUNfYXB1U1dIMUEzY1UzODVZUl9vd2gxMVpCczRyMVoyTWctS2tBMzNnX004cGlsMVFTZw?oc=5",
-     "resumen": "El peso mexicano cae ante la fortaleza del dólar este jueves La Jornada",
-     "fecha": "2026-12-03T15:21:00+00:00",
-     "medio": "La Jornada"
+     "titulo": "Vox y la migración",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/vox-y-la-migracion.html",
+     "resumen": "Sus propuestas chocan con las necesidades económicas de España y con las advertencias empresariales del país",
+     "fecha": "2026-12-04T04:40:00+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "El dólar vuelve a subir en Perú y alcanza los S/3,47 a la espera de cifras de empleo en Estados Unidos",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTEVHSkR6bVRPbXN3cVhwbWI5bHJUR2lEcHVzMTNYWnlqdlhqNTk3ZXFOTzZGb2FsUTVQYVVFQVFjeC05bnJrM2dFQjc1ZmtmZm9GSG5obmFIUEljR2VWVlp2ZEdnb1RZZkZuU1BlWlp5ZEs1WjhWR1F6UmhIcGRndkRBMGpnUGVSMlBQSHFDeHp4RUZDVlRFRzQzMGRQNDE0THdoZmN1b3hOTzhmcHBmdDAwY1Y1UjhSTGNocHEzYmFocGgwdlpfdlRVMUZCbXpFNTE1bU9tNGRaR1laU1ZtQ1p0OXpLcG92NW93Y2EtSE1BUFExRGJGUnJDZkozNE3SAf8BQVVfeXFMTkxFR0pEem1UT21zd3FYcG1iOWxyVEdpRHB1czEzWFp5anZYajU5N2VxTk82Rm9hbFE1UGFVRUFRY3gtOW5yazNnRUI3NWZrZmZvRkhuaG5hSFBJY0dlVlZadmRHZ29UWWZGblNQZVpaeWRLNVo4VkdRelJoSHBkZ3ZEQTBqZ1BlUjJQUEhxQ3h6eEVGQ1ZURUc0MzBkUDQxNEx3aGZjdW94Tk84ZnBwZnQwMGNWNVI4UkxjaHBxM2JhaHBoMHZaX3ZUVTFGQm16RTUxNW1PbTRkWkdZWlNWbUNadDl6S3BvdjVvd2NhLUhNQVBRMURiRlJyQ2ZKMzRN?oc=5",
-     "resumen": "El dólar vuelve a subir en Perú y alcanza los S/3,47 a la espera de cifras de empleo en Estados Unidos El Comercio Perú",
-     "fecha": "2026-12-03T15:18:11+00:00",
-     "medio": "El Comercio Perú"
+     "titulo": "Política energética y neutralidad",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/politica-energetica-y-neutralidad.html",
+     "resumen": "Sin planificación, el mercado prolongaría el dominio de los combustibles fósiles y frenaría el desarrollo renovable",
+     "fecha": "2026-12-04T04:40:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Las claves: una alarma a la que, quizá, no le sobre ni un ápice de alarmismo",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/las-claves-una-alarma-a-la-que-quiza-no-le-sobre-ni-un-apice-de-alarmismo.html",
+     "resumen": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet",
+     "fecha": "2026-12-04T04:40:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Las pensiones del mañana no se pueden cocinar con las recetas de ayer",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-04/las-pensiones-del-manana-no-se-pueden-cocinar-con-las-recetas-de-ayer.html",
+     "resumen": "La protección pública debe seguir siendo el pilar central, pero hará falta sumar el ahorro ligado al empleo y el individual",
+     "fecha": "2026-12-04T04:40:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Trump y Warsh mantienen una conversación telefónica",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcnYyTHNNUDBLSkNtQlFEZzA3M1p2UnpfMU9LYjQycHpHcm5NcVktOGljNk50VjlSc1V4eXZ0V2RHTEt3cmliaG5HdThxTm15Ujhiak8teFVnejdySHpuQU85VlgwRU5qSU9hNjlkTlNwaFpucFRLdUFDSXgyb1lpQUNiTU80dU0yWlZGQVhqcmd4OUhlb0Frd1dSZEVlU1FCbnBFc2k1QzUtYjDSAbABQVVfeXFMTmZacU5UcHJfZU9Ic1YwV09aUHRUNXp1S1U5ZlpPd3U5dGtJZWNxYThxX3NCdmw3LW15ZGM3anJsZEtRWG92dzEtZmJMYm1adWNfY2RIbkJlZWIwWDRtZlRLdmtEU0JjNXdBbDd6ZzFzbkVkbjhUZ1FOR1pKTy1MM0dsY2VZZERJcjNFbGEzV1pZeGFTMEwtRjh6aFpvaGo2TGdCUWh0SkM1RTFNR3dValQ?oc=5",
+     "resumen": "Trump y Warsh mantienen una conversación telefónica El Economista",
+     "fecha": "2026-12-04T04:31:19+00:00",
+     "medio": "El Economista"
+    },
+    {
+     "titulo": "La generación digital cae en la trampa de las estafas en los pagos electrónicos",
+     "enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-generacion-digital-cae-en-la-trampa-de-las-estafas-en-los-pagos-electronicos.html",
+     "resumen": "El 38% de la generación Z recibió algún intento de fraude durante las pasadas Navidades, el doble que el resto de los adultos, según Visa",
+     "fecha": "2026-12-04T04:30:01+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Criptoactivos, blanqueo, fusiones y colchones anticrisis, los deberes del nuevo Gobierno en materia financiera",
+     "enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/criptoactivos-blanqueo-fusiones-y-colchones-anticrisis-los-deberes-del-nuevo-gobierno-en-materia-financiera.html",
+     "resumen": "España tiene vencido el plazo de una docena de directivas financieras y la Comisión Europea amenaza con multas. El PP y Vox se han comprometido a derogar tres normas por cada una que aprueben",
+     "fecha": "2026-12-04T04:30:01+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Las tres casas de la semana: se vende casa fortificada con claustro e iglesia en un pueblo de Soria por 4,8 millones",
+     "enlace": "https://elpais.com/economia/negocios/2026-12-04/las-tres-casas-de-la-semana-se-vende-casa-fortificada-con-claustro-e-iglesia-en-un-pueblo-de-soria-por-48-millones.html",
+     "resumen": "‘Negocios’ selecciona tres viviendas singulares, entre ellas un inmueble integrado en el paisaje del Cap de Creus y un unifamiliar en la urbanización de Valdelagua",
+     "fecha": "2026-12-04T04:30:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "¿Puedo solicitar la prórroga extraordinaria de dos años en un contrato de alquiler que se renueva cada mes?",
+     "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-04/puedo-solicitar-la-prorroga-extraordinaria-de-dos-anos-en-un-contrato-de-alquiler-que-se-renueva-cada-mes.html",
+     "resumen": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
+     "fecha": "2026-12-04T04:30:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Un nuevo hotel en la Gran Vía de Madrid albergará el desembarco de la marca argentina Grand Brizo",
+     "enlace": "https://cincodias.elpais.com/companias/2026-12-04/un-nuevo-hotel-en-la-gran-via-de-madrid-albergara-el-desembarco-de-la-marca-argentina-grand-brizo.html",
+     "resumen": "La hotelera porteña Álvarez Argüelles abrirá en agosto un cuatro estrellas superior y se suma al imán turístico de este histórica calle",
+     "fecha": "2026-12-04T04:15:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Carney rechaza fijar plazos para alcanzar acuerdo comercial con EE.UU.",
+     "enlace": "https://www.dw.com/es/carney-rechaza-fijar-plazos-para-alcanzar-acuerdo-comercial-con-ee-uu/a-80137119?maca=spa-rss-sp-eco-1009-xml-mrss",
+     "resumen": "El primer ministro canadiense dijo que su gobierno se tomará el tiempo necesario para conseguir un acuerdo favorable a los intereses de su país.",
+     "fecha": "2026-12-04T01:13:00+00:00",
+     "medio": "DW"
     }
    ]
   },
@@ -369,179 +369,179 @@
    "titulo": "🤖 Inteligencia artificial",
    "noticias": [
     {
-     "titulo": "Más allá del software: por qué la inteligencia artificial exige rediseñar los despachos antes de automatizar",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWXpXSV83d1c3THdEWVJvTnRpMzI1LW9vbnBISFJTakwtZlUyZjdncFYtQjZoUXZWY0FFdUU0ZGMzWGdZX3VTbkhHRnNsR1QwbTZKYmRRNEVrc0JhbG1pMGRuSjQ4MTZ6WFJUOW9mUE9ETndKWUtWNmtMTzY3dEd4dGQ3c25PSEh0YVpUX0Iwd0hkZ0I0emRrMVZmMEl2d2RBSVBBcVhPYUdCcUxUZHFnYXBOTkNGZ1czV2NvcVotTkJId3duSUhfaWtEODRJSGw4ajR6V2dXckZWN01WUHMtcjFSWEw0ZlB2OHZBLTJvWFA4WlJj?oc=5",
-     "resumen": "Más allá del software: por qué la inteligencia artificial exige rediseñar los despachos antes de automatizar Law & Trends",
-     "fecha": "2026-12-03T23:26:00+00:00",
-     "medio": "Law & Trends"
+     "titulo": "Prudencia.ai lanza el primer agente de inteligencia artificial jurídica integrado en WhatsApp",
+     "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNblJFWm1IMHJRa0V5cmw3aHpwY1NrMUlYa0Z0WXBjVHk0dkpRT01rdjNYUzRVaXFNU1dxY28wQVVyamt2Z3poRF83VThBdGVnNl9sWlpqaEx3WjRFS3dHZWM2TjNuZkZlYkYxbHo1VFlha29mTTVjcklKcFo2a1VqMTV4Y1Y1YUpKUW5XU05lUjFZMk5jVFE4NzFRZmdEajR0VTN2MHB6YVZWZzBPZ0ZWRVEwejV1Szg1bTJjZE1QM3NTNzZHSEhfeExtS0VFeXN3dTQxd21fLTQzLVhlMk5nZnhJTTctTklfRlE4SF9YVzJ6Z1A4UDQxVUYzYlVuWjZOSGdpY0FjVQ?oc=5",
+     "resumen": "Prudencia.ai lanza el primer agente de inteligencia artificial jurídica integrado en WhatsApp Europa Press",
+     "fecha": "2026-12-04T12:48:28+00:00",
+     "medio": "Europa Press"
     },
     {
-     "titulo": "¿La inteligencia artificial y la computación cuántica romperán Bitcoin en 2027? Lo que dicen los expertos",
-     "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LTGZid1AySEtiSU1xc0twRnF2ZVNlWHVtNExvNkFlcmhIN2d0ZlJoRkhsLTdpMlphOExNNlVyT0kyOFV2akQtM3RSX1YzNWFleXpMbHMzTGd2dHNwVjF2TFJQVHVOVzl2aUh0cUtaOA?oc=5",
-     "resumen": "¿La inteligencia artificial y la computación cuántica romperán Bitcoin en 2027? Lo que dicen los expertos BeInCrypto",
-     "fecha": "2026-12-03T23:21:00+00:00",
-     "medio": "BeInCrypto"
+     "titulo": "Nvidia afronta una crisis de confianza en Washington",
+     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXlnUHpudnJPcWQwc196X3hRRG9CZnRYWDRKVHV3aHA0ZWNCM0ZsWUFUTnFQYm1KQkhwUTFvZjZlMHFMN0lfVTROTmZHVjI0Q3lIWk1PWlNtcG9QOEN0S1pWVkZGeHN5LVdDaktCaDhwZDZ2clJ6VXYzQlc3dHFEUlBxYVFOVTg?oc=5",
+     "resumen": "Nvidia afronta una crisis de confianza en Washington La Ecuación Digital",
+     "fecha": "2026-12-04T12:36:39+00:00",
+     "medio": "La Ecuación Digital"
     },
     {
-     "titulo": "Santo Tomás abordó los desafíos de la transformación digital y la inteligencia artificial en la educación superior",
-     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNazNWbFUyUEhPMkYyUmtxa2VQNVREMWVtcGxTVlM0QzVxM28wbThxT0h3Z2JoVDc1MmN5YlRTNmt1TTlBaDhyeDliVFRXYVRRamw5em1IMDhhQk94S2dpR0ZqQUdEaHh4WmtkYmVlNmdIYWJCTEFWOEdEbjU3blZ1SG5wNHVrdWtzS0xEYXdSeDMzYzhNZHI3N2FlU0szdFlrbUV5TklBZWU3SnYwandidUI5SGVWdVFXcTBGTlFJYjVIX3o5WHFjQmRTR28teVZpcTZDaEppc2pDVGRtbGt0WklrS1FKQl9xeUp4NHNsWUZTNzQ4eXUyV1ZlOERleW5RRUE?oc=5",
-     "resumen": "Santo Tomás abordó los desafíos de la transformación digital y la inteligencia artificial en la educación superior Santo Tomás en Línea",
-     "fecha": "2026-12-03T23:09:49+00:00",
-     "medio": "Santo Tomás en Línea"
-    },
-    {
-     "titulo": "DoorDash afirma que un ataque con inteligencia artificial expuso información de contacto de sus usuarios",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUl6NWlROERyTVU5TjZ4Szl3ZmpFYmxaN3FrZ3RtTENpNTNIbm4yUENWS2YtbWJKTFF2Y1pyT1RrWHhwM0kzY21jb1U5NEhranI1Q0hwak5pQVVJOUNXdENWaWllVDgzakkzbzJJeWxnWVc1eDM4OWMwaF9leG9Fa1pCZGZVVUlDT2g2aHpOenl6Q3BmeHlRckJsT0xSQmxweDhONzRQSmZUSE9wYWpZRXZtRFJILUsyMVRxR3FLa09PNVllNTNRZjNmV0dUdFdsQTVYZDZjWERhVGRyb21PWW9rOHpQdGNlalA2Yw?oc=5",
-     "resumen": "DoorDash afirma que un ataque con inteligencia artificial expuso información de contacto de sus usuarios MarketScreener España",
-     "fecha": "2026-12-03T23:09:14+00:00",
+     "titulo": "El rey Carlos presenta junto a los gigantes tecnológicos unos principios de inteligencia artificial 'centrados en el ser humano'",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd3VvLVZMdHFSWkJwbDhoc3M3QWNEbVNFdm9uMkJESkJWZFQwRDVpSUJmS2VUNGsyRGNBTVo3ZFhvMXBnVzhrdlpfb09IVE50ekstRF9MUHRueTA3TmRjTDVQVE1DU1FuVl9la0pxVWVuSk1lcWliLUJ3dE1GZ3J0eFVleGphUkVJV0l0OXNic1NMb3NCVDBQZE5BTlJFQzZfbUdna3I4aXNyNG9lT1EyeE4yTE4xYmhZc2RGWFUzc05EbHg2Mm04RjZkQVJZWUVDRjBmbUsxTmphQUNiOTRUT0I3S2Z0SkEtaV9F?oc=5",
+     "resumen": "El rey Carlos presenta junto a los gigantes tecnológicos unos principios de inteligencia artificial 'centrados en el ser humano' MarketScreener España",
+     "fecha": "2026-12-04T12:31:25+00:00",
      "medio": "MarketScreener España"
     },
     {
-     "titulo": "DoorDash afirma que un ataque basado en inteligencia artificial ha dejado al descubierto la información de contacto de los usuarios",
-     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56OVgxS3k0SUtkNlRVdTF0ZDVIVmY3VVBDdVZKSV9WaHRSZm5rV3hNalhoQzZ5cG4xQzNjRzl4WE5md2ZmYlg5NGhLZElscllFd1dMMS10a3RUWXdHZ1BNMUZoSDdPeVVPcjJVNnQ4Zjg3MS1rQ0NB?oc=5",
-     "resumen": "DoorDash afirma que un ataque basado en inteligencia artificial ha dejado al descubierto la información de contacto de los usuarios TradingView",
-     "fecha": "2026-12-03T23:08:36+00:00",
+     "titulo": "Bank of America se alía con la Escuela Politécnica para investigar la inteligencia artificial aplicada a las finanzas",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNzBQQjhadXNGd2FSWHN4WE95OXNPVmw4N01MVi1LU1dBems2bThGMHhvWmM1LTJGNVlCMWxmX3lVRmRvS0E5Mmh5bnNTS3lMWlZMQVM2R2NLNnl4N05NU1lJeTdGMUF4MWkwcEFMejR0M1dNVHc5UHJyRmhQV0QtQnItLUtfN2lWVHEwc3VUSXViekJlMU84emJGSUsyTGU3RWdnLW1QNklFelZHQ1psWF9CSFZCcThrNTJTZ1lNN0hWWEFKak1kcGtGeW5vUS02aV91NENncmJWTHNvblZUYTNZZzd5ckhtUnl5WQ?oc=5",
+     "resumen": "Bank of America se alía con la Escuela Politécnica para investigar la inteligencia artificial aplicada a las finanzas MarketScreener España",
+     "fecha": "2026-12-04T12:29:26+00:00",
+     "medio": "MarketScreener España"
+    },
+    {
+     "titulo": "¿Recuerdas el Facebook Phone? Meta quiere intentarlo otra vez apostándolo todo a la inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12OTUyMXRIZUc3Zlp0UzVIbnF1QVJqYl9YenVJcEhpMmNlSEUzRlZibFpfeXBDNEhJZENlUmJjTFRaWS1MaFFJWEktVGpJeTczaVVibm11bmM1aHNfZUJYeXNXbkRXX3lJZGtEMzNCN05qQzJOVGVNRE1Gaw?oc=5",
+     "resumen": "¿Recuerdas el Facebook Phone? Meta quiere intentarlo otra vez apostándolo todo a la inteligencia artificial MovilZona",
+     "fecha": "2026-12-04T12:28:16+00:00",
+     "medio": "MovilZona"
+    },
+    {
+     "titulo": "No entres en pánico, pero esto no es un simulacro: la IA está cambiando por completo lo que sabemos sobre seguridad de datos",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUFVZnFULXhnMGJIdDdCVlNtQzFBMWt1WjZCaFpuWmIybExRWnJRRm84YkNmVjV4ZWxmaTNFcmZnRUNNaTBnY0ZBS1JyNEV0aHg5WVRCOC1LNzFta0VNa3pvWmNuNHJuQzFXTFg4UjNYb2NJZjN0ZnZpZElTYmJ6dF9ja3hEdko2c250QWdqbzZPVTRx?oc=5",
+     "resumen": "No entres en pánico, pero esto no es un simulacro: la IA está cambiando por completo lo que sabemos sobre seguridad de datos CNN en Español",
+     "fecha": "2026-12-04T12:20:00+00:00",
+     "medio": "CNN en Español"
+    },
+    {
+     "titulo": "La OCDE prevé que la inversión en inteligencia artificial y el consumo sostengan el crecimiento de Estados Unidos hasta 2028",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbGVYZVJNT2NadTcyV2Y0TFprSmNmbENWQ2FVdHJnMTFoam9DV2hWVVRzTmhtUUppVWlUYjZ1QmNscWJNUU1ONVV5OXdnVnJ4RmlyWGh0X19VTjBGc1JMbXFscmllWWZ3MmlkX2JvZGdrQ2dOTk9RQmJscFE4Q0syYkNZV1FXcnRzQ2VyQ0RwWG94aDE4cEEtdkk5NTRrM2pFOFRqcnlWVmpydHdndXY2aHZoWmRUbm9GXzhWVVdELS1lXzlmUDlka1pzLXNaTVJfNnJ0TWhxSWRrTVZock1PZEd1bmpqYzlfTjFLVg?oc=5",
+     "resumen": "La OCDE prevé que la inversión en inteligencia artificial y el consumo sostengan el crecimiento de Estados Unidos hasta 2028 MarketScreener España",
+     "fecha": "2026-12-04T12:13:43+00:00",
+     "medio": "MarketScreener España"
+    },
+    {
+     "titulo": "Cuanto más avanza la inteligencia artificial en los viajes corporativos, mayor valor adquiere la experiencia humana",
+     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ2RBTW8wdGRSQU8yMU5yeXlWMnYwby1raUtQa2RJYlVQNzlzSWg4WFBqbWtFMmV5SkZzM2h2a29ub3NJTm1hb25UbVpfZHUxY2E1eUZtYUVwUGtqZVVvRDJBWTE1Y1lkWVNkNzNSVk9nQUUzN2Vta3NNVlZORnU4dHNYdGZoTG9GS28yaFRuM25FbGw1S1QwTUxxdTh1NWYyeG9ObTQ3UnpCX0VWZTJiVFVpYWhKbWxyNkkzTVZZVlVnM1JVcFVLWnp3TjVjRUhEWGo0ZnNBVkp3T1FzVFdHanc0ZVlhQWdDRmtSZVNMYkh6dG1rYTZfeWk2QWRKTWFi?oc=5",
+     "resumen": "Cuanto más avanza la inteligencia artificial en los viajes corporativos, mayor valor adquiere la experiencia humana RRHH Digital",
+     "fecha": "2026-12-04T12:02:41+00:00",
+     "medio": "RRHH Digital"
+    },
+    {
+     "titulo": "El crecimiento mundial resiste, pero los riesgos de la IA ponen a prueba su fortaleza: OCDE",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZElhODYyVXdCQTMwNnZQb3JiMGNGRmdxTVprUDFFLTdXSFh2R1lQSUU5a1Jrbmlka2xQSWt4REQxNURGN2xzTVg0akkzMlJWS2t5clRyNG10Y3A1VkZhMTl1NktlNkQwQlg1RFliNktCLUMxX0lLYUhDcU9jVWduclI3T1k0bkdxNnpod292UmhUbHN4VERXNUZ6azFtbkxsQUhTT09XbnhrUXhoNFI2b25BNDVYa1RQWVU5LUhrMWljODVvRmZWdHR30gHeAUFVX3lxTE1RM3hJR1pReDFmQjBBWDA1RF9KckhwVTNkTTh4bkQ0WFRFOXpWN09sWVBxYmhmM09xMUpKYjhPdmhPUm4wNmdRREdrT1F6ZGNaOV9uZmNGdjFQUE1pMFpjeFl5RGhGNDNWbVBTN3BKOFZJbTdkMk55djJSSUNISU04MlFuNzlncXpzcmNqZHJMWGZiWXBRTDVoa25vUFZnUUNKZ1NtRlFSakdiNkJoSW5tMmRNZDd4eHNyeEFHaG1nLUhIMkg3cTZyX1VvekNocjdxRDJtZVNOLWg5c0hfZw?oc=5",
+     "resumen": "El crecimiento mundial resiste, pero los riesgos de la IA ponen a prueba su fortaleza: OCDE Bloomberg Línea",
+     "fecha": "2026-12-04T12:00:54+00:00",
+     "medio": "Bloomberg Línea"
+    },
+    {
+     "titulo": "HPE sitúa las redes en el centro de su estrategia de IA",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3hlNWliXzVUeWJqUFpnb2tjcTZkV0Y3Y1JXYUVnQ3JqU1k5MTVuUkxPTzgxY09sWjktSWFCSFh0LXhPajZ3eGd2LXVMUjJLVmZqNGZiVUU0SjZGOE9iTE9VTFkyb244WmFzcFBpWmw0aFNUOGd6MGZ2OXJzeWtuSGFyMnpqa3B3bTFrNDA0ank1VkJybV90R05jdV9xd3F0OVg2d2hpakFreF92ZklMa0pR?oc=5",
+     "resumen": "HPE sitúa las redes en el centro de su estrategia de IA La Ecuación Digital",
+     "fecha": "2026-12-04T11:53:12+00:00",
+     "medio": "La Ecuación Digital"
+    },
+    {
+     "titulo": "Felipe VI conoce los proyectos de IndesIA, la inteligencia artificial de la industria",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWUc1bWVRNmhyMGJwdmhCaUpaX2lUTTJjXzVBa0RKM21hdGVYWjdZNmFTN1RlTnRoMFRIQ0hBN0RmbE85SV9nbmdhbDdiUjhTcHF2ajZOSUQ5TlNQbzhoR3B6LWJCeHMzWHpqd0N2dmdqamRRZlZab0lGNHdtU2FLRkMyVUpZQ3R1elZUN2xMQ3JUZmhKN0xTOGEzYngybkRqNEhqV3g5S2xLMXdubzRKODFXMU5McTNRY0ZtT0RvNW9uTGlQY1ByWEFnRkhKU3F6cVHSAewBQVVfeXFMUFBxbXByZFJpWlB4VERRVVlRSlVLWnRHVGNSWXNOOW9nZ1RpUEhvVTh6TXoxNElBOWNzSVp0UXBnYzYycC0zX0xyYm9RaWJNRUpYbzFYNEpidHNGbmdVcEtQNXBoQ2p6Z0hCWkNRSzMzYVhKaTBUN3RPSlNEdWtYSmcxMFFCbEdLZ2ZJNWljQ1dHQ212RUo4OTZxdG1mUlNTT19aNDBLMjFKYTRrUU9NTEF5QklQV25Vc1FjbW1OY3NoZUYta3pZQ2xtTnoyeUtmMVI2YkU5STlER1N5b2dTMmZTNnBEZjNNdW1VTjA?oc=5",
+     "resumen": "Felipe VI conoce los proyectos de IndesIA, la inteligencia artificial de la industria Infobae",
+     "fecha": "2026-12-04T11:33:00+00:00",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "Han Kuo-yu aboga por establecer criterios y normas para el uso de la inteligencia artificial en el Legislativo",
+     "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JTU1LaWd2Q2hkVlZDZjcyV1NrN1g3SHVnMEJYaGZMVUhwS1djT25Rdk5rUXlkNERKTWxrYzhJQnhkTG9FRnlsNG1tVXhzSDU3aGthLVROdnJNWGZJ?oc=5",
+     "resumen": "Han Kuo-yu aboga por establecer criterios y normas para el uso de la inteligencia artificial en el Legislativo Rti 中央廣播電臺",
+     "fecha": "2026-12-04T11:28:38+00:00",
+     "medio": "Rti 中央廣播電臺"
+    },
+    {
+     "titulo": "La UNAM ante los dilemas de la inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0ptaGloenRVOU5TaHFSWG9GT1hGVGkteWE0cWg5QTlBUEhZSkhNWkFHd0t6NnZmQ1hwR3JFR01IcjI1ejdkdDl2QmFDbFJhczVUYjlkWUJaaVlDWm5JQjhXcVZ3bUdvOEVGWWluOHdmS29fY1l3cXNXMG9SZFpiUUt1dWpBM2xjWW9UXzY4OTcxQzRHbkZnQm93?oc=5",
+     "resumen": "La UNAM ante los dilemas de la inteligencia artificial El Universal",
+     "fecha": "2026-12-04T11:27:00+00:00",
+     "medio": "El Universal"
+    },
+    {
+     "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWsydXFXVW82WUJRR2loV004SE5LeW1PVmVjbTdiWEVwNHlya2RUU0dOeC1Bc1NERkFjTkNSUGc4Nkd3NnFMeFVHT1VqcTVUSlkzd2ppckVJekNacndwZzJ3LTE4ZVJpbWE4a2JaYTZBZ1FIUU5tUFhVSnJ1bnQ1bms2RzhUdHhQT2cxcnVMNXJWa19XZXd0WVNJbmhrdHhqNzZWRGF5NzBrUzNTV01Ta0RjazJNWkh4X2cyVWpKX3Y2UGE4T0xQRUU4cWdRS29GZWhvQWpOYkR3WVcy0gHwAUFVX3lxTE9OWU5QZ0ExYWdrdktLT3BSSGVtdnBfMnRQRmNmMHctR0d1em56RFVfVFRPZkJ3ZlhyUmlrQndSNEUwa2NPMjVISXZyQUpJc3dHQTJwa3ZiQ0RWMGc2aTRqTDZ4OU4zQV9FeTJIZ0lHMVRHRVltdUxXODZPcmhFRFFDUDhUSTBUYTVhZTdUbWM4R2hYZnFLU0JfWGVaTjZLaVFJakN3VUlzQWxQQVFubXBQbjJnZkRfQnlyMm1RZk5nY09ZTTEyQ09HX2dPZnMxb3VicTB6aEJGRkxBTkhxald2RThTaVdjOFhhWXlyLThfOA?oc=5",
+     "resumen": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía EL PAÍS",
+     "fecha": "2026-12-04T11:26:57+00:00",
+     "medio": "EL PAÍS"
+    },
+    {
+     "titulo": "Inteligencia artificial y computación cuántica aceleran la carrera global para proteger los sistemas de cifrado",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVDRRbXlNb0VLeFpSamxveEt3dGpfcjBoRm9nMlBuYmRzVndxeWI3QVpnZVhjWG9BLVJaTjZfc2tpTEcxdXppTHRoak4tczRSZktfMTd5ZHh4WnhGbDE4LUQ4SXdzNXNGYnI5QWcxRjZwd1FpMWQxZkw5MzJiXzFiaXNxek9EYVdBVUtzX0puMUdVSV93alBRYXhNSEhmVFBsWldyU0IxUldGRTUtd0d6eXRXUi0tVVBhWHFJQ3FBZWp6WUdGbThkY25NcjFNSUlzemc?oc=5",
+     "resumen": "Inteligencia artificial y computación cuántica aceleran la carrera global para proteger los sistemas de cifrado Portal Innova",
+     "fecha": "2026-12-04T11:22:00+00:00",
+     "medio": "Portal Innova"
+    },
+    {
+     "titulo": "La Voz lanza “Impacto IA”, un nuevo vertical periodístico para traducir la inteligencia artificial a los negocios y la sociedad",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObHVfUldBNU5panFUOHQxdkZLY2w4WHlEN0xBMHBGYmlVTTZzTEZKZzhqa2I0dlNqZlFSUE9kczFzb3pKdE1kU3FuU19Zb25JYWhxdUc3UW53R2JzRmlyTEtKUUdOYklEOEo2ZWhMMXl4YVkyOWszVVNaQVV4TkkwZWNyajVkRGYtRTVTSzU5NFF0RFhETWFuMGNjVTlObmUzUVRxTVZ2UXVXRHI3ZnhBc1IyUy01VDZOYkljTko1SFVJWlVraDVlcnB2ZEhuNUZ4eUpNSkpEUzhMUGlSRlZjQXduaktuWk9JZi1MVHZFTFRfdzloX1hYSmJR?oc=5",
+     "resumen": "La Voz lanza “Impacto IA”, un nuevo vertical periodístico para traducir la inteligencia artificial a los negocios y la sociedad La Voz del Interior",
+     "fecha": "2026-12-04T11:16:13+00:00",
+     "medio": "La Voz del Interior"
+    },
+    {
+     "titulo": "Las bolsas emergentes caen por las dudas sobre la inteligencia artificial antes de los datos de empleo de Estados Unidos",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQlhqbEctSGROcFdNM1NRMTFPRExJQ1cyc2tzVXB4RGRTWmdpX2dyTTdQZjYtWER2bm8tWE5ScGlQLVhrN2psVlNvbVZlc0lVdm9Td0Q3RjF5X0QyUkoyeFNKZm9yaG1pSUsxS0QtYVZDTWhCa2VOTGJxMzhqUWhNclJ1ZEhKY0NCaU94aUhITmJPRVlZajlVYWlZbjRtM0ZyZDBUdjE1ZTlPM3hSQldSN0JOZ0pEU2w3ZmZlRFgxdWdmR0xfODdFRjI1SF84R2FyWDF0UlJMc3BsWlA4dXV2b2pGWXZ2OV9kRU9GSQ?oc=5",
+     "resumen": "Las bolsas emergentes caen por las dudas sobre la inteligencia artificial antes de los datos de empleo de Estados Unidos MarketScreener España",
+     "fecha": "2026-12-04T11:08:02+00:00",
+     "medio": "MarketScreener España"
+    },
+    {
+     "titulo": "BlackRock anticipa una nueva era de la IA y revela dónde ve oportunidades de inversión en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQlBuZ1I0VUM2d3ZfX3VZakVPV2pXQ3pPRDZwd1lqRFpkcThPNmhycXJKOWxyREhRQ1N5dTVvY2g2TklUdFBaaWFvZDFxTkM1RXhjRTF2TnhFLUM3WkFhS2ZBdFF3WEc3ZEQwbjZ4bmc2Y01SNVZBTzRnWExOTTNFSFp5WUx0ckZhVUtrUlBKeVdaNkp4cDhNemZaZVBEVjM0dkVnUGhaR21vWHd4emxDc0hkaUVRRmtBN25PQkNJSVpjWlNudllOb1lGaE1Sb3hENFo1Z3ItR3I1T181dnJnWTBoLTbSAeQBQVVfeXFMTkJQbmdSNFVDNnd2X191WWpFT1dqV0N6T0Q2cHdZakRaZHE4TzZocnFySjlsckRIUUNTeXU1b2NoNk5JVHRQWmlhb2QxcU5DNUV4Y0Uxdk54RS1DN1pBYUtmQXRRd1hHN2REMG42eG5nNmNNUjVWQU80Z1hMTk0zRUhaeVlMdHJGYVVLa1JQSnlXWjZKeHA4TXpmWmVQRFYzNHZFZ1BoWkdtb1h3eHpsQ3NIZGlFUUZrQTduT0JDSUlaY1pTbnZZTm9ZRmhNUm94RDRaNWdyLUdyNU9fNXZyZ1kwaC02?oc=5",
+     "resumen": "BlackRock anticipa una nueva era de la IA y revela dónde ve oportunidades de inversión en 2027 Bloomberg Línea",
+     "fecha": "2026-12-04T11:03:47+00:00",
+     "medio": "Bloomberg Línea"
+    },
+    {
+     "titulo": "Inteligencia Artificial y Ecología Integral: Luces, sombras y el cuidado de la casa común",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZWg5REFPSXJUV1ZfQnZ2NVp6RHNfU2IxUnZpd3NGMWVrNmE3TldyS3FYVGI1NVR5alRnWXk3NTdBbUc1cGIzWU9mN0R6NzREcHlnZzAxRkdsQnBGaXVibVJ2ZW1jM01RVC1ubUlUOFdOQi0zdV9VcjlNM1RxOVdpbDdxSUVMdGV3Zm5qWnJiclV3YkwzVG1tWEVxVkdwekpyRGQxYzhKV3lwZDlmWndZUXhoLTlKRmdRTmxPNzRyNmcxVkg1ZUJiVWFHU3Vod05GWVE3c1lpdmU2M2dOSnJ3NnRyLW9JYThmTDVDRDE2OXZMa1VGMGhaSlpLci1PMGVKZUE?oc=5",
+     "resumen": "Inteligencia Artificial y Ecología Integral: Luces, sombras y el cuidado de la casa común Conferencia Episcopal Española",
+     "fecha": "2026-12-04T11:03:34+00:00",
+     "medio": "Conferencia Episcopal Española"
+    },
+    {
+     "titulo": "My channel, otro intento antihumano de la Inteligencia Artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGM0Njg5U19nbjZrYzVyUVRwQWFibjlxb0FXRnpvUWZVNl9rdWxaeEZfNlhaNGJFNXlzUEI4MHU2UWljeUxkWGVULVZWX0pISW93R1FUY01oZmNuSUF6djRtZEVkQllqYVF2R0VNZC1BLVRQRGNOaXZRSmljSTJvYVNUeDRDdXdrdkxEcnI4MVlJUWZ4Tzc1QUk5WFlTUHV2aFRDNjFpVl8zNHJ3YkI3b2psYVJhUm040gG-AUFVX3lxTFB0c0YwdFdfeG1yamphTkJoMmdPUkpmWWdlMUltQWFWOERKR2pJM09wQ2M0c1N4V0VtTkVhQ0dYRVJYT0hBeTlnLS11TmQzOUozN3UwWDdrbjJIMFFKQ2o0cTVXbVp5XzdnZGhReE9HazVsdmgzQ3JIbTlRMTRNcjhZZllMSThWZjExTjJ2RjJfM3ZmX1lLWlIzOV9URkRta282UmpPMFJ3NHVFcy1pWmlibDRCT2JWTzl6dWpHV1E?oc=5",
+     "resumen": "My channel, otro intento antihumano de la Inteligencia Artificial Mujerhoy",
+     "fecha": "2026-12-04T11:00:01+00:00",
+     "medio": "Mujerhoy"
+    },
+    {
+     "titulo": "La inteligencia artificial pone en riesgo el sentido común",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTVIaFlTdVp5cHVwcm9lOWpuM1Ywd1JSdDFYdjh3RWlUYmdFZ0RxM0NqNGlyakNXZ0RxTUdtZGRxZDFIV08zU0xJTWRGMlNobEY4NXRxNFFMTm5RNDhWc0dNOWdTQmx1YWs3aDNwUmtvTm0zQ1oySnlCSEY3elNVMnFZLV91ZnJvT216RDVOWE5xZWtfeS1qeHM3SWlIZ0pZbGNGVjVR?oc=5",
+     "resumen": "La inteligencia artificial pone en riesgo el sentido común vanguardia.com.mx",
+     "fecha": "2026-12-04T11:00:00+00:00",
+     "medio": "vanguardia.com.mx"
+    },
+    {
+     "titulo": "El Cabildo ofrece una masterclass gratuita de inteligencia artificial y Canva a jóvenes para mejorar su formación y empleabilidad",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUE5TdWZ3VWhuRUx6c0xSdlI2WGRJNkluR2dJZFRGX3hhMGFKYktsc1BSWW8yUVhtTFBBQWZfVElwV21rb3lDX3d4UmhOanc2NE5OOE56bXh0RGdUcVJTWHFuNFJpN3pIalo0ZTNnWXY2YnVETks0TWhqaHR3NzB0a2NXVkJzeS10UGFqazItOXlLTGxub01oWTBxMFpwdw?oc=5",
+     "resumen": "El Cabildo ofrece una masterclass gratuita de inteligencia artificial y Canva a jóvenes para mejorar su formación y empleabilidad Diario de Tenerife",
+     "fecha": "2026-12-04T10:47:13+00:00",
+     "medio": "Diario de Tenerife"
+    },
+    {
+     "titulo": "Julia Roberts entrevista a Taylor Swift: la advertencia contra la inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcld0U2pMMEJBZ0p1VTJaSWJxZGQ3OUpRUTBPUDd6bW5oRnpfWmlNSXlzR3otS2kxaHhYdDZmeG9Fb1dTWHZ6c3lkNGdoTGFTczJqLVA3QkhKRGxPcERpWGdxTGl4VmFwREtZdTc0RWhxNllGcFBqTFVvZW5BUUpScmZSVExaTF9ET2pRMG9VM0VoQWNnSG9PVkV3VnV6NEdSYm13VlFabERZOGtkOEdYYzY4QlFPUWFWN2k5cHBxZlpaUTEzUTlLZmRocWhUbXNhRnllR2R4MVJqQQ?oc=5",
+     "resumen": "Julia Roberts entrevista a Taylor Swift: la advertencia contra la inteligencia artificial NewsDigitales",
+     "fecha": "2026-12-04T10:30:00+00:00",
+     "medio": "NewsDigitales"
+    },
+    {
+     "titulo": "Las acciones tienen dificultades, ya que los temores relacionados con la ciberseguridad y la inteligencia artificial afectan a la confianza de los inversores a la espera de los datos sobre el empleo",
+     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XTUh6ODNjSFBKd0NzcTlURG1VSklrZjc0M1lCQkpmWUZjdHpFRm84YjBva01aZEptZ2ZIUlBwQi14T09PbGVKc0ZURmo5Rm1RbGgwUVBkSTBYNURKZ3NpVlF6Sy1iV2RUTGRERmlydlNGNzlOejc4?oc=5",
+     "resumen": "Las acciones tienen dificultades, ya que los temores relacionados con la ciberseguridad y la inteligencia artificial afectan a la confianza de los inversores a la espera de los datos sobre el empleo TradingView",
+     "fecha": "2026-12-04T10:22:36+00:00",
      "medio": "TradingView"
     },
     {
-     "titulo": "Meta pone a la venta el dispositivo de IA Muse Charm por 299 USD, con cámaras, pantalla táctil y 5G",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVnk5TG8wS25pam5MQU5OeUxpSG9OSnh5MDM1SmoyT3pTQ0hoTU1RSE8tMHBiMFZEOTFGZEt6Ukp5Mkh2QnRrYTZRRXYxWnhxWU5hMVRkcXRINXJaazZKZ0pmUWdSOW5IY0d3RnFvSHVZT2VfSmFfUjhrV1R3bGFsdVFfV0ljLWJIa09ZbzB2RGpQXzRaa1lFajRFd1RxQUxyNlZMSVhMcjFwazNhVWlScXJqLS1vVXl3bFBUWVNDb1ZfalhFdmJsaEhlbHI4MTQ5ZWI5VF9n0gHwAUFVX3lxTE5pYThucHFfTkNtcG9EVHBJandGbUc5WlNqd1dKRmFjMDdjTWxZNnRFeWJlcHk0OGRLTXo1RFpPano4bkp2YVlsS29waDYyZktRcmh6U3gtR19kZFBwUk5YWno1eXJmZWNrY2VjZGR5a0stMVg1b2dYNVBqNjZYbE5mRGthMmhNZF9YVUhKZ1FINmlDOWJNMW95bkVmRTZ3OV9iQ3duZFhYR2x2d2JuWEtseFlFMEFBR1NQTmUyQTdqd3ByUHVkVWhuV2tkUjBEZy05dWhuM1JyNXhwckRLMVVteF8tVFVOdkNsQ3hKZ1Z5dw?oc=5",
-     "resumen": "Meta pone a la venta el dispositivo de IA Muse Charm por 299 USD, con cámaras, pantalla táctil y 5G Infobae",
-     "fecha": "2026-12-03T23:06:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Maxge OneAI: nueva herramienta para cálculo de cuadros eléctricos basada en la Inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdktqRkQ4VWJER1Jwc1FsMmpjWHExTkJyLXF3S1B0dUxBY0Jwdlh2dnpnTGdheHRPRm5MTE9SNF9kM2FaYlhrT0M0ZlRCWm9mMjVUcnNVR05HZDJmT3UyMm80N3ZnZWExbzFJYXBHbGJ1WXBqZkx6QTdwczBVQjZQLUM2NTJ0MWdtYWhHMFI0OGo1UkJqZmNWM0RkeFE2M0txclJJYk9CaVpyTDgtczdzUGQ3VUtMVEh1ZFBtdUNqOHJnMkN5bmRhVEhNaFRvTnNXYllFMUw5dkdXOHdtWUdxaDlR?oc=5",
-     "resumen": "Maxge OneAI: nueva herramienta para cálculo de cuadros eléctricos basada en la Inteligencia artificial CIC Construcción y Arquitectura",
-     "fecha": "2026-12-03T23:04:35+00:00",
-     "medio": "CIC Construcción y Arquitectura"
-    },
-    {
-     "titulo": "Un posible avance de la inteligencia artificial en criptografía disparó alertas y hundió el precio del bitcoin",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3NPMjBzbG9PUUlxdUZyeGZJOGRHaEVYSFRnVnZVSnZyRzktMk9oNVd2aVJNaTNrVVRvN1dNNUFYMWRxbUszbUlwZHVJU2ttSGxEWEVlZFlWNmVteVdQVlNCRG1wbWhYMlZTOFZhZEhTUmEteGd4ZmlXZksyZUFUVl9YX0FWd3JCV2hCdzh6SWE4ZnhmYkZiY2pWLUFwYzhlckhYMWQ2a3FfMnJ6b3UwTFBwNmo3YTIwYi1tZ0MwaWRkam9pYXpJaG5xbGt3UloySkVIYjdoYlBKR0lM0gHiAUFVX3lxTE55U0dFZ2dvVG8tS3pZNXNNbjdpLXpLQk9SblBfMFBoT21DeEgwa0FLdDZCbWlpMV9INWF2RFBQLU53R2U4YnAxdWdpdnNwNDZRZ3hqdnpxTEstWXR2cHZhbnRnbTVTbGgzTTAyR0tzTG9zcWlaSnZQbXpOUmZZSHNoYVo5MXowQ3JhVm15VzF4UDVod2FndGdkNDJmUWZVTU13bXVLVGlzNVhDemxBWkdkdlA2WjhLYnJBMWsxWVVtYTdTVmRldVBTeHhHelNWUmZBelpDSkVqaXhMdWpxUkJZMXc?oc=5",
-     "resumen": "Un posible avance de la inteligencia artificial en criptografía disparó alertas y hundió el precio del bitcoin La Gaceta",
-     "fecha": "2026-12-03T22:25:54+00:00",
-     "medio": "La Gaceta"
-    },
-    {
-     "titulo": "Corfo abre 388 becas para especializarse en inteligencia artificial: ¿Cuáles son los requisitos?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUDMzUU84Wl9PaGpTUHRZVUFoQWo4SWg5akcxZmhldlBKZVBzbFNQTXhqQy1SWklzcmFFek5CXzUxbTlaa2ppUUZHd3lCS1BVYW5oWllWbkt2N19sOXF1MzUzeUI1T0l6OFE5NmxxMXlCRWN0c1lLa2otbkdBdU1VOUpPbGtBTHd3RTZjX3lzSlEtclUwYWpJODlheDlQUWxVUDEzWExUVEV2SmFRM3FsVzNVM1pBY2pFYmcydG9TY0loVGZGUXY1VA?oc=5",
-     "resumen": "Corfo abre 388 becas para especializarse en inteligencia artificial: ¿Cuáles son los requisitos? CNN Chile",
-     "fecha": "2026-12-03T22:18:51+00:00",
-     "medio": "CNN Chile"
-    },
-    {
-     "titulo": "Jensen Huang y la controversia sobre IA en Irán: entre geopolitica y tecnología",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRThneU1UUlpNYWlOZWZsMmphOVlkSHBoc3ZiRjlJbFNIVVN5N0dSdHZIY3pqdTFxQVhKVjFSZUFZNjJSdDdOT1NJaVFJN3BBUXJxNEl5eUl1NVlvMUtNNHh3em9odl9tVVQ2V1RydFhaSndZajl4TXJ6bnJadTN1TVBNcUx3bDZ0N2JadG8tU0FyNWlPSWxCLWxRdzlzQWpVTVlNakN0UjlRNXdDblR3QzU1YnBUaXJzWDZSZVFYOWgyQdIBxwFBVV95cUxNMHozWHk2WFNJU05neE55OC1BUXc5SFd1S1JtNVVyRkRnN01RdlE1T3MzV04zeVJ0NUNTVTM2Wm9zdEFOT2hVb3dfeFlpdFNud2p6ZHJqZVFsNWVVMzJSbmN5bHNuR1FnT0p4R0pORkZoeWU2WkQwZURRZDlsN1lFX0gtTWlZZi1BRGRqUWJkeXk3Z2tvaWVhSm5vVkZ5MTNhTHNPOF9qMndiMk9QTUhqWkdYelJQaHJPQVluWW15Qk5oNklWZjNV?oc=5",
-     "resumen": "Jensen Huang y la controversia sobre IA en Irán: entre geopolitica y tecnología Negocios.com",
-     "fecha": "2026-12-03T22:13:15+00:00",
-     "medio": "Negocios.com"
-    },
-    {
-     "titulo": "Las 5 predicciones de Werner Vogels: de la computación biológica a las interfaces cerebrales",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWjdXZDBmNGdZMkxNVmZoQ3dOS2dadklnSVVMZXd1c3ZZMmtUT2IyWExDY0pkcVEyMlJQVkllSFJ5OXc2SnFEOXRsZXhmZTdUSWZMLUJNSGdQUXpweFlWQnVUTUtMc3lIRnhycWZId1E1SzBSMlpDN2Y5aVRhMnllVm1UZGVyamROdW56SDlFeHhQRG1ZelRRMzVINGhhbnI0TVFGVzRDUWwxNGNkTGVvUlRza1o5enNoaFBLYnB5cjM3cmFJNzQxNkJtWjNrRkJkc2UzYXlLYw?oc=5",
-     "resumen": "Las 5 predicciones de Werner Vogels: de la computación biológica a las interfaces cerebrales ITSitio",
-     "fecha": "2026-12-03T22:09:08+00:00",
-     "medio": "ITSitio"
-    },
-    {
-     "titulo": "Fertilidad e inteligencia artificial: así mejora la selección de óvulos y embriones en tratamientos de reproducción asistida",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeGUxYzZUZ2h3RFJJSU9ZNkxIR2s2RERERGJPM2twVFJnYjM0emhLUVlqc09UczdoSGN2OHZLYlZNcWxfRm03TDZvZFh2UTFCdjZ5UnY4UTFqcUFkTUYtVkhWTFdQaWxlOE1zM01rM1JrV19SUmV6Y2thZ1dUT2g4NF9SS25NYTl1ZEwzdmo0ZmJIWld3ZTA5QllVT0Z1M0ZrZTAwbXdSNGdmd21RMWNZaFhYanFfOWVlMi1hdjd2bG9sc1lWeHFnLXU5VTRraHRTR0NDRTZoTkRjd0Z6NFJLUmQ2SGQyTHE0T2VGNUc5V0pTQmJjNVJz0gGSAkFVX3lxTE1WeGlvZHpyMDk4ODdZaFAxeDJDeVpGUU5mc01zNlNpcy10YVpxdERBY2p3QUJJSDhjY1Axb1hQT0ZGQnRTUm1nbTVZdnRvZUdPa1BsUVROMy1xOGYzc2VXcUJUcnprVWhqVjBpcUZoU0FDamhKQzdhVVFtWG1UYi0xZ3QwNGk2S3VSa0RWOEZJRU9TMnZYcWg1QVhFbEFDUURONF9iM0syS21wVmNMSExPM3plZEM5WjRtLVUwT3RHekJpbDVOdFQ0TThhemZlOXNqRW4yS1JzVEtvMzlRMmFzQXpOZFdnX2hFcWdjU1B2WEQ1MGFYTU1jYnJHdmRxdWJsN0N0b0xRdGk4dWJWd2l5NUE?oc=5",
-     "resumen": "Fertilidad e inteligencia artificial: así mejora la selección de óvulos y embriones en tratamientos de reproducción asistida Infobae",
-     "fecha": "2026-12-03T22:09:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "EY factura US$57.000M y sus ventas de IA crecen 49%",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1l3UWFFQ3ZDMU9zbW13akdQT1JUb25LWHFZdVlHbW1LdVVMaGROZXl6cGFzVlRkSVNUNHg5VnA2alpmaDZWNXpiZ2xidGdESVR6eGxGZFJKSzJyX3ktSGJUUDUxdHk0R0JjLVl0S2JWMmdkTXFCTnJHMENHNURUUmsxc09aZXc?oc=5",
-     "resumen": "EY factura US$57.000M y sus ventas de IA crecen 49% El Ecosistema Startup",
-     "fecha": "2026-12-03T22:03:28+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "titulo": "La IA como “saqueo masivo”: jueces, periodistas y editores debatieron quién controla los contenidos",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaVRCRmFObXVrbVpIdHFqUUFZSC1YNVNlM3FwXzFHUWtuLW9Oc1VtTkc4bmNON0tkTjBuN0lCaDd3MkFZT3BORDRpMFdTU2VIYWdwUHVGVnFndkJ4RHlBT0VfNU9fY0Z5WlRnWGQ0dUxwdjJhWWFudDAzekF1bVJmRkZiRldpS0I1WS1UNjJ3ZTBfLXhObTdad2otYkJvUGVYUW9FcFl1X0RiU0hGTDFqb1Q0eXN1WUhwdzFpRlp4TkZjUy00d0M3WXZLeExxdzgySkQ1cEo2NFItQdIB9AFBVV95cUxPTDFpUnVqQmplLTFpUUZHYXhuUWxTRUduNlZKczVoNExHb0g4N3NYSjd4aFNEbFRyVUVNVF9IcTNjSXpkWkxoVWRmcE5yWU5WMFlJUmJZc1RMcU5BdGRjampTYVoyc3hOVVhTaTFvR3ZCYlF6T2RHTm1Kem1YQVJ3TG9oUWZkamRmN1dTcmxnaUpMTDl1dDdnQUhQUjBBUmRFUThINXpkTHo2cXpKRTh0MmRhc2l1YXZIai1fTDNTbWROb2JicUU0M3NOQjdLSVNjU3NSTHNhby1fQUVGVUhtQ1dLOTBmRHA5QmkzLV9FTHh0ZWZH?oc=5",
-     "resumen": "La IA como “saqueo masivo”: jueces, periodistas y editores debatieron quién controla los contenidos Infobae",
-     "fecha": "2026-12-03T22:03:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "JORNADA BURSÁTIL: Arrecian las dudas sobre la inteligencia artificial y el sector tecnológico",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk1lWVFhb0diUjZqbUNfSDVxV2JjaHJ3MUd5NXVZMktXNGQ0WUZBbHFkS1ZQYjRqWnFBcndWMUdUS1BoUmpwcW9JMFp5Nk5oZG1Ib2dxRUJwS3dad1F6ZkdzaUhNam9uNm9WbHByTng4XzhPYmJIQm9BcGFRdGhJWDgzRi1TUG95dTZjbngzbU1uM1o4c0Q0T1o4WXBlX1JFb1lNX1hadFNCMThCcTl2R0ViM3otSTZnYllpaGxaNkFIUVl3LUwxTUdSX0U0c0sxamNzelZQUE9uQy1yNHVoZ3hn?oc=5",
-     "resumen": "JORNADA BURSÁTIL: Arrecian las dudas sobre la inteligencia artificial y el sector tecnológico MarketScreener España",
-     "fecha": "2026-12-03T22:01:36+00:00",
-     "medio": "MarketScreener España"
-    },
-    {
-     "titulo": "RDEco: qué trabajos puede reemplazar la inteligencia artificial y cómo deberán reconvertirse los trabajadores",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZFBrMHJ4b0hIci1nd3FXc2x6NVN1R0xyajdNRDB4d0hNZkxTZTBKckVfc29jWUplOGN1OHhJaVgzU25aUEF5MFVCaFY1YlN1UGhGbjREVHVCUjNQM3hTVGRjT0tWY1prWm12NzAzNzNxSENfVnFKNlB1NVpCeHJQdXY1ZDYxZHhNN2FPNzdjS1I5MUpDdktIZnFrWW9RaUdEV1JEeGdsT2VDdXptVWh2NUZfb0FHOTN0eU1jMmN1Tlc3YTY0bE9idEhzLVh3am5kTmZQQjFZYllXdktPOVpjV1ZfZncxOS1NN1cw?oc=5",
-     "resumen": "RDEco: qué trabajos puede reemplazar la inteligencia artificial y cómo deberán reconvertirse los trabajadores Perfil",
-     "fecha": "2026-12-03T21:56:58+00:00",
-     "medio": "Perfil"
-    },
-    {
-     "titulo": "Amazon exige aprobación previa a juguetes con IA para niños",
-     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeHJsVEFubEFMakR5ejlGQWgzZnl0WWZnZXcxRUJPenF1cTZ2ekl6WTFzSkJ5cVhLUXpCUGs1LXJLb2R0VzhUSW1uclRsZmJXOTFpbGlmVUN1ek9TeHdPS25sYXpocmVNY013d2FMTlZWcS1FdGlxZ2tjSFVFd0R6WS1xQndTT1U0SmJLcEU2MGdDdlpp?oc=5",
-     "resumen": "Amazon exige aprobación previa a juguetes con IA para niños El Ecosistema Startup",
-     "fecha": "2026-12-03T21:51:43+00:00",
-     "medio": "El Ecosistema Startup"
-    },
-    {
-     "titulo": "La invasión de Ucrania abre la caja de Pandora de la Inteligencia Artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQmNkR3Z2RGN6a1loZjZ3eGRBdmxiVzFXcE0wYjItclk5MDdDQldlTTFIbW1vYnk3dmFsYVUtb2xqUlhZMkRPN0hpc29tZEY3SnlIdkhDR2VUazQ4Vk9ibEZvVXZ1d1hteTFITWp1UXBIcEJxcTk3SmZPTExuWDA3ZnZfZ9IBgwFBVV95cUxOaExXZ19JT1A4UGNlNjNiX2JmX0QwdDIxMmpJUHVZZFRRQkswaE84dU1ZQW1NTHF3clNUS2syQzYtN1ZFWHFfSjFNcF9GOHowNlQ2R0FwN0FyYXJUbXBFUFdLQzV6amwwVVBiM3dZdkhzbkoydXhLci1VdndsUEk3a0d3WQ?oc=5",
-     "resumen": "La invasión de Ucrania abre la caja de Pandora de la Inteligencia Artificial El Mundo",
-     "fecha": "2026-12-03T21:41:25+00:00",
-     "medio": "El Mundo"
-    },
-    {
-     "titulo": "'Ichi The Killer' tendrá una película de animación desarrollada con inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWRyWDdNS0ViSkxzWUJ0UlMzaGowM1V0YkZMT1lBVGpFNHJKUjRIekcxQS16QnZCczA2VGw2Mk5LMFYtS09RZzRkZDdlRDJmdjZ4bmlpMmdjMVlUM2FldE1hNjNMa3RRT0lVVjZac0FUWmpkWjZJM0pHTTkzdDhTcU5kcHlwQUtRV0NraGZWcDhQaVoxTmJZbUNHemI1YzAxM3ZiekdVVmpwVWvSAWRBVV95cUxNbGFfTGhFYkpBNFQxYmVXTXRUQUNIdktPcGZaMVREeEYwODNWcTBnS1hHLW1ia3NCLTd1Z3JXbG9VU2Q5VFVUSjBmbDZ3T2w2a0taSUJuREpQVkxRdkU1VE9lUWIz?oc=5",
-     "resumen": "'Ichi The Killer' tendrá una película de animación desarrollada con inteligencia artificial Aullidos",
-     "fecha": "2026-12-03T21:31:00+00:00",
-     "medio": "Aullidos"
-    },
-    {
-     "titulo": "Opinión | La carrera por el dominio de la inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXpoVTROSTV2dTJ2SVNaXzF1T25tNXctalhMcTl3WGgtS1VVNXZiZEZNWWhOVVN3OFBaVGF0T2VCWlpiRjItT1piTGg5eF9VNEg3MHQzSFExdHBETVk0UHR5dWtYbW05eGZKZ0pQZDFBZFFfNlBraktQRzI5bGlDWmZ1UVJaZGExUVRab0ZkX21sU0JDVkRQa2ItY0RsN05FR2puc1c4SjhVdw?oc=5",
-     "resumen": "Opinión | La carrera por el dominio de la inteligencia artificial El Nuevo Día",
-     "fecha": "2026-12-03T21:30:00+00:00",
-     "medio": "El Nuevo Día"
-    },
-    {
-     "titulo": "AI Content Fest, un evento gratuito donde emprendedores aprenderán cómo crear contenido con inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UY0QtZm9wcElMVE1VRi01YVhtdVB5WjVTb29HQXJRYUJlNzFOd1RiQnJLS3JNYjc4SUhDQ0ltanF2WVYzd2NrdlF1bE9Xc1BHZXBhZmkxX0pFTkVlTExtRFVpX0J1QQ?oc=5",
-     "resumen": "AI Content Fest, un evento gratuito donde emprendedores aprenderán cómo crear contenido con inteligencia artificial Mercado Negro",
-     "fecha": "2026-12-03T21:18:00+00:00",
-     "medio": "Mercado Negro"
-    },
-    {
-     "titulo": "Alerta mundial por la inteligencia artificial: gigantes tecnológicos piden cambiar el cifrado",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ014RHYzdkFtQmd5NW03UDBoR3J4bXV5ME1ZM0N0MTBTVWQxRVFrNnU0N19kcmRTeWJJaFAxanNSS1BSX3d5TlhyaVVhY2IyUVNWd0J6Rk5lZFptdktxNXgwdDRuRVpGeHdXUkxGUEpMdS1RMlp5Wjg2VktqT0NDZk8xTVJNRGNpM2pCb0M3Tmo1MDM4UmpEUzNya1RORmxMMGFBck5rclFValhOdXBwWnJUSGVtY1pBN19DX1ljdEVfdEVxUW51WUZscTI4dDB4Vk9mOS1MM1ZCelppNzBn0gHkAUFVX3lxTE04SnhickxtQk03QmY0U3phOWJjQmxmUWdYS2U0NGNMOVJvSTZPV2lYWTNSeERJZVFrc1ZMajZmZWhwU2xGaHFycndFU2lzLS1GbTRlOHp3Rk9BdVpCa2ZuWThFS1ljbldXYVc5WWRIb0tVM3BTUEVlbkhSMkVkYl9TV0pxNzV1bWNTN3FsMDFQRTA1TWNTTjFrcnZLdUxnc0NTYTRoMm90aUd4ZEVLcGNkaU1XM3VDZmh1dzdRQjUxUkZISlpmWERPVDFYbUx1blQyRERfSHFmT0VWdS1lbXNuQWVJQg?oc=5",
-     "resumen": "Alerta mundial por la inteligencia artificial: gigantes tecnológicos piden cambiar el cifrado Cadena 3 Argentina",
-     "fecha": "2026-12-03T21:11:15+00:00",
-     "medio": "Cadena 3 Argentina"
-    },
-    {
-     "titulo": "Claude descubrió una avería de auto al escuchar su sonido por 2 minutos",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVVXOFpMZjZqdDFJMFRiQzZQVWZvZzRsZ2RFOTB1aXNuWW1XNUt4MmcxSHNzQWlEVnVyTG1HbWhCVzZ4ck56MXZRSDVIMVp6YklPUURQNHJSOHV4SnoyQ3NmMXdFc1g0Mkl0eTV0bVFKUTltSmY2ZWNJZXp3SkNnWFhWNTJ5OWRKeDJ4b01sV3VKUHByeGYzY1VyNnpaMzd6Q2U1ZTZQU21lbnNadXV2SlV2MNIBzgFBVV95cUxPZkpoM1RzbDROblBTOG5nbE94TVhYSnZHOG5Xcjl3ZVVocG9WY1lBQ3hMMTEwMDRGZXVtcGY5QVpmRmZzdXMzc1A0cWNnNU80Z3NoYTk3RENfdm43Y3J4c1dLZEFnM3lUNHR4S29OV0E3SWNNTUtucTRzMTVmZzgwU1lRcUxhUWZMOWx4Vno3QTU4SW1wcUstUnktWmJBTVE5czl3N2hGbDE0Vy1ydGxsUVlJLTY4Vk01cHNwNGRjTE1SSlhjZFViSDZqQXBuUQ?oc=5",
-     "resumen": "Claude descubrió una avería de auto al escuchar su sonido por 2 minutos Infobae",
-     "fecha": "2026-12-03T21:00:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Xiaomi presenta su particular HomePod mini, pero con pantalla a color e inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTmVsVGlmNFk1bkZZbldJU3dRVF83R1lyeVJpS1plRDFKeVF4WjFjLVoxdHE4TEtfdGxqMm1jMWxOMi1hS3hoMnRqOFhxTEJfWHo2WWU2NjNqSGpkbzRmXzRNZ1czY3BLNXhsM2VhWGZzSDhJMThEd3FvcVYtUmtPUFZCcVVDTmstSFpFbGVBRjZhN2VON3VLT255bi1rb2JBSC1ONGUzdDNyUnpQcTNVY1BHV2RGVTg3cldiZEFXeGVkUWc2aGgxRnpGa2NPMzlfeGVuMDNKU1NSOXBwZ0FZU1JwaXhaSjBqRi15TjdR0gGCAkFVX3lxTFBkcEhZWVJiRzdveVl0S0hYc3VfRk9ROW1rRGpBVFk4cFNDZmJMSHk2OXd2MUlWbTYxNmYzRm1TS3NMMDVCLTBRRmRWVVZ3NjZ4Nm5yR2J4cnVia1NmSklNdTFjc20xcTNCc1FOcjAtaG03UmFBNFZieXlsWTUwb185TTdfMElDei1sNWlnTzBLUWtENHFDWGtiQVlMZW5FMW9qN2JuTUFOWG1HeC1lQ01PSC01NXE2cVdoQUR0cV95SnZvNXpPYWVGMG5FcmdpelJvSE9FWkktWHhnSU9PZ0tVZThFQ1hyN2F3ZU5jeE5BM3N1Nno2RGwwbkctZGZKUnB2UQ?oc=5",
-     "resumen": "Xiaomi presenta su particular HomePod mini, pero con pantalla a color e inteligencia artificial Cinco Días",
-     "fecha": "2026-12-03T20:43:36+00:00",
-     "medio": "Cinco Días"
-    },
-    {
-     "titulo": "Anthropic se dispara un 66% en Bolsa en una semana desde su mínimo histórico y supera los 1,6 billones de capitalización",
-     "enlace": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html",
-     "resumen": "El gigante de la IA, que marca nuevos máximos históricos, podría entrar en los próximos días en índices como el Russell 1000, Russell 3000 y Nasdaq 100",
-     "fecha": "2026-12-03T20:41:33+00:00",
-     "medio": "El País"
+     "titulo": "Día Internacional de los Bancos: cómo la inteligencia artificial decide cada vez más quién accede al crédito",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem01VEhVcDJIdXVyUWdTMHZNU1hjZkVLN3dCbWYwa3UySnFvd2VfaWdUQy1UUnp0RjFER1d2aHZWVHBaS1FBNm5Yc1hDdE5WM20zZGtTQjFFZndSV3VLc0w4UktpR0h2TF9MZG9TdWZYYnRoUUFIOFBTQUtkVnV2Qm4xVHNZeUpzUkh5TFpnaWcxc0dkU3NQeVowcEozczFHS21EMXZxSVV0LXhkdTdKcGdYSUxlbTFSNWRfQ3pCa0t6SW1GSXltZzB2VHpublk4bDhyTE5hQ2pqOU5zN25NNXo1T1NMTkx5a3E5MEZqcDZuN19KUnVtWGhVRFo?oc=5",
+     "resumen": "Día Internacional de los Bancos: cómo la inteligencia artificial decide cada vez más quién accede al crédito Rosario3",
+     "fecha": "2026-12-04T10:22:00+00:00",
+     "medio": "Rosario3"
     }
    ]
   }
