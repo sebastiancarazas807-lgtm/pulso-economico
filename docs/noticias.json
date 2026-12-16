@@ -1,11 +1,102 @@
 {
- "generado": "2026-12-16T03:52:46.502776-05:00",
+ "generado": "2026-12-16T05:55:47.366699-05:00",
  "saludo": "Sebastián, tus noticias del día son…",
  "secciones": [
   {
    "id": "peru",
    "titulo": "🇵🇪 Economía del Perú",
    "noticias": [
+    {
+     "titulo": "El Niño pone a 4 de cada 10 peruanos en riesgo alimentario, ¿subirán los precios en 2027?",
+     "enlace": "https://gestion.pe/economia/el-nino-pone-a-4-de-cada-10-peruanos-en-riesgo-alimentario-subiran-los-precios-en-2027-noticia/",
+     "resumen": "El fenómeno El Niño amenaza con encarecer los alimentos durante el verano de 2027 y prolongar las presiones inflacionarias en Perú. Economistas advierten sobre el impacto en la canasta básica, el consumo privado y los hogares vulnerables en caer en inseguridad alimentaria, mientr",
+     "fecha": "2026-12-16T10:45:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Mercados e indicadores – Hoy miércoles 16 de diciembre",
+     "enlace": "https://gestion.pe/economia/mercados/mercados-e-indicadores-miercoles-16-de-diciembre-2026-noticia/",
+     "resumen": "Para tomar las decisiones más acertadas de inversión, manténgase diariamente bien informado sobre el desempeño de las acciones de la plaza bursátil, de la variación de las principales variables del mercado financiero, así como de la evolución de los precios de los commodities. La",
+     "fecha": "2026-12-16T10:30:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Surco proyecta inversiones por casi US$ 580 millones para 2027: lo que dice el nuevo alcalde",
+     "enlace": "https://gestion.pe/economia/empresas/surco-proyecta-inversiones-privadas-por-cerca-de-us-580-millones-para-2027-que-proyectos-vienen-noticia/",
+     "resumen": "Arturo Bobbio, alcalde electo de Surco, y Carlos Bruce, actual burgomaestre, detallan en entrevista con Gestión las inversiones previstas por cerca de US$ 580 millones, los proyectos que quedan encaminados y los cambios que marcarán el desarrollo urbano del distrito durante la nu",
+     "fecha": "2026-12-16T10:30:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "BIM en construcción conquista a 7 de cada 10 empresas, pero su uso aún tiene 4 desafíos",
+     "enlace": "https://gestion.pe/economia/bim-tecnologia-clave-en-peru-conquista-a-7-de-cada-10-empresas-de-la-construccion-pero-su-uso-aun-tiene-4-desafios-noticia/",
+     "resumen": "CAPECO presentó los resultados del Estudio de Macro Adopción BIM Perú 2026, que revela el avance de esta metodología en el sector construcción.",
+     "fecha": "2026-12-16T10:27:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Ingreso promedio alcanzó los S/ 2,328.4 en Lima: así fue el golpe del alza de precios",
+     "enlace": "https://gestion.pe/economia/sueldos-en-lima-ingreso-promedio-mensual-alcanzo-los-s-23284-en-noviembre-pero-golpe-por-alza-de-precios-no-se-hizo-esperar-noticia/",
+     "resumen": "Aunque el ingreso mensual mejoró en Lima, el aumento de precios sigue reduciendo el poder adquisitivo de los hogares.",
+     "fecha": "2026-12-16T10:18:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "¿Se calienta la batalla por los smartphones? Samsung desplaza a Xiaomi y Honor busca dar el golpe",
+     "enlace": "https://gestion.pe/economia/empresas/nuevo-lider-en-smartphones-samsung-le-arrebata-el-primer-lugar-a-xiaomi-y-honor-va-por-mas-noticia/",
+     "resumen": "Samsung desplazó a Xiaomi en las importaciones de smartphones en Perú, mientras Honor busca escalar posiciones. ¿Qué pasará con el mercado en 2027?",
+     "fecha": "2026-12-16T10:15:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "BCRP advierte alto riesgo de créditos en dólares a grandes empresas: ¿habrá vigilancia?",
+     "enlace": "https://gestion.pe/economia/empresas/bcrp-advierte-alto-riesgo-de-creditos-en-dolares-a-grandes-empresas-habra-vigilancia-noticia/",
+     "resumen": "Los créditos en soles a corporaciones y grandes empresas crecieron a ritmo anual de 5.2% en octubre último, mientras que en dólares lo hicieron al triple.",
+     "fecha": "2026-12-16T10:10:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Aprobación de Keiko Fujimori sube al 40% mientras los peruanos recuperan el optimismo económico",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSk9xTlBlTVlNejg4b3E2Y3ljOFJOVXd0YV85VlRvb01IcXg5Mk12bUp6UVg4LUNuNGNlUzZobDllZ3VBUGF1M3JibEVYOEE5NEVoaDRiRTBHUkNaRjJqeTVla0pQYUxfZlJFdkxDQVlnYzNVVGRJMXpDY21KdTFQbHdKRkZ0X2Z2aVF6dFVHRVJaaWZNV3NNZ01OdFNnaV9jVm9xa2g2ZXFfd1JFd3VPSEVuU3dpVThB?oc=5",
+     "resumen": "Aprobación de Keiko Fujimori sube al 40% mientras los peruanos recuperan el optimismo económico Bloomberg.com",
+     "fecha": "2026-12-16T10:00:13+00:00",
+     "medio": "Bloomberg.com"
+    },
+    {
+     "titulo": "Economía registró un crecimiento de 1.58%",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjZiNnE1bEZMQ25LTVB1NjZwQ1JOaGQ0UTR4N1djMno1aEpnbTU0QTZ0bUxYNDZnWDlzQVRiZzdTZVZ1WVJhT3F0MktQVkk2S0pxeDJrYlJYb0JnQlJ6eG85Y1JqQ0FONTNzNnpjQVlfRXFtRk9LSlpYV0FYNmt2Yw?oc=5",
+     "resumen": "Economía registró un crecimiento de 1.58% El Peruano",
+     "fecha": "2026-12-16T10:00:00+00:00",
+     "medio": "El Peruano"
+    },
+    {
+     "titulo": "¿Buses y mototaxis eléctricos en Perú? Lo que el Gobierno alista hacia 2027",
+     "enlace": "https://gestion.pe/economia/buses-y-mototaxis-electricos-en-peru-lo-que-el-gobierno-alista-hacia-2027-segun-el-minam-noticia/",
+     "resumen": "El Gobierno impulsa la electromovilidad en Perú con pilotos de buses y mototaxis eléctricas y un fondo de créditos y garantías para 2027.",
+     "fecha": "2026-12-16T09:00:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Fenómeno de El Niño desaceleró el crecimiento de la economía peruana en octubre",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlAxVDJ1Q2NUbVlZWXljS0lKbFhnZksyVFBzVngtLW4tOENsQmZtQ0U2c2dzSFlBNEo4VFZjUUIzVXFrcjloUTFCc3pFSTBvSW5BNk9JdXR1YkJqdjdCVG1Zc2c1am1ZeURlV3B0SzBtUVdnTURtT3UzWW5nMUZGbGFvMnE2SjY4b3ZZOHNKaVJrTEdONTZWa2RTYVNNOWswRUoyaWJRYkV1cEZleUNUam84X1Fxa2F6NmxCdVJ30gHSAUFVX3lxTE5iWXNlNERYcnB0dGc0d1VuelpUa0doZjJHNzdPQTV5c2VKYzdBd2U3TjlsdFhxRWtoV19FWWJ1Sm9taFVOY19va0NJTmltbzN5LUtwam5wNVdPeUxtQVJtcWJnZGhlWDdLTlVXVGFXT1FrUHhWUjlaOEZvOTAyellteVdybEtZWmU4bnFLZVFLTms0NHpKcXNMSG10ZnVXenBfWWRGRUMzS3pKTGZyZVduN2JvT21BaEtTaDVsZ1RaREF1SW1UalEzT0xaTGpFYnVZZw?oc=5",
+     "resumen": "Fenómeno de El Niño desaceleró el crecimiento de la economía peruana en octubre Diario Correo",
+     "fecha": "2026-12-16T09:00:00+00:00",
+     "medio": "Diario Correo"
+    },
+    {
+     "titulo": "TAPP del BCRP en cuenta regresiva: ¿fintech extranjeras también podrán conectarse? Culqi responde | TU-DINERO",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQzdKckdWMEl4OHlBSm16cVpRVUExdnYtQVFJalFMdndjb09hRndmOFBKNGFsd2h1Q3dvYmJqRlltaFhWbTBMeEJfVHQ3bnVic1hpVlowUWQ4M2FwVTFUbUtyVmQxQ1BrcElwOEZYaGdiZTN2WW9qcHdWQ2phZmdyYjBLRldId0Iyc1lhLTI5d0stXzhLbTBnMk84b09LR0Z3VlZCQi1wdE5CRER4WkxfU0pZUDFXbEpLV2s0R3U3ZE9kM3JKc0VueWR4aDA?oc=5",
+     "resumen": "TAPP del BCRP en cuenta regresiva: ¿fintech extranjeras también podrán conectarse? Culqi responde | TU-DINERO Gestión",
+     "fecha": "2026-12-16T08:00:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "ECONOMÍA PERUANA CRECIÓ SOLO 1.58% EN OCTUBRE | ¿CÓMO EL NIÑO AFECTA A LOS RESTAURANTES?",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTDZYT19ob2ZiRVpmRnZhbkw0dHZ1aXgxWU5WVWJwTXVmaF9nRFFuWnR6Q2w3NUNSMzhTYzI0OEk4VmZmY2E0ZEJXajJKYTBvNDhaZ2JBSC1KRmtPbHVxOV9OS1V4OUlYc2lIdnBiVE1qTlh6a0IyemV3cW94ZlZERWVUbXlJZXpJMU9vZ1hwT0lTNTV2NGhUMUY0VVBWTENaYnNjT3lkVnpQVXZIMFZDd1paY1FJeWUyQ2cydWJn?oc=5",
+     "resumen": "ECONOMÍA PERUANA CRECIÓ SOLO 1.58% EN OCTUBRE | ¿CÓMO EL NIÑO AFECTA A LOS RESTAURANTES? www.apnoticias.pe",
+     "fecha": "2026-12-16T07:57:33+00:00",
+     "medio": "www.apnoticias.pe"
+    },
     {
      "titulo": "Un oso polar y octógonos: la publicidad en Instagram que llevó a Alicorp y B&D ante Indecopi",
      "enlace": "https://gestion.pe/economia/empresas/alicorp-y-productora-de-alimentos-uno-titular-de-bd-enfrentados-en-indecopi-por-publicidad-con-oso-polar-y-falta-de-octogonos-noticia/",
@@ -89,97 +180,6 @@
      "resumen": "Midea cerraría 2026 con ventas por encima de US$ 24 millones en el Perú, con un crecimiento de 15% impulsado por el calor y la demanda de aire acondicionado. Para 2027 prevé facturar 32% más: integrará su operación con Teka, lanzará nuevas categorías y llevará el aire acondiciona",
      "fecha": "2026-12-16T03:45:01+00:00",
      "medio": "Gestión"
-    },
-    {
-     "titulo": "Demanda de aguas embotelladas y bebidas se dispara en estos últimos dos meses, ¿qué pasa con el abastecimiento y qué vendrá para el verano?",
-     "enlace": "https://elcomercio.pe/economia/demanda-de-aguas-embotelladas-y-bebidas-se-dispara-en-estos-ultimos-dos-meses-que-pasa-con-el-abastecimiento-y-que-vendra-para-el-verano-noticia/",
-     "resumen": "",
-     "fecha": "2026-12-16T03:45:00+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Grupo Centenario ‘estrena suelo’: la plaza a la que llegará por primera vez con sus lotes",
-     "enlace": "https://gestion.pe/economia/empresas/grupo-centenario-lleva-sus-lotes-a-tarapoto-sullana-y-huancayo-su-plan-de-expansion-en-2027-noticia/",
-     "resumen": "Centenario Desarrollo Urbano, del Grupo Centenario, entrará a la selva con un proyecto de lotes en Tarapoto y volverá a la sierra con Huancayo en el 2027. Con S/ 200 millones en obras y 23 proyectos, apunta a vender más de 4,100 lotes. ¿Cuál es su plan para crecer en provincias?",
-     "fecha": "2026-12-16T03:44:11+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "Economía peruana creció 1.58% en octubre del 2026 y sumó 31 meses de expansión continua",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc2lpa2N4cndpWlp4bGE2cDk0SkxaclEyNnRmSG5tMVNLNWNZUVYxY1Vrc2g4bXcyNURPV1ZlS283OUJzb1NacW45dVJSU2h3WURkUktLeTBrRGRhNDJKVWxsV05SWkNxR29XSF9mQ0pRLVRDTFdWdlpnU3pZWG1Wdzg3X2QwQVNXRFZIdXZoN25EXzIwRTlXd2E2TkFYMGUzc3V4cC03bi1TenJ0RzhjeHdyck5aYm5hR1o0VGhoV0t4NkhH?oc=5",
-     "resumen": "Economía peruana creció 1.58% en octubre del 2026 y sumó 31 meses de expansión continua Agencia Andina",
-     "fecha": "2026-12-16T03:23:29+00:00",
-     "medio": "Agencia Andina"
-    },
-    {
-     "titulo": "Unión Europea impulsa inversión para fortalecer la infraestructura digital y conectividad en el Perú",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPamlfQlZ4eFVsR2IzZGhPbGM1ZFh6Y1hSNzBMcEEwaUVHckoycEN4VU00YTVwWnhnc0ZrQ0JfY3RIQ3dTT0szVUNwaVpYcW1XWlZhaWdPTlpUakdEUGlJU0FadmJxRzJyVFN3b3QwQUwtdjhVRXhhZTY2ZHRkamFiQjVqOG5Ba05rWm5faXdpOWljLTVXbnhjZ1cyUkRmVDFoOUJOUVA0eVpaXzM0a01QNWNKRFcwcEFtT0lTbjRNVmYteG5qc1p2OFFmYTlFQi1Tckh2Q19qcy1seTFJcndoZ1dRYXcyWE1mdHp2Zg?oc=5",
-     "resumen": "Unión Europea impulsa inversión para fortalecer la infraestructura digital y conectividad en el Perú Trujillo en Línea",
-     "fecha": "2026-12-16T03:06:00+00:00",
-     "medio": "Trujillo en Línea"
-    },
-    {
-     "titulo": "Ofertas de Navidad 2026 en Perú: promociones y descuentos vigentes",
-     "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiWTlaTzFUNWdlM3FlbkdOeWFkLWhfUjRFbmxyZlVTdDlPZ2V6M0NpQkYzRllMOTRRY0MzaEdrbk81ZVdJUmhSQkh5MXBFemln?oc=5",
-     "resumen": "Ofertas de Navidad 2026 en Perú: promociones y descuentos vigentes Serperuano",
-     "fecha": "2026-12-16T03:04:04+00:00",
-     "medio": "Serperuano"
-    },
-    {
-     "titulo": "Precios del cobre y el oro subirían gradualmente el 2027 y favorecerán al Perú",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRkJYUGFlUHFyNURuQ1g2bF9IbHBYNWVGQTZ5T0czdzBYQzdfX0hCbHFlTlBmYV90RWh5NjRiM2ZybC1zMWlIRDBoaElWTVM3T3hMVHk4cnhiMDlIb0xZVVZsb28wdEM2Sy1UTEw0SUhvOGZaTklLUGZ4ZDNXN1MzSDk1Xy1ob09TR2ljODJ5VmdxblA0b1pjWm9tYVRwRENqUUJtbzFVOVdlVmcya1hiY3M1Wl9YYVd5Z21PWk52cHd4Z0N3QjRGcnh0YkdEYnc?oc=5",
-     "resumen": "Precios del cobre y el oro subirían gradualmente el 2027 y favorecerán al Perú Chimbote en Línea",
-     "fecha": "2026-12-16T02:54:00+00:00",
-     "medio": "Chimbote en Línea"
-    },
-    {
-     "titulo": "¿Buses y mototaxis eléctricos en Perú? Lo que el Gobierno alista hacia 2027",
-     "enlace": "https://gestion.pe/economia/buses-y-mototaxis-electricos-en-peru-lo-que-el-gobierno-alista-hacia-2027-segun-el-minam-noticia/",
-     "resumen": "El Gobierno impulsa la electromovilidad en Perú con pilotos de buses y mototaxis eléctricas y un fondo de créditos y garantías para 2027.",
-     "fecha": "2026-12-16T02:53:00+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "“Enchufados” al cambio: esta es la ruta de 5 empresas para impulsar la electromovilidad",
-     "enlace": "https://gestion.pe/economia/electromovilidad-en-peru-enchufados-al-cambio-esta-es-la-ruta-de-4-empresas-para-impulsarla-en-el-pais-noticia/",
-     "resumen": "La electromovilidad en Perú enfrenta retos de infraestructura, precios y regulación. ¿Qué necesitan hacer las empresas y el Estado para acelerar su expansión?",
-     "fecha": "2026-12-16T02:53:00+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "Renting vehicular crecería hasta 7% en 2027: ¿qué riesgos enfrenta el negocio por El Niño?",
-     "enlace": "https://gestion.pe/economia/empresas/renting-vehicular-creceria-hasta-7-en-2027-que-riesgos-enfrenta-el-negocio-por-el-nino-noticia/",
-     "resumen": "El mercado peruano de renting vehicular proyecta crecer entre 5% y 7% en 2027, en un contexto marcado por la necesidad de renovación de flotas empresariales, una mayor adopción de este modelo entre compañías que todavía cuentan con vehículos propios y los riesgos asociados al Fen",
-     "fecha": "2026-12-16T02:38:00+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "Euro hoy en Perú: cotización de cierre del 14 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzlZalloVGtFYnVRR2xKMWx2QXQ5X1NGWFg3REJFbGhaX3FIQ3JWMC1XanJ6aUg1VmpvUE1QYXdlZHpyRnZBNFhSdWFnUGtfYVFQZ1pUS0h2N2JVRm9EVENmdnRzUHdubFVmZTAyUFRlSWl6N1F5TFplNjJZR0xQbDJzeTRUd09TdV9mVDI5LWFLZ3RqSDBkVzFmTlBEc03SAboBQVVfeXFMTXJCbWQ0dWZtRURuRm1aSjRoS3dtcVptNnBhci1xcko3bExLM2JvN0xUTXR6akowbGd3czVCNjd2cDBCQ2lCOVlSdVU3eks0VnVGWktrdG5pcEpwYngyUDhnU1ZkUDBUaS1XZmxWUDRFNlNlaFFBdGxqNk1Nb19adXYxM1I4YkZUdGMzQnRMbmV2b2J4VURuQlhKTnZRSE5VTEpON2RleFhZTHlqSk92d1phbGo5azJGZzR3?oc=5",
-     "resumen": "Euro hoy en Perú: cotización de cierre del 14 de diciembre Infobae",
-     "fecha": "2026-12-16T02:36:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Líneas 3 y 4 del Metro de Lima: ProInversión activa proceso para contratar asesoría",
-     "enlace": "https://gestion.pe/economia/lineas-3-y-4-del-metro-de-lima-proinversion-activa-proceso-para-contratar-asesoria-especializada-noticia/",
-     "resumen": "La Agencia de Promoción de la Inversión Privada (ProInversión) presentó los alcances y condiciones del proceso para contratar el servicio de asistencia técnica especializada que respaldará la contratación de la Oficina de Gestión de Proyectos (PMO) de las Líneas 3 y 4 del Metro d",
-     "fecha": "2026-12-16T01:45:00+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "SNI: Lima y Callao reúnen cerca del 60% de las industrias en el país",
-     "enlace": "https://elcomercio.pe/economia/sni-lima-y-callao-reunen-cerca-del-60-de-las-industrias-en-el-pais-noticia/",
-     "resumen": "El presidente de la SNI señaló que se necesita descentralizar la industrialización en el Perú. Consideró que deben de haber corredores económicos para integrar a las macrorregiones.",
-     "fecha": "2026-12-16T01:40:38+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Bono FEN: ¿los S/200 se entregarán por cada integrante adulto de una familia o solo a una persona?",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMXhwUFpUR0RMeWk5cFNsT1hIZnNhRDBoNnlBVllELVJtVVdDV092OWRWbFhjUDlncDlldklELXlVZElRSGZaMGpadDVoRWtuTTZ3Z2NqUThpNWlZM2thLWhQbkFMd0ZIbVU5bmJKeHJCa3FYRU5saDVDSHprbDZ0RTVfNTZyd2F6Sm8yQkdnTnZaQ0QzbmVLcVNKTXBxYTRuU21IRWpDWkhOZHVDZUczX2l5Q0FaUzVyMXl2MnFVS3lObnFWNkk0OGFwbVBVRmxD0gHrAUFVX3lxTFBteEYyMUNwaVd3UWt4cmJKUzkzejNoRHQ2NEhwaVRTdC0yZGVGNFc5MUpmYVBjZC1TZ2oyQk1teGd3dmVqeFByRmtNSXBjLWotbS16cmxZWnR6Zl9yZW01TGJhZkNLTm83RUNSOFNzTTdlU2ZZZmtiWllXbFUzUmNEYjNRVDBFb002UXVjMDNUWVd5RVZKeTlodzM4VUZEYTFKX0Nhdl9Pc19fel9FdE5NSWJtZ1ctQUlDU3pGeks3R3lQaE1ZZHdhQnBFemVYdjhoOFo2WEtabWU1T1lxVXl4WGVBeEVycWlQWUU?oc=5",
-     "resumen": "Bono FEN: ¿los S/200 se entregarán por cada integrante adulto de una familia o solo a una persona? Infobae",
-     "fecha": "2026-12-16T01:36:00+00:00",
-     "medio": "Infobae"
     }
    ]
   },
@@ -187,6 +187,55 @@
    "id": "mundo",
    "titulo": "🌎 Economía internacional",
    "noticias": [
+    {
+     "titulo": "CEO de Nvidia admite más relaciones con mujeres extranjeras, según NYT",
+     "enlace": "https://www.dw.com/es/ceo-de-nvidia-admite-más-relaciones-con-mujeres-extranjeras-según-nyt/a-80238250?maca=spa-rss-sp-eco-1009-xml-mrss",
+     "resumen": "El director ejecutivo de Nvidia, Jensen Huang, admitió ante el Congreso haber mantenido relaciones sexuales con más mujeres extranjeras de las que había reconocido anteriormente, informó The New York Times.",
+     "fecha": "2026-12-16T10:28:00+00:00",
+     "medio": "DW"
+    },
+    {
+     "titulo": "Los gestores prevén el fin de las subidas de la Fed y un aterrizaje suave, según BofA",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZU1QV2ppQ05uTjdYMjZsSFI0a2otWGVXWHQyd3ZIZElEbFVTbjR3dklQZXN0S1pyTnJta2ZJQzFVTWFJcFZXU1F5SHNaSjhLWlNZNW1yLWNpWjVZanVmLThvYVpOdDBaT3kzV0djcE1ENWVsVk1LVVEwSVg0MFloaFZ4Y0Z1RzZPMlh3WXhvT0lXQkl1STlZNTJlQm1FT21Vd25SbTJZRnNYdTZJcXVtTjlrVmdPZjcwRmdVYXlDbWFoUS1tWmtj?oc=5",
+     "resumen": "Los gestores prevén el fin de las subidas de la Fed y un aterrizaje suave, según BofA Finect",
+     "fecha": "2026-12-16T09:44:31+00:00",
+     "medio": "Finect"
+    },
+    {
+     "titulo": "Precios del oro en 2027: Se espera una recuperación tras un año de gran volatilidad.",
+     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GMGJ2bGNORXJKUVdqamxqWnhyQ0xheDNNVmNzVmZlNDMxcHVNUFVjOUNCZTA3MWtUMkxZOHlPNWEtMGRvWDlES0dVMllPM3BDcGlv?oc=5",
+     "resumen": "Precios del oro en 2027: Se espera una recuperación tras un año de gran volatilidad. شبكة تواصل الإخبارية",
+     "fecha": "2026-12-16T09:16:42+00:00",
+     "medio": "شبكة تواصل الإخبارية"
+    },
+    {
+     "titulo": "El oro cae ante posible subida de tipos en enero",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOE1KWFlwU1laamF3U3BDalNDRExkS2Z1MzZ3THlJTkg3OWVzVTFrMzRsajVuZ1oyQ3lfRG52QVRGOVpJQnZ1RmJERm5rbS1fdHNROG40Qmtkc2xmNUdQeG91Ql91T2gtREVkd3FhSXpNZURkd3JTRkFETXBFc0drb0R1d2ExTTN6bG5QVzhR?oc=5",
+     "resumen": "El oro cae ante posible subida de tipos en enero Daily Beirut",
+     "fecha": "2026-12-16T09:04:39+00:00",
+     "medio": "Daily Beirut"
+    },
+    {
+     "titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
+     "enlace": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+     "resumen": "Las 52.172 operaciones registradas dejan el balance de los diez primeros meses del año un 5,7% por debajo del que se dio en 2025, según el INE",
+     "fecha": "2026-12-16T08:22:34+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "La Reserva Federal deja abierta la posibilidad de nuevas subidas de los tipos de interés debido a las presiones inflacionarias derivadas de la IA.",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnhkaDlJbmVZdFBCVndpMUd5SVBibERHcGEtaTExQUJvS1V4eHF1N09hQUhmQU5JOF9Xa2pGVUFiNks3Um9uZlRzSW56WkdRckUwUUp3Vjh2dTRrOElrMlVjckptNEtEaWZTa3hZOGVSdHdyVWN2ZExIWHgtQzFJSjh6R3M2TWp4RkpyQjBtR1U3RzlReTV0Qw?oc=5",
+     "resumen": "La Reserva Federal deja abierta la posibilidad de nuevas subidas de los tipos de interés debido a las presiones inflacionarias derivadas de la IA. Vietnam.vn",
+     "fecha": "2026-12-16T08:10:35+00:00",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "La ola de subidas de tipos de interés está regresando a nivel mundial.",
+     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0blJqTTlJdk1GY0RvTDdfUWVIOFZSSzdsanA3bzVSdFdaWmNJNHdNUzYxT2xlY09OSzFUbVlqT0pxZS1sLXpXMnp3RGtKRFZFV1lkOGNLczE2RDFJdzV1cVVpc2xsZWJzUjlrNzc2MVZMdjYtRmFfT013?oc=5",
+     "resumen": "La ola de subidas de tipos de interés está regresando a nivel mundial. Vietnam.vn",
+     "fecha": "2026-12-16T07:34:23+00:00",
+     "medio": "Vietnam.vn"
+    },
     {
      "titulo": "Los precios del oro cayeron ante las previsiones de que la Reserva Federal seguirá subiendo los tipos de interés.",
      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaGRlWEExSDNHd0dFY2RtMFg0NHVhcTZTY1NFRy1Wd1RhUm96SkhTRkpOMlBZT3Fya29JRC11UW45UFNuME1kbk0yaDlBc2Q1MTdCS1E2ellCWHRNRG5nSXJrZjQyeUVfN1gybURtc3J2MDlGWVA3bUJTaWJ4aVRvNHpDZHRRZw?oc=5",
@@ -272,16 +321,16 @@
      "medio": "El País"
     },
     {
-     "titulo": "La banca, en la encrucijada digital, debe mirar por los clientes",
-     "enlace": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html",
-     "resumen": "Faltó transparencia tras el ciberataque a Redsys, pese al daño que estas decisiones provocan en su reputación",
+     "titulo": "El nuevo Gobierno extremo del no de Sajonia-Anhalt, de bruces contra la economía",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html",
+     "resumen": "No a médicos importados; no a la UE; sí a Putin. La ultraderecha golpea el equilibrio económico de Alemania",
      "fecha": "2026-12-16T04:40:00+00:00",
      "medio": "El País"
     },
     {
-     "titulo": "El nuevo Gobierno extremo del no de Sajonia-Anhalt, de bruces contra la economía",
-     "enlace": "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html",
-     "resumen": "No a médicos importados; no a la UE; sí a Putin. La ultraderecha golpea el equilibrio económico de Alemania",
+     "titulo": "La banca, en la encrucijada digital, debe mirar por los clientes",
+     "enlace": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html",
+     "resumen": "Faltó transparencia tras el ciberataque a Redsys, pese al daño que estas decisiones provocan en su reputación",
      "fecha": "2026-12-16T04:40:00+00:00",
      "medio": "El País"
     },
@@ -312,55 +361,6 @@
      "resumen": "Los estudios finalistas creen que se ha perdido la oportunidad de apostar por algo más innovador que pusiera en valor la cultura europea, aunque entienden la decisión",
      "fecha": "2026-12-16T04:30:01+00:00",
      "medio": "El País"
-    },
-    {
-     "titulo": "Los nuevos billetes de euro son un aburrimiento",
-     "enlace": "https://elpais.com/economia/2026-12-16/los-nuevos-billetes-de-euro-son-un-aburrimiento.html",
-     "resumen": "La propuesta aprobada por el BCE tiene un diseño agradable pero muy conservador que muestra una triste falta de ambición gráfica",
-     "fecha": "2026-12-16T04:30:01+00:00",
-     "medio": "El País"
-    },
-    {
-     "titulo": "La justicia tumba el concurso de viajes de los ministerios al exigir que el 40% del personal sean mujeres",
-     "enlace": "https://cincodias.elpais.com/companias/2026-12-16/la-justicia-tumba-el-concurso-de-viajes-de-los-ministerios-al-exigir-que-el-40-del-personal-sean-mujeres.html",
-     "resumen": "El Tribunal Administrativo Central de Recursos Contractuales obliga a rehacer el pliego de contratación, dotado con 605 millones de euros. Las patronales consideran injustificada la condición.",
-     "fecha": "2026-12-16T04:30:01+00:00",
-     "medio": "El País"
-    },
-    {
-     "titulo": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
-     "enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html",
-     "resumen": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
-     "fecha": "2026-12-16T04:30:00+00:00",
-     "medio": "El País"
-    },
-    {
-     "titulo": "Hughes Beuzelin, consejero delegado de la gestora BDL: “Todo en la IA va demasiado rápido, la gente perderá mucho dinero”",
-     "enlace": "https://elpais.com/economia/negocios/2026-12-16/hughes-beuzelin-consejero-delegado-de-la-gestora-bdl-todo-en-la-ia-va-demasiado-rapido-la-gente-perdera-mucho-dinero.html",
-     "resumen": "La boutique de fondos francesa administra casi 4.500 millones y quiere crecer en España",
-     "fecha": "2026-12-16T04:30:00+00:00",
-     "medio": "El País"
-    },
-    {
-     "titulo": "Tipo de cambio del USD hoy, 16 de diciembre de 2026: Sube bruscamente a medida que el tipo de cambio central alcanza un nuevo máximo.",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb2RqakpqdmMzRXU0UFNqeTBjbC1uSTFkNG4tQ1ZGSWFYTU9VVXJuT0p0V2xuQm43Vzg1Tm5BUy1GU1QyNks4NWtLbnV6cTF2ZEdsSXVRdWVnOW9zcTY2b2hGMGZ0V3FfaWliZlhDUUdrejBWUVViYlVGNUxteXJ3Ym9NRlBMeWFJekUxOHFoUTJQbUhJOHNibEJEYXo?oc=5",
-     "resumen": "Tipo de cambio del USD hoy, 16 de diciembre de 2026: Sube bruscamente a medida que el tipo de cambio central alcanza un nuevo máximo. Vietnam.vn",
-     "fecha": "2026-12-16T04:18:00+00:00",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "El cibercrimen se convierte en la principal amenaza de la banca: “Estamos viviendo unos meses frenéticos”",
-     "enlace": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
-     "resumen": "Los reguladores incitan a las entidades a tomar medidas para evitar un gran crac por el lado tecnológico",
-     "fecha": "2026-12-16T04:15:00+00:00",
-     "medio": "El País"
-    },
-    {
-     "titulo": "De fábrica a viviendas en Chamartín: el laboratorio Alter pone a la venta su histórica sede madrileña",
-     "enlace": "https://cincodias.elpais.com/companias/2026-12-16/de-fabrica-a-viviendas-en-chamartin-el-laboratorio-alter-pone-a-la-venta-su-historica-sede-madrilena.html",
-     "resumen": "La familia Alonso encarga a CBRE el traspaso de su planta en Mateo Inurria por alrededor de 60 millones",
-     "fecha": "2026-12-16T04:15:00+00:00",
-     "medio": "El País"
     }
    ]
   },
@@ -369,11 +369,144 @@
    "titulo": "🤖 Inteligencia artificial",
    "noticias": [
     {
-     "titulo": "STMicroelectronics lanza una plataforma óptica láser para inteligencia artificial y amplía su acuerdo con Amazon",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdHhERU1YZTJFdzlKNjFYLUlDRnhvOXpiYmN4QXExSWVBZG45VUM5bU10WlhKZ3hCYnNFdDN1T1JINndObUpRdmdsRUhZcE1WVWYxdE5Tb3hGMjJ4M2FqSDgyTm9zNnBJbVhZRTQ4ci1aMXNaYXhoTVROMTlTVkJTMVFGdGdtRlZEdXU4dE1EWWNiS3NvaW80aU1CVUdENlRXOTBrNGFmR3dEWmV5Ny1GcGdpQm9TczRPNHpPellWNEcyRG05a0NYZGJrVjZ6RlRvSE5wWGhjdWRtcUNCZmk5YTdwUFpJYVBXeFRr?oc=5",
-     "resumen": "STMicroelectronics lanza una plataforma óptica láser para inteligencia artificial y amplía su acuerdo con Amazon MarketScreener España",
-     "fecha": "2026-12-16T08:38:29+00:00",
+     "titulo": "Gigantes de la IA desmantelan una trama de reclutamiento engañoso de extranjeros por Rusia",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1NkV1cxaTRndzFxNDg1Tm91RFRWcS13Y1NlMHJxZTl1Q0lrd1VlRTNrODdUY2V0em5jd3pWWjRaZjlYU01uUUFBZlNhTVl2aG9RS1RaTzdfcXJBZWZuOWktLURfam11ejB1MEE3eFNzVkg1dGc3cjloUVVOeDFuSXBNaEFSVEdmS3VJTXBuZjRiZThKbnNEeGlIUS1XVkY4T2EyVVpNeGFnbkk?oc=5",
+     "resumen": "Gigantes de la IA desmantelan una trama de reclutamiento engañoso de extranjeros por Rusia EFE - Agencia de noticias",
+     "fecha": "2026-12-16T10:52:40+00:00",
+     "medio": "EFE - Agencia de noticias"
+    },
+    {
+     "titulo": "ABB Robotics facilita la implementación de la IA física con OmniCore RobotDriver",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONi1pUUQ5ODZ1UUM4TnFic1FjQzhBZlpUc1JZSEZsWlprMlA1VjBIM21sS2pYOTVqMWh2RnA3U09jNnpTcFp2RGpva21TMENHT2h6bGlHMlM2dXRQYV9KVmp0b0FQSE5EdFJqZDVkVTJ1YVVKTzkxazBvNEJ1NVdSZGJ3VG9jeER3MjQyQnRvTzVTcEVKbzVMaEs3Z19rQTJCTVE0cUdXQjE4bjJReXlTSXpQc3RsN1F0Tmo2SFZ5S1FRMWM2V1czM2hENHZvQQ?oc=5",
+     "resumen": "ABB Robotics facilita la implementación de la IA física con OmniCore RobotDriver Logística Profesional",
+     "fecha": "2026-12-16T10:41:44+00:00",
+     "medio": "Logística Profesional"
+    },
+    {
+     "titulo": "Tres de cada cuatro estudiantes de Epidemiología utilizan la inteligencia artificial, pero no por ello aprenden más",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbjJoUTI3RUZELXhxdEM3ZF9VOW5RSXk5LUJqXy1fTkkzUVd6SUtKTXdOc0YtcmprZEtYYUdCQ1Z3T25MQmtHeEdyUnVCQkExcmZVUGlzai1SRjZPbVBDd2d3VGhCejUwQzR0RWZBVkpBNkJnY09RU0U3dUVYQmQ1T3B3dVo2ak1GeURfYUViTGVmVFFlZEhpRXp6MGtOVHQyMS1OTnJJSXlwTnZ2aUMyTlVtcUpRUmJaN25walQtQWcyNUZBd2gtOEs4NTBkUnplTVpIWVJ6Z29jaUVGcExYaFJmRVc5cll5?oc=5",
+     "resumen": "Tres de cada cuatro estudiantes de Epidemiología utilizan la inteligencia artificial, pero no por ello aprenden más ConSalud",
+     "fecha": "2026-12-16T10:35:24+00:00",
+     "medio": "ConSalud"
+    },
+    {
+     "titulo": "Los editores surcoreanos ponen precio al entrenamiento de la inteligencia artificial con el lanzamiento de AI PubData",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZGYzOW9meURUaF83dVhibVhualNDeXpDVlFMa0JoMmwwS1lCRV9RUmt4b3BwWE9xMWxoMml0UE1fTGdBZGFxWjh4MVVtZ1B0U3d3eWhKNlk4czBtOUVPT25PQ1ljVjIzQ2FMNFd0b291STFsWUE4XzBTUGtkME9lSGtfUVdRM2ZEaUE4OHZSTFdXZ0VIcHJXeWpLWnBQNkhGeWNaRHhCT3RIQjREbEdwdG0yYjNKaGFzcEF0RmJTNFFzcWFBdzg1b2pveVhOQ2x4eFNvTVFDRTE?oc=5",
+     "resumen": "Los editores surcoreanos ponen precio al entrenamiento de la inteligencia artificial con el lanzamiento de AI PubData publishnews.es",
+     "fecha": "2026-12-16T10:32:07+00:00",
+     "medio": "publishnews.es"
+    },
+    {
+     "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
+     "enlace": "https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini",
+     "resumen": "Si los laboratorios de IA ya competían entre sí lanzando nuevos modelos cada pocas semanas, también pelean por llevar idénticas herramientas a sus usuarios. ¿Programación? Hala, apps de código para todos . ¿Agentes? Hasta en la sopa . ¿Y uso directo del ordenador mediante IA? Est",
+     "fecha": "2026-12-16T10:32:01+00:00",
+     "medio": "Xataka"
+    },
+    {
+     "titulo": "Alisa Glenrose y SALTVARDE: proyectos musicales basados en la inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVZUMTJ4d3ZfQ1ZDWTI5Ykg3WGJMZ3pGekhiWUlQZlhuYTM5NmdaU3J3OWJPOXlYSlRGa0t6SFJ4ZWFVWllqTUZTRnRqZElzMUFSRG9WcVlIa1JtWE9EalU1R1FQbThJU2lFbTI1Y3VodVZxa3poQXpMNW1KQ3lpV0VsTU9oWDZodm4xZlNDZHhlUGhhTThKTHJqYTV4VUIxR1VNUVE4eF9zdjBuaG1JRTdLWTZJSjA?oc=5",
+     "resumen": "Alisa Glenrose y SALTVARDE: proyectos musicales basados en la inteligencia artificial Asociación Almendrón",
+     "fecha": "2026-12-16T10:29:08+00:00",
+     "medio": "Asociación Almendrón"
+    },
+    {
+     "titulo": "La IA ampliará la brecha en la recuperación frente al ransomware en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUs1R1RMV1BoaG5NSjdaR25OSkNQd1pkUlRYTDhxdGtteDRRc3JaX3RXNTd6ZlpVb3lmOU9NazhCZzRMdnBZUWR3MVFER0ZEaFpkb0trX3ZUMmJhdHJEd0dSeDdEbFB3NHdacjlrZHk3dEpYY1NIcHp4c2YzSUlDMkN0ZU53MzJTc3oyLUFsR2ZjdTV4dG9XTENZLVlKV0hPWTc3c1AxNnFEVU1nbWhMaDhYWDJraXFaOTNGVWFHWFVReWkzZWk4Ng?oc=5",
+     "resumen": "La IA ampliará la brecha en la recuperación frente al ransomware en 2027 Computing BPS",
+     "fecha": "2026-12-16T10:20:33+00:00",
+     "medio": "Computing BPS"
+    },
+    {
+     "titulo": "Inteligencia artificial en las empresas: por qué el 89% ya la usa, pero solo el 6% logra impacto real en sus ganancias",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPenBUTmpha2JEMEJtYlNPTnJEMG04ZXhvbFBuQ3lRMDEzXy02NDlMR3hzdURoaFA2dEQ0ZlAwV0cxSVRmeVRBS0F0Nk1iakY5SlBtWXJ2QlBvMUVBVTg1eEtzUl9LUWtfdTVGM1J6WkhYY01xU0RHTUpmOUtUbkRDUml4M2VfTnU0MEdaZFhSSUZNWnMtRTMxVHBQQkpCSm1WRUtDVTJ3Zmd0Z2ZLMHZUbTNsbU1SWGpaelRaX3hTOFlwMG5tX3BPWW1ud9IB0AFBVV95cUxOZEZDVV9RRU9ZN2NOdlowaUJqeEdoWGdrOElYS0ZjZUMwclJ6N2VaX1FWZTlkNlFSTzhBTS1iekZPQWxxNXVFS2I4LTV1OTQwNXJhczJoOG5XTnJpbF8xZklxcUhtNUQtLWlvVzJRRVdlU2I3dk9OemJIWUgxMHFGaE9yRE8zN0sxQW1JOHE5SzhHYWFwS2dzMXR1TFI0UlVadDlXc181cERadzZfbG1Ebm80SGt5ZzVXYTBWZ3ByM2hJZ0ZtN1pjR3UzTUR0VnRy?oc=5",
+     "resumen": "Inteligencia artificial en las empresas: por qué el 89% ya la usa, pero solo el 6% logra impacto real en sus ganancias Forbes Argentina",
+     "fecha": "2026-12-16T10:20:00+00:00",
+     "medio": "Forbes Argentina"
+    },
+    {
+     "titulo": "Rusia ha encontrado una forma de conseguir soldados sin anunciar puestos de soldado: ofrecer trabajo de fontanero con un sueldo de 2.500 euros mensuales",
+     "enlace": "https://www.xataka.com/robotica-e-ia/rusia-ha-encontrado-forma-conseguir-soldados-anunciar-puestos-soldado-ofrecer-trabajo-fontanero-sueldo-2-500-euros-mensuales",
+     "resumen": "Una oferta de trabajo en Facebook, un sueldo difícil de rechazar y un billete de avión a Rusia. Una investigación conjunta de tres de las mayores compañías tecnológicas de Estados Unidos ha destapado una operación que utilizaba inteligencia artificial para captar trabajadores ext",
+     "fecha": "2026-12-16T10:13:22+00:00",
+     "medio": "Xataka"
+    },
+    {
+     "titulo": "En la era de la inteligencia artificial, el futuro no es una carrera: es quién eres",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2tTV3VVNUN4SUh3YXB4OENwazdSbmJtdkt5SVo1ZDdTamlZdWVaSjRXMzUtUlRYNDBXZ0w5RDRBZVJYTlR0SlRZMUhNMGhQTTg2aVI2RHlBNjFCWHN2WDJQclp6cElFMTlvbVM5NjBIc0pQQ2V6MWRjOGI2blN3WVBjYlRjUW9UQWI0WWMxOHhyV012WWY2YzZkYUJIcWQzSWtiakRMdTg4TFJpTWc?oc=5",
+     "resumen": "En la era de la inteligencia artificial, el futuro no es una carrera: es quién eres Publico.bo",
+     "fecha": "2026-12-16T10:00:31+00:00",
+     "medio": "Publico.bo"
+    },
+    {
+     "titulo": "Inteligencia artificial en México: la brecha entre estar preparados y llevarla a la operación",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZHVUMURhMmNhbXVYSU9SbXM5bTRIUFUydjc5V1Q4OXROcWxWakJUYXJ4Q1ctcVJyNEpiQTlleTNJV0FXZGNNWlRGOHF3NFQwZktzbVlCZFQwMVBhMWQ5dmJFc1NpVzZRRVFxbXdFaW53OTFFZkFrOVljcTNnZ3Z1SGtyY1hSQnN5NUhzVnhXeUJIbWNUWVVtYkYzalJHVTFZWURKQzI5MjZTQ1lraUE?oc=5",
+     "resumen": "Inteligencia artificial en México: la brecha entre estar preparados y llevarla a la operación THE LOGISTICS WORLD",
+     "fecha": "2026-12-16T10:00:13+00:00",
+     "medio": "THE LOGISTICS WORLD"
+    },
+    {
+     "titulo": "Sectores con potencial para uso de IA",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SdWZ5V2l1RVVSYk1DN3V5R2x5TFZlQmtxdWdCNkUyVU1fTGhUODJIQ1BrUGtsaDJmZVNwS1QwQzFFNVc2U1hHZmJTZnhMV0RoeEpObnB0LWJpMWVmcjJyeU1GX0lVbmdiY003TTY2bTVPT3ZrMV9WeFd3aS1Kdw?oc=5",
+     "resumen": "Sectores con potencial para uso de IA El Peruano",
+     "fecha": "2026-12-16T10:00:00+00:00",
+     "medio": "El Peruano"
+    },
+    {
+     "titulo": "La inteligencia artificial entra en el debate sobre los favoritos del fútbol mundial",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMW9FUlNzTldmTXVmSFF1NEJiTVU1bmtvbmZTX3RkdWZvcDFqUWNVX0R4ZG1zRDA0SkVFc1l1SV9IOXQ2Ym5DTmNsSWo5N2M3VnNrdnYxS3BadGZPS1d3Smg4ZFJ5bXBiN1l2UVY2YzhjbjRMVldUYlkwVDUzak5FeHkzeEVTMHdvcGJINi1iN1FQaC1JQjd3bzIzNl96czNNbnh6eS1hMG9kdkc2bHlYUjVRVEpGa3hXdWgxZHREONIBxAFBVV95cUxPU3ZtRE9wU1pKUGl0VEJkZXk4SmQzR3N5S3ptcVh5VHRCbWNva0Q4bHB1dGpYdmxnYUMtTEtYUFQ3WHlFNWFRNnNMQlg0MFM4VHdMbUhFRVhiVDRsQ1FXVUtDeWNCc2c1b2lGT2gxLWF0Y3Bkb3FtWWdMbjBkRGNfWDNHWXlJSEVMZWhNVlhpYWtwSTAyUGR2MWp1amQ2cV93VXE1RDJWbzZIZkpkZS1iT1ZmMmZ0Z1VVU01TZjB1MUxEc2ts?oc=5",
+     "resumen": "La inteligencia artificial entra en el debate sobre los favoritos del fútbol mundial MUNDIARIO",
+     "fecha": "2026-12-16T09:54:07+00:00",
+     "medio": "MUNDIARIO"
+    },
+    {
+     "titulo": "En la sede de Anthropic con jóvenes que quieren frenar a la IA: “La casa está en llamas, hay que avisar a la gente”",
+     "enlace": "https://elpais.com/us/2026-12-16/en-la-sede-de-anthropic-con-jovenes-que-quieren-frenar-a-la-ia.html",
+     "resumen": "En Silicon Valley la inquietud por la inteligencia artificial se extiende a jóvenes en huelga de hambre, veteranos de la investigación, legisladores y hasta las propias empresas",
+     "fecha": "2026-12-16T09:30:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Frontier Summit: Tres visiones sobre el futuro de la inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkpWSm05UXpQb1VVVkVISUZaeUkwU0JMbkJoY0cxcWVFbG1UenVFOTNFNm1nZWxqM0VOWHJRN3hNWnZDYnZxbWdmNDFLN3IxRHlRU3ZLX3MyT2hZdmRQZzNqcjQ0Wk53TjJsYy16UWxrX0FiNzBpeVhkSFg5V190cmJILTgxQmhuX21wNUM0QWxVa1ZSMmJYUmdoa3FtX2l1YmY3SjNtMnU0SGVyMTlxb3lUQkNjcUJfbUI2MVF4TXdEX0xCUWp2Z3ZOVk5DQTRROUEyU0N6NWI?oc=5",
+     "resumen": "Frontier Summit: Tres visiones sobre el futuro de la inteligencia artificial El Financiero",
+     "fecha": "2026-12-16T09:30:00+00:00",
+     "medio": "El Financiero"
+    },
+    {
+     "titulo": "Substrate AI presenta un nuevo sistema de aprendizaje continuo para agentes de IA",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY1ptUW15QzBqaVVCZGM4YVN5aV8xYkc4anlmREc2azMzWldpU1EyakhPdFNPdFVnQXJLQll0N0lXV0thS1haWnJXSDJ6RXdnSTRkYlpGM1NCekhhVWJlTXRsak44Y01IcXNRNE9KSjhTNnBocHZBYlFrSXI5aXJta2dOOUx4UnFIN01XR2ctQTRseTI0RFFZZGktdkRlelFwaDJZOXlfZU43d2VxcWVpS1ZneGxBWGxEMEhoeFBkNFI?oc=5",
+     "resumen": "Substrate AI presenta un nuevo sistema de aprendizaje continuo para agentes de IA IT User",
+     "fecha": "2026-12-16T09:15:00+00:00",
+     "medio": "IT User"
+    },
+    {
+     "titulo": "Edenred fija un marco para el uso de la inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVFwM2l2TFY5aXJoWDhEXy11XzZBdVRQZS1WNDZwMjByb3BjQ2VVZVk5clZVMVBVN1ltRGFGUFRhWTM5aVoxbENHd1lSTDZmS1pob2h4c0tiaW0tOFZLa3hWMzh5elN3Q0dDbDhKd0Joc0wyUHluX053M0RiTkZmLU85WDNLSFZZaHI1SEdQRWVUQ3JHcXEyWDl4OWpjbTFyb1U1dTBOcmpyZFQ5Mm5UWXk2NGQ2TGNVdkZN?oc=5",
+     "resumen": "Edenred fija un marco para el uso de la inteligencia artificial MarketScreener España",
+     "fecha": "2026-12-16T09:06:25+00:00",
      "medio": "MarketScreener España"
+    },
+    {
+     "titulo": "Prudencia.ai llega a México con su plataforma de inteligencia artificial jurídica para abogados y despachos",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOanBsbzc5Q1hjY1kwTjVHZVhlSEY1RWFLUU43a0NNajluUGJoN3dGa2c5TGRxcTU5dXN4ZkpyWF90RWxZRXJNNkxtNlJUeTdvaHkwSUhEWjN2ZVlKSTMxcEJ5LUhYUEd6QWdpekhLSkZ0VEx4ejE1SlBTWko3SXFPWUkyV1ZkMWVtUGFvMHc1MTdCMG1QTkViRzNnMFNHaEItd1BoeU95NThhT1JYc1pQb2lacFVnRGU3WDVBMnlEUzhoWWxLckdvYXdycGhrbDV4SjNJZTJSU2lDeFZZaHVVWWlydlppNGRHcHVLRA?oc=5",
+     "resumen": "Prudencia.ai llega a México con su plataforma de inteligencia artificial jurídica para abogados y despachos Law & Trends",
+     "fecha": "2026-12-16T08:59:00+00:00",
+     "medio": "Law & Trends"
+    },
+    {
+     "titulo": "Trump rechaza la regulación global de la IA y apuesta por la cooperación",
+     "enlace": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VYnhabExJdHBqY0VyU2xybFVoYjJjeS1XWlpJNmhkMjlmbF85Mm13b0lqRHpFMDR1Q0RCcENZcFNtbGNqUWp1Qw?oc=5",
+     "resumen": "Trump rechaza la regulación global de la IA y apuesta por la cooperación سانا",
+     "fecha": "2026-12-16T08:56:33+00:00",
+     "medio": "سانا"
+    },
+    {
+     "titulo": "The New York Times licencia su contenido a Google para productos de inteligencia artificial",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSHBqQnZzWTdQaXczREYzUy1fbjR3S25zbmsyRWkybDVPcUllTF9SY2EzMmpjeVdtZm5lNWRJN2Vjc3N3blFYdUZUR3lrMDl1NFEtZ3RwVE84U01NZ1FrZGJRRXRjdndwbGVNek9zc3ZFVHlrUTZXTWhuZngwOTk1X2FaVF8xU3NBTlp5QmstWlNVRXZNQlhIaU5yWmhsQ2szUi1jRVo3MkxxSmM5ZUJrVnFfbGtHVFMtZm9KOW93Zk5xbDFBQUVWeTVURGFJNHhvNTlVWjdfT0Y3NVht0gHiAUFVX3lxTE1OSzVVaWtIY2xwNHV6dGppYWl2cGRxYlZXd2tpUGplNnJJbGJGRUYyTG14Wl9HVk1FQXlHQkVEd1Nkb0ZMbG5kNFhnMGNTQVc3eThqOHY3VG5ISGktOEotcjB3TERuR1h1ZWM5ZmRrVjFWUHBickV2WUtvQWtxYjBjRTlna09nU2tNZThLbndiRTJCeFI3aUJCYUNkS3o2bmxaU3oyaUMwRmVkZDI2ZFliOWtVMmZwanVRc0dXTVB3U2NEdk8ya0sxbTl1Qm05czd3ak1PalQxV2Nra0pIVjI2Nnc?oc=5",
+     "resumen": "The New York Times licencia su contenido a Google para productos de inteligencia artificial Dircomfidencial",
+     "fecha": "2026-12-16T08:32:58+00:00",
+     "medio": "Dircomfidencial"
     },
     {
      "titulo": "Inteligencia artificial y ciberseguridad: de proteger datos a proteger sistemas autónomos",
@@ -409,139 +542,6 @@
      "resumen": "Navidad 2026. Cuando la inteligencia artificial empieza a decidir qué regalamos IPMARK",
      "fecha": "2026-12-16T08:00:00+00:00",
      "medio": "IPMARK"
-    },
-    {
-     "titulo": "Una editorial coreana utiliza inteligencia artificial para ilustrar libros; el autor exige la rescisión del contrato.",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFJJOE5QMTB1dFJSeGhFbHJ5RENQMEVaZnNBdnQ4azdZTUkxaHFjdDFKTXF4dFBzLTMycTJHa1Vnal9OVEE2Szk4M1VtSGFyS2N4VFM0YlhSZzMtN3E1bXJSTExsbEh2dlcxOVlIdnB1dzhmRGtwbWF2eHJZQlBFTGJGM2RhZjBlai1lNlA2U3VPMU5USExFc1Z3?oc=5",
-     "resumen": "Una editorial coreana utiliza inteligencia artificial para ilustrar libros; el autor exige la rescisión del contrato. Vietnam.vn",
-     "fecha": "2026-12-16T07:58:26+00:00",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Consiguen frenar los ciberataques de la inteligencia artificial distrayéndola con videojuegos: el Tetris tiene",
-     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaGk2cWJXVkZwTzVXdnpNLU9jWGl1SXZMOE9Pd01nYTZNNExFYmxzdGxnRDV1X19lb3Yta0JQcDFzLUE5OVFBR25Hc2ljNmIwdTdzcFdNZGdrTEV3SlZkWERlaU4ydlZueUN1M0hsRV9scGVfN0lQTkFqNkpEYTZvWENaVHFrXzk4eUo2QmJhZU5UNDRCS1kyR3RwUFRpa1NQa1UzVjhvT2Z0U2phcmZPYktRZkppLWduNERCcFVleEc2R2h0bV9Kbk1BNTh1cmNtQTZpQWdCTUdvZ1BDUDdDeGRJMWRESGhqcFFDc0llOUxiRWVHa1ZQMXNDemd0M3VGY2fSAZYCQVVfeXFMTUNzdlRYZ1ljajdHUGlJX245MkFMdmJ1dEVUOEpmczBfWGFQNkZDV1FtRDA5bWRTdFpGRndlUXFDN0dWTkpQZTFxYWdlQkJrTUxTSnFKRVk0dy11NVVVbWN1RW1jWW80bUQ0R09ob1FNemFlMkdhTl9ubHdpc0VmQ0k2bE9KQ0tyOUwxc3Q0LUpwQWZ4RW5ZaEE5aHltZElrSTl4MjVZWXlLc3VyT1kybzJHOHU3cnUtQjBpWTlJS3c3MExsVzJYa0hrUHJ0N2ZfNTAzQUNRMXA3dnpPT1B6VGFJX3hzM2U4UVY3QkJXaGtMeGhEeDhUTkZYR0hiLTlPemJpeUI2SmRFcGxYNGk1TklhRWZ2Vnc?oc=5",
-     "resumen": "Consiguen frenar los ciberataques de la inteligencia artificial distrayéndola con videojuegos: el Tetris tiene Diario AS",
-     "fecha": "2026-12-16T07:51:06+00:00",
-     "medio": "Diario AS"
-    },
-    {
-     "titulo": "Las cámaras con inteligencia artificial reconocen y detectan automáticamente las infracciones de tráfico.",
-     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSjFrbEd1cUNfcXpBem9rU2QwLXd3OWdSZDlwT1lKaWRLU1F1TmNxdGREUGo4b3FJTHFUczZneU9UbDBjU0NYeURrWElwdHVlUXhJbjZ2UjNKMGt2OFgtU3lzVEpiTHpQaTRlVGEwYmNyeHRhVjYzX2FwRnUyOVd4d2FUd2ZXd01RTlE?oc=5",
-     "resumen": "Las cámaras con inteligencia artificial reconocen y detectan automáticamente las infracciones de tráfico. Vietnam.vn",
-     "fecha": "2026-12-16T07:46:24+00:00",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Meta lanza su asistente de inteligencia artificial Muse en India integrado con aplicaciones locales",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV2Q1dmZHNWpDb25KaFR4VWNhdXpaQW5nM1RLV1hoU0hmbHcySktTdW14UEw1OXFoWmdfcGMyYXpCRE1iWnFNNU9SQlFCSE9QV1NTU2pMTEdOaTNFeXZoSnUyVU12VmtYbi1mTmpFMEFjSDRXbldGbDFUdzM5NjRTSmJ5Ym8zWXNlX3NweFFZbVo0aFVEdFh3aExjQWdNOHlsZ243UUNWV1RsdVI0ajlJeUZ0TnhRV1R5WXNvRGdENW1lLUJ0WWFXOE1ZLTZ3WUdZS2JldDE2dXV1ZXdoWFpiUXR6TnhoYk0xQ1lB?oc=5",
-     "resumen": "Meta lanza su asistente de inteligencia artificial Muse en India integrado con aplicaciones locales MarketScreener España",
-     "fecha": "2026-12-16T07:35:19+00:00",
-     "medio": "MarketScreener España"
-    },
-    {
-     "titulo": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
-     "resumen": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China La Ecuación Digital",
-     "fecha": "2026-12-16T07:32:13+00:00",
-     "medio": "La Ecuación Digital"
-    },
-    {
-     "titulo": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA",
-     "enlace": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
-     "resumen": "Meta llegó a plantearse gastar hasta 80 millones de dólares en un millón de libros en papel en una o dos semanas para cortarles el lomo, escanear sus páginas y usar el texto para entrenar a su IA. Así lo muestran documentos internos de la compañía que se han hecho públicos en las",
-     "fecha": "2026-12-16T07:31:55+00:00",
-     "medio": "Xataka"
-    },
-    {
-     "titulo": "La inteligencia artificial entra en el orden del día de los consejos de administración",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaDN1MEVaZjExWDlFZl9wZUdMamRNaWZMZFdKcEpycnM1TjlWcjNwS0tEcFd3Wm1UYlpVb3pXQUhLV0VhQzJFa1FmVjhRclBwMnlKdFpWLUltYzdUTkF2aWRmT1NyYTRUWHZoUmsxVDJCS3U1ZEplX3BwTTBLUWJ1Q3pRYmt2cUVXMjZhNnpxRERKVTlQUlkyOU9uQkRfcnJVY2NnbjVVNzBYSi1VclEwMmtqSWJNaHM2VXQ3Ql9ITkJkdXNJaEp3RnkwbUNKSE9JMkJ30gHnAUFVX3lxTE1aWDVlR3Vib0l2WG53U052dVBVRFZpQXYxcFVKejcyeGgtVWdDck1xMXNRQnhtaWtmM2RsNXByeU5ZSW01anZjTHd5REI1b2FuTFBsU0tyMjE4MEFHMU0wWVVUMk9IdmpZNkRnVWRUNlZUWVVxT3ExLURVb1dySWNZWFhBamI3M0xfTm5EZzlLOVVnRFI0Y0J6Ti1ZdFdaNHBlT3p0VXQ0eU55RnFsNm9vMmFreEw1UGpMNmkwUmxMWGg1RmZ0cGM1ODBaWXVmR3dkX3VCU0JqcUtHMDFJSmRkNlNTU05lNA?oc=5",
-     "resumen": "La inteligencia artificial entra en el orden del día de los consejos de administración Cinco Días",
-     "fecha": "2026-12-16T07:30:00+00:00",
-     "medio": "Cinco Días"
-    },
-    {
-     "titulo": "Nutanix: control de agentes de IA y talento para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUNDR2I2cDRnMURNcWV6Y09TMF9XVm0yRER2V2hxTEtSVHJkS0RGY3E3Vkl6UGVQUU54V0M2UUlZd1plc2hkNzF6QnB3QVMyS3FtcUxrTW94SGxDSFhFS0tGYUhvMjJMS2J0RVVhdWNvNVhMZFVnRHNYV0tFRDlHbnVNSERBc25rTVJyUVZrem83cEV0cGRmSkY1XzlfY1Z3NWxtcw?oc=5",
-     "resumen": "Nutanix: control de agentes de IA y talento para 2027 La Ecuación Digital",
-     "fecha": "2026-12-16T07:24:38+00:00",
-     "medio": "La Ecuación Digital"
-    },
-    {
-     "titulo": "El Pentágono pide 50.000 millones de dólares para ampliar su capacidad de inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdndDTHRWNUZrWjk1VkpxbnR6d24wYWtqYlphbWItVld2WkVHUmtTSmhTcDNpT1QzUnRMNEdIMXhVVk9nSjIwQmJVTXFlbEtzczBnNl9feXFLUzF5RW5PNUloUW9UcXV6bnpNY2ROdDJENkhxWFpJekFXclpLcy1HRDZEeU1KQU1Ua2VKdGR6RW1PQ3g1T2VQQm1wWllzcTB1ZHNuaW5HNDRNZW5XWEM2dmphZ2hMUjM2d2Rn?oc=5",
-     "resumen": "El Pentágono pide 50.000 millones de dólares para ampliar su capacidad de inteligencia artificial La Ecuación Digital",
-     "fecha": "2026-12-16T07:21:03+00:00",
-     "medio": "La Ecuación Digital"
-    },
-    {
-     "titulo": "Software con IA: el coste posterior para la innovación",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1pTVTRaWEZYQWU4QmNseXlfNE1UWEFhaE5sZFVlOGI0bU5CWUFQSll5bGplVlFPelF1dFdTcS1tYkRfQllOVXZLQ3dwWnFOcDlScVVrZGFxNVFpOUtRR1FxMWpBWm52b09RS183eFJvMV9aTU9XQjFaekp2VkNha3V3U2JOWENyMzZTckFsN3pMdl9lM2YwSF9HYlBFZ1JzQ3gtQWhxN3dmM3pCcl9ob1ZWT0ZfX1QtU1RucTZ0ZUNTenBabEFCVWdsWQ?oc=5",
-     "resumen": "Software con IA: el coste posterior para la innovación La Ecuación Digital",
-     "fecha": "2026-12-16T07:11:28+00:00",
-     "medio": "La Ecuación Digital"
-    },
-    {
-     "titulo": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUd6VmJkSFU1V085MGIwYnp1WmZLaHJpcXpLV2cxaVMwWk91TkJDQk1DZVJ5WFVLcU9ITEExU25FcWdmdDZKRFN0Yk04b2g4UGVURGQwWkRoRXh6NnJJUU1WZDdYZGptQWtfSU1BYVBYVFRhRHoxdWZic2JHX3M3UWozc9IBgwFBVV95cUxOTWJqYUxjY0pwOHVIdWlBcFN2bTdjWEVYaU9lOEUtUktzTGJqbzBjWG5ma3N3WU91cG93QjhVUTFaQkYyMWJxaUFwSFJvQzVjQk5rcWRpLXhheUNuU1p4NXVsLUxSOENINzc0WVFxa2VhQURKV2hOcEdyamRiVDhiTU03aw?oc=5",
-     "resumen": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial El Mundo",
-     "fecha": "2026-12-16T07:10:14+00:00",
-     "medio": "El Mundo"
-    },
-    {
-     "titulo": "¿El consumidor mexicano incorpora la inteligencia artificial a sus decisiones de compra?",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbVhHODhqN1pCQlJvbjNGQ1F2Tm13aW40c1o4WTJlYXYtR1JMYXVlaEhjMDFSUzlyRVlkY2ZYYkNlVGt2RlhtWWhVMGNkdlNCNHlBdGp1STZtR2NSVml6Y1JVZGt3OXlmbVVhWXFFaEFMVzFxc19wZV84b3p2YmNiYzJyVmlMTVQzWWkyS3N3UzRiX3hZVEpJbkhtbTk2cUQ4X2lzNkNLNjRHVzh3cU9haQ?oc=5",
-     "resumen": "¿El consumidor mexicano incorpora la inteligencia artificial a sus decisiones de compra? Revista Merca2.0",
-     "fecha": "2026-12-16T07:10:00+00:00",
-     "medio": "Revista Merca2.0"
-    },
-    {
-     "titulo": "La inteligencia artificial y los temores de una carrera sin frenos",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaVpxdkJuNFVVT1BVZDJGbWdJQzZocC1OZnRPWTRlNlVHYXVwT3VLMF9OaG1ZeUIxck5CR0dhX0FqUnd4ZTlZRU9CSUtCRnNDWWMwdTBLWFZaRXBBOG93bFkyVFo5U2ZvZXZReDU3c09EZjkxVVctX0ZuQkthSk1QS0Z0VW9iR25yQThZOGtYakNCLWc?oc=5",
-     "resumen": "La inteligencia artificial y los temores de una carrera sin frenos AlMomento.net",
-     "fecha": "2026-12-16T07:00:09+00:00",
-     "medio": "AlMomento.net"
-    },
-    {
-     "titulo": "La Inteligencia Artificial y su contribución al crecimiento y la productividad: ¿qué necesitamos?",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb201UFNMbnNENGdidEVLbmNOdHMzM3VJbXhONm1DRkhFckd6X1lKWVJ5MmxJUjNTdlhyZWdZaVJHMm5Xc2c3M2dnaFgzSHdYMDZvMjFXT3NXekhXaV83SFJ4ZEVIUTdWUk5pNWN3cnEwQ3gtSXZZbUpiX0l5dXViQ09SZThLZkowSWszQkpES2dOOHBMdzU0QmNjVEVtX2lvM2pjam5mVGhWVmxZaVZpTnBXaHVRc0g2Q1d0NmdEZkzSAcABQVVfeXFMT251aExWUnJmVE9GNU5ZaXRiRUxYbmtUVU1nNVBpdDBtMTNlWHkyTmlWZTd0OXkwQWR4OTJyZWQzNGZWd203b2JZNkFqQjQyOGtKQTVSaF9JOWhhaThmcWtUOGJ6bngzcTZtX2ZnUmFjQXI5U1UzTzF1UTN3eVdvUy12YkhpM1pnajh4XzNJLXM1WmdDMWF6bTFrRm5WbGx6emtMblNUN2NwMW40VEtVV29jRzBteVRrTFZjdWFTaDl0?oc=5",
-     "resumen": "La Inteligencia Artificial y su contribución al crecimiento y la productividad: ¿qué necesitamos? MILENIO",
-     "fecha": "2026-12-16T06:49:33+00:00",
-     "medio": "MILENIO"
-    },
-    {
-     "titulo": "Las bolsas asiáticas flaquean ante las dudas sobre la inteligencia artificial y los tipos de interés en Estados Unidos",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMHZXSmFRT3VybkwzQjRVaE82aWRSS1dtemJvUVZFc05zV2dHMW0wZnNrcU53cjNQSXRTOUdTRTJrOG5DVFBQM1pqSFFsaUk3cWU5T0pCMGpIMDdzbkIyMl9mVTlTd245eGtVOE8wRk1IdDB2bl9DUjZxRVVOTkVNaW16Uk9fcE9YNk10R0tpbjlFbmVBZzd2bDRzR1lCRTFNbnI1VS1TOGlGaFZHQUZvT1hKU1dZSm1MLXJPSG9xYlNFc0xyY0pJWjlIVmFGRGp5eTRCbDBRTVdDRFo0WllqYWNKVFY1QTNRNFV2MQ?oc=5",
-     "resumen": "Las bolsas asiáticas flaquean ante las dudas sobre la inteligencia artificial y los tipos de interés en Estados Unidos MarketScreener España",
-     "fecha": "2026-12-16T06:42:16+00:00",
-     "medio": "MarketScreener España"
-    },
-    {
-     "titulo": "Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a combatir en Ucrania",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWVhuTURldW1seEkxVV8weWtsYy1VYUdjaW0tLVZ6UGZ3U2haa2hDbFBNRDJsaHZvMjlweWluSi1pcl82WlNoYWJHMTV2aUt2SzV0LUIwX0hTVTVpNlNGVnVNWWZveEtyN0NmZThrdHpURmd2QlY5OXV3VVI0UjFpb2dLeVdyaFZ1X3VMOUxERUVVY2p6S0FGaTVXY3lrTjVFZDhjejdjN2xSel9LTUFnRC1OaENtRjRxV3dlR0J0ZVg1ZHU3LVVrMUVVX09QQzNHdnU4S0hFNlVDanM4ejVsb0J6elhqMHktd3RpRldULVFiUdIBjAJBVV95cUxPVlpnbWRHaERRV2F6d3RabC1McHAtU0JxaU45bEROZDlNV1hXX1E2eFFTRkx4Vi1OQkhwQldNaTFySnpPT2k1cDhhZHp2ZGNEYm0wVnQ3NlV6cGd2dExoUU1jNVJwVnRRbHZVN0lURnI5bDRxWlV3UGFqb1VXdWlTcHgxZzVNb1NadUxTWXBKNUJ2VXNjM2x4c3d0TmlIVGNnMUJ2VEJPZm40ZVVicjEtV2s5ZGlicElPMGVDNXNtUHpRTWdkbUFCdld3OXhZaWYtLXl0Sm94bGRSN0t6N3hpRGJTMnlDVTJFTjg5YzJDQjAzTUM1Y2p5WHl5Njh1UmI2N1VibkFuQ3hkbzA1?oc=5",
-     "resumen": "Una empresa rusa utilizó inteligencia artificial para reclutar a extranjeros y enviarlos a combatir en Ucrania Infobae",
-     "fecha": "2026-12-16T06:42:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Trump se abre a abordar posibles límites a la inteligencia artificial, pero rechaza una regulación estricta",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTEVLYWpkOXFlSTJVQTJEbzRsWjY2YkdlalVyOXNYd0Rub2NvVFVCZmdvNUs2Mkd0enBZUTB5N0h0ZXV3MUR3V0JBeDRXanlCcVh5WWRHSlFvdzdzQ3RSOHZaWXZydmFxSVZJbEtJNk1hSzlUTk8zWnRLX0thbnF6VHpheHVKZmc4WlVGTWpQYmRVQQ?oc=5",
-     "resumen": "Trump se abre a abordar posibles límites a la inteligencia artificial, pero rechaza una regulación estricta Yahoo",
-     "fecha": "2026-12-16T06:35:00+00:00",
-     "medio": "Yahoo"
-    },
-    {
-     "titulo": "Inteligencia artificial para la detección temprana del riesgo nutricional en pacientes con cáncer",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckt5aUtIcWE0aWI1WmNZUS16dGpwcm81dWVZb2ZsS3o2aThtV3cyLVBhSm9TZDByRDJkTzRQSkJqQkhqZGxPQWptWlo4YXFwUlhVR1BxOVQ4Y1ctbWRJaXFfSlJCbmZCbWx0QXUxeTlmTDJLanlkaDh1dXU5WGhvdncyRVJObFFpTjlBWjhWcVhSWlRTWWdPQzh5R2lHVmJhZ3BsSUJnbWRBT1ZYUWFFbjhB?oc=5",
-     "resumen": "Inteligencia artificial para la detección temprana del riesgo nutricional en pacientes con cáncer Innovaspain",
-     "fecha": "2026-12-16T06:32:30+00:00",
-     "medio": "Innovaspain"
-    },
-    {
-     "titulo": "Investigación, lengua y universidades en la era de la inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZuby1TYnhxQUFMeWhFT0N1NjhxSkVzYXRFU0RuZHdiQ0lCajdVTVEza094X1lOU1R0WHdyS0lxRmxEUEJPb0VIdTI1MXdhR1JpUHRPWW9TSGY1UW9ablNWdExEN2NhWlhTcU9zemszenJRcy13ejk4ZUtBcmV0bXJZcUg5YXFUdGU5MXlRNVYxSDBDaHVmTUJaLW5fSW5IUmlTdmxYb2dZZVhTWHR5SFlTNmdPeWVkejB2dnlONTREdkp3MFlZ0gHMAUFVX3lxTE81Y3c3MmZFOTYxRUliVWRhRzFvay1HcXZjcVpMMG55WDRPc1FpTTlSNnhYdWRydVFPQWpEdWdoSUtHdl9XOHdBNHZsaWVGVnY0UUEyUGMtVGVoQy1QYWxSY1BHLWVTMWttYWNhVm1UQ1YwNGQ5YlkzTmpnT01mUE84bEl5azNJNnpnVm1mZ21wMGVYYVN6SmU4SENJbXM5bS1sSjQzVm9GNUd1aC1WX3drbEhpR3phRkVxbDdqSDlaZTV5TWxMcDlnU0lTTA?oc=5",
-     "resumen": "Investigación, lengua y universidades en la era de la inteligencia artificial La Rioja",
-     "fecha": "2026-12-16T06:30:06+00:00",
-     "medio": "La Rioja"
     }
    ]
   }
