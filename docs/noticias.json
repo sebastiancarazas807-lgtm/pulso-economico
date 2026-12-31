@@ -1,11 +1,39 @@
 {
- "generado": "2026-12-30T18:32:55.577164-05:00",
+ "generado": "2026-12-30T19:13:51.865387-05:00",
  "saludo": "Sebastián, tus noticias del día son…",
  "secciones": [
   {
    "id": "peru",
    "titulo": "🇵🇪 Economía del Perú",
    "noticias": [
+    {
+     "titulo": "Andino Global presenta solicitud para listar sus acciones en la Bolsa de Lima",
+     "enlace": "https://gestion.pe/economia/empresas/matriz-de-andino-investment-holding-apunta-a-la-bolsa-de-lima-tras-su-ingreso-al-mercado-espanol-noticia/",
+     "resumen": "Andino Inversiones Global (Andino Global), compañía española que cotiza en BME Growth y que es matriz de la peruana Andino Investment Holding (AIH), busca ampliar su presencia en el mercado de capitales peruano. La empresa presentó ante la Superintendencia del Mercado de Valores ",
+     "fecha": "2026-12-31T00:06:37+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Corporación USIL reordena plana directiva: nueva rectora y cambios en gestión en USIL",
+     "enlace": "https://gestion.pe/economia/empresas/corporacion-usil-cambia-su-plana-academica-y-de-gestion-en-la-usil-con-foco-en-tecnologia-noticia/",
+     "resumen": "La Corporación Educativa USIL, que administra la Universidad San Ignacio de Loyola (USIL), anunció cambios en la conducción académica y de gestión de la casa de estudios. Los nombramientos, que entran en vigor en enero, apuntan a la innovación y al desarrollo tecnológico de la of",
+     "fecha": "2026-12-30T23:50:41+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "CFO, CIO y CTO: las habilidades que buscarán las empresas para los altos ejecutivos en 2027",
+     "enlace": "https://gestion.pe/g-de-gestion/reportaje/cfo-cio-y-cto-las-habilidades-que-buscaran-las-empresas-para-los-altos-ejecutivos-en-2027-noticia/",
+     "resumen": "Altos ejecutivos en 2027: las empresas elevarán la vara para contratar CFO, CIO y CTO. Ya no bastará la experiencia directiva. Según Cornerstone y Trust Consulting, buscarán líderes capaces de demostrar resultados, transformar negocios y convertir la inteligencia artificial en va",
+     "fecha": "2026-12-30T23:49:44+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Emergencia eléctrica: ¿qué medidas evalúan las empresas privadas para ahorrar energía?",
+     "enlace": "https://elcomercio.pe/economia/emergencia-electrica-que-medidas-evaluan-las-empresas-privadas-para-ahorrar-energia-noticia/",
+     "resumen": "Conoce qué medidas evalúan los gremios empresariales ante la emergencia eléctrica, cuáles contribuirían a reducir la demanda en horas punta y qué alternativas permite la legislación laboral.",
+     "fecha": "2026-12-30T23:35:11+00:00",
+     "medio": "El Comercio"
+    },
     {
      "titulo": "Precio del dólar en Perú: cuál fue el tipo de cambio del miércoles 30 de diciembre",
      "enlace": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-y-tipo-de-cambio-del-miercoles-30-de-diciembre-de-2026-segun-bcrp-sunat-paralelo-ocona-compra-y-venta-dolares-sbs-cotizacion-lbposting-noticia/",
@@ -26,13 +54,6 @@
      "resumen": "vivo proyecta crecer un dígito en el Perú este año y busca retomar el doble dígito en 2027. Evalúa traer celulares plegables y aumentar su inversión.",
      "fecha": "2026-12-30T23:19:52+00:00",
      "medio": "El Comercio"
-    },
-    {
-     "titulo": "Andino Global presenta solicitud para listar sus acciones en la Bolsa de Valores de Lima",
-     "enlace": "https://gestion.pe/economia/empresas/matriz-de-andino-investment-holding-apunta-a-la-bolsa-de-lima-tras-su-ingreso-al-mercado-espanol-noticia/",
-     "resumen": "Andino Inversiones Global (Andino Global), compañía española que cotiza en BME Growth y que es matriz de la peruana Andino Investment Holding (AIH), busca ampliar su presencia en el mercado de capitales peruano. La empresa presentó ante la Superintendencia del Mercado de Valores ",
-     "fecha": "2026-12-30T23:08:24+00:00",
-     "medio": "Gestión"
     },
     {
      "titulo": "Emergencia del sistema eléctrico: ¿qué impacto tendrá realmente el sobrecosto de las distribuidoras en los recibos de luz?",
@@ -112,9 +133,9 @@
      "medio": "El Comercio"
     },
     {
-     "titulo": "Ejecutivo aprueba en S/5700 el valor de la UIT para el 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl9mYXB3QTBtdzlPbmgtRUhTTmd6Q01wQ3NTVHByN2V4YUZ3UGQwY0o5M0Rwb1BaRkR6THRNcWtVeGFGOGltZFAyNEcteHhBY2RrbFNEMG1qc2pZMVIzZ2RTN0ZxSWRGVlhaNGRaNXdSbXg3U1U4c3FlcURrZzV1LVdrSGlMN1NpaXJyZU9PZVlHX2RUYV9lREpLSktjNzlq0gGmAUFVX3lxTE9DZVZpTXliN1RjcFdtOU9UUjNvN1JWTFh2bVVmNFd2eUkwMXE3Nkp0RXA4bXhnWTFNVUl1Mm9ZQnM4LXYweWxhZ2NJYWozaDBXdmNuSVl2VFZTZS01eTdTbUJNUlNyVUZCRm5IT2VsLWFxVXAyVnZ5ajZRX0VRSE5LU2YyNTBHdkVLQjhjNWMtQmEzSnVlODl0d3ZJZ2tCOUI5U29hS2c?oc=5",
-     "resumen": "Ejecutivo aprueba en S/5700 el valor de la UIT para el 2027 América TV",
+     "titulo": "Ejecutivo aprueba en S/5700 el valor de la UIT para el año 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcl9mYXB3QTBtdzlPbmgtRUhTTmd6Q01wQ3NTVHByN2V4YUZ3UGQwY0o5M0Rwb1BaRkR6THRNcWtVeGFGOGltZFAyNEcteHhBY2RrbFNEMG1qc2pZMVIzZ2RTN0ZxSWRGVlhaNGRaNXdSbXg3U1U4c3FlcURrZzV1LVdrSGlMN1NpaXJyZU9PZVlHX2RUYV9lREpLSktjNzlq?oc=5",
+     "resumen": "Ejecutivo aprueba en S/5700 el valor de la UIT para el año 2027 América TV",
      "fecha": "2026-12-30T22:00:26+00:00",
      "medio": "América TV"
     },
@@ -159,27 +180,6 @@
      "resumen": "El Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público (Ositrán) publicó el último 26 de diciembre un ajuste a las tarifas del Aeropuerto Internacional Jorge Chávez (AIJCH) desde el 2027.",
      "fecha": "2026-12-30T21:19:00+00:00",
      "medio": "Gestión"
-    },
-    {
-     "titulo": "MEF habilita recursos para que 1,3 millones cobren 200 soles de Bono Preventivo FEN 2026-2027",
-     "enlace": "https://elcomercio.pe/economia/mef-habilita-recursos-a-entidades-financieras-para-que-13-millones-cobren-el-bono-preventivo-frente-al-fenomeno-el-nino-ultimas-noticia/",
-     "resumen": "MEF habilita recursos para que 1,3 millones cobren 200 soles de Bono Preventivo frente al Fenómeno El Niño",
-     "fecha": "2026-12-30T21:18:55+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Economía peruana crecería 3% en 2027: inversión privada avanzaría 8,5% e inflación seguiría bajo presión",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY1IzRWgxSGlRMGh2T3dCdzlIRjdzLUxVNk1RbnVVSVd4aXBmMF9ZMjRYUWtQSUpSd0FQZVV5Vy1RMTBEWUsyVjFCb3BRdHJXSF9qNC1ZcHJTU0VJTVdBYWFZT1dMLTh5THpuRndBXzlOdVRwU1FXNmhZRVdxRUY2QUlnZWtQekZCMV9fdGlQZ3JKeEtaR0Z4cGh1enFfbEtqTW1TRHVZWDBoeFdISElPcFpZemptdkdZeGlVRVh2THZ2MmhQcjR3Mw?oc=5",
-     "resumen": "Economía peruana crecería 3% en 2027: inversión privada avanzaría 8,5% e inflación seguiría bajo presión Diario Altavoz",
-     "fecha": "2026-12-30T21:06:15+00:00",
-     "medio": "Diario Altavoz"
-    },
-    {
-     "titulo": "Dólar en Perú: precio cerró a la baja este miércoles 30 de diciembre de 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMlBRNjktMlJqQ0pZZGhIaWZGcEw1blJKcFV6TWFWWXhzRlF5SDNKbkFZdWtMcUNwTjFuZkx1QmxxWVktNklYbG4ya3o2U1J0NE9QQmJyZmc4MmpSOVlINkNlc3FqWlFGMEZadTFDMEkxTVFVS0pBeXFVZkF0dXJ1WVFTSUhvSFgtSVlVWnZFbWVLWDBvS0R2bVBBd1hmb0tCVEsyMXR1UXBrd2MwSmYzZUhEUEkya2tsNEhTZHRaeldnMVdOWnhOX0toblRINmF6Q3pZNDBHYVNXbVkxaGVHcHVHUkV2TVA1T1Yw?oc=5",
-     "resumen": "Dólar en Perú: precio cerró a la baja este miércoles 30 de diciembre de 2026 Diario Expreso",
-     "fecha": "2026-12-30T21:03:22+00:00",
-     "medio": "Diario Expreso"
     }
    ]
   },
@@ -188,6 +188,20 @@
    "titulo": "🌎 Economía internacional",
    "noticias": [
     {
+     "titulo": "Las actas de la Reserva Federal apuntan a más subidas de tipos en 2027 ante la persistencia de la inflación",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEppTEZaYVBEMWdDcjhZbjc2bUd4b2M2dnJiTHZrcUhKaFhZd3hqZzAzNzktT2tKTkNiSVoxRjlZcUpYTGJQYnhacGZ1M3lvNnM5WXRSWXZsbTdoWnA4NDI3c0JmcVdsaHhVWWktVmRiMF9fdGZUTVJuLWdLSUE5WnE3c20yZw?oc=5",
+     "resumen": "Las actas de la Reserva Federal apuntan a más subidas de tipos en 2027 ante la persistencia de la inflación Diario",
+     "fecha": "2026-12-31T00:01:03+00:00",
+     "medio": "Diario"
+    },
+    {
+     "titulo": "La Reserva Federal se inclina por nuevas subidas de tipos de interés ante los riesgos persistentes de inflación",
+     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81OFdha0RYWkg0MDhINmhTVE1KZnJ5bWRvWUhHT1dKaHg4WkVMTmRnSVZ5Vk14djVWX0ItLVI3RmV1QmtyYXNSOHJSbXRnRDNTZ09aVERvRzZ6eGZhSVlyLWJB?oc=5",
+     "resumen": "La Reserva Federal se inclina por nuevas subidas de tipos de interés ante los riesgos persistentes de inflación 재경일보",
+     "fecha": "2026-12-30T23:35:00+00:00",
+     "medio": "재경일보"
+    },
+    {
      "titulo": "Las actas de la Fed anticipan nuevas subidas de tipos y abren la puerta a incrementos de medio punto",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjNhUGRXVWpSWndyMWprZXc1UmtaRnloY0MxLVNyMlBUT3pJdGcyQ3FLN2Qzc1RYWlB5WGgyRFUwdXVvb25FMVRwODdQc0FVQXRsR09pRERJeFB0YlFBZDk4Yjg0MWl0Ml9TVGpndjdCWFllSGtCRmJtNUotaENIdVdmbjEyNzY1TU40VlFKRG5RcmctVnNFcTdZSEVVN05Gd0hNR3pVSnljRFUyZnNKTEdraS1VS0w5bzVFaVZDV3lweUJUTUHSAcsBQVVfeXFMUEdkM0FmSWJyeUxLaG1BeU9oc2FBc0tyS3dpM1FoY0trTTg5U0hFQTZrSnFadTRBT0JycjR0bUJJQ2NZYndsaTJJX2RuWG1INXJxbWY2dG9xLW5sakJ2U2RuNEFYU1BvUURTT3huSGg3OGZJenhzUTk3M05KUmFmUTd1SnpqTjlDN2p5cXFyREw4dFJHSnZUSndoazFOa3VzNHR1NE9BLVVmMnNDaTBKVW1oSGtfT055U1F1aFJuUEpiaXRjN0pLbkZHMG8?oc=5",
      "resumen": "Las actas de la Fed anticipan nuevas subidas de tipos y abren la puerta a incrementos de medio punto El Boletín",
@@ -195,11 +209,11 @@
      "medio": "El Boletín"
     },
     {
-     "titulo": "12 de 16 ciclos de alzas de la Fed llevaron a una recesión. Tres claves para determinar si 2027 también",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdnlsQkR4UmYwVkdaSkwyRFByQWJhY0JYUHByM2FQVlZRRHVDTEcyNlRzQ0NfaGRWTGRsU29FUElJVUNxTDNFNXM5a0RrblJaWWZYd1N1S09Oc09Vam9LYkU2VFBxbFRXb3p3N1dHeHZOMHpiQWFiRUJCeUVzb3BJV1NmekVFcFhJZlBSQU9Oc1hGdjFBd0JfRFV1aWx0X3hnQkpvcElEWmZ2bjJtREJfdmxyXzBnazBPNnJKM3E1TDJ4b3NXc0RZcVZjWFB1Uko4QzgyZUVORlJTVUNFM2lJeWhYNA?oc=5",
-     "resumen": "12 de 16 ciclos de alzas de la Fed llevaron a una recesión. Tres claves para determinar si 2027 también investingLive",
-     "fecha": "2026-12-30T22:57:36+00:00",
-     "medio": "investingLive"
+     "titulo": "TENDENCIAS 2027 | Siete fuerzas que cambiarán las reglas de la inversión mundial",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0xkRU9xY3FGdXZnalhCWllpbzVmT0doODBScERRZzhEZ0FqMzYzYXV1X0x2N2hTT1g2eDFSWXl6UHRtVGZ3NHB6YUJfdUJ6cWhFdFU1dVE2YnpTREFvQ09vZHEyS1RpQUZBU0NZdlU3VHkxMlhWRDNzTVQ1MFhvVWtXTldiZTZhZ1pqSVJOblh1aWRNQzlkalJVcTVnQXh3ekNZUF9NVV90aTgtempvZnZZMnhRalJrSzE5ZUc5SlgyVnM?oc=5",
+     "resumen": "TENDENCIAS 2027 | Siete fuerzas que cambiarán las reglas de la inversión mundial www.revistaeyn.com",
+     "fecha": "2026-12-30T22:33:47+00:00",
+     "medio": "www.revistaeyn.com"
     },
     {
      "titulo": "Trump se enfrenta a la Reserva Federal ante la posibilidad de nuevas subidas de tipos en 2027",
@@ -235,6 +249,13 @@
      "resumen": "Precio del dólar hoy 30 de diciembre de 2026: el peso mexicano pierde tras las minutas de la Fed EL CEO",
      "fecha": "2026-12-30T21:07:39+00:00",
      "medio": "EL CEO"
+    },
+    {
+     "titulo": "Fed anticipa más alzas de tasas en 2027 ante una inflación que se resiste a bajar",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qbzgwMWtqbndUemdOaW5YRmlOVXB1SDFWdkRDTFBaZXlNZjZMNHp3ZnpkWHVkMmoyUW8yczZtVlcya1Zma2F1bFdOcEF3dEFCSmFqOUdfVFhxSnFZeEFpdHJ6eWdJQWk3TjFpYkR2LTZHd1g1TUg2X2F3Ylo3dw?oc=5",
+     "resumen": "Fed anticipa más alzas de tasas en 2027 ante una inflación que se resiste a bajar Alto Nivel",
+     "fecha": "2026-12-30T21:07:32+00:00",
+     "medio": "Alto Nivel"
     },
     {
      "titulo": "Miembros de la Reserva Federal consideran necesaria más subidas de tasas ante inflación persistente en EE. UU",
@@ -340,27 +361,6 @@
      "resumen": "El dólar se mantiene por encima de los S/3,50 a la espera de las minutas de la Reserva Federal El Comercio Perú",
      "fecha": "2026-12-30T18:40:38+00:00",
      "medio": "El Comercio Perú"
-    },
-    {
-     "titulo": "Cinco riesgos para la economía mundial en 2027",
-     "enlace": "https://www.dw.com/es/cinco-riesgos-para-la-economía-mundial-en-2027/a-80322883?maca=spa-rss-sp-eco-1009-xml-mrss",
-     "resumen": "2026 dejó al descubierto graves problemas en la energía, el comercio, la inflación, la IA y la deuda pública. ¿Traerá el nuevo año el cambio de rumbo que necesita la economía mundial o estallará alguna de estas crisis?",
-     "fecha": "2026-12-30T18:33:00+00:00",
-     "medio": "DW"
-    },
-    {
-     "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-     "enlace": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
-     "resumen": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
-     "fecha": "2026-12-30T17:30:49+00:00",
-     "medio": "BBC Mundo"
-    },
-    {
-     "titulo": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-     "enlace": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
-     "resumen": "Hacienda estrena una estadística que permite conocer por primera vez de forma homogénea cuántas personas trabajan en las Administraciones y empresas públicas",
-     "fecha": "2026-12-30T17:09:42+00:00",
-     "medio": "El País"
     }
    ]
   },
@@ -369,11 +369,39 @@
    "titulo": "🤖 Inteligencia artificial",
    "noticias": [
     {
+     "titulo": "De la IA generalista a la IA experta: la clave de la transformación empresarial en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0RUx2TjlGdnZnUGJzY3c2NnBMY0E4RDZ5RV9YN1l5WmpGVUg4NVhoT0FGREthWERxVndpVDhFS0FKQWZHV3A2bExzLTJFejVJbHE1QXc1LWxLbXphY1AyUE8zSFQ2aTdjeEE?oc=5",
+     "resumen": "De la IA generalista a la IA experta: la clave de la transformación empresarial en 2027 Revista Byte TI",
+     "fecha": "2026-12-31T00:05:00+00:00",
+     "medio": "Revista Byte TI"
+    },
+    {
+     "titulo": "Physical Intelligence, cerebro de robots, vale US$20.600M",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd201LTBUOGx3YjNaTXpBdWkwTEl3bURFdVpkTndSSWw1RkxFY25qNjF0WGtUVWZ0RHozOExCSTBJNHBPbW9scGJ3SmRvcGhVbmgwMGxyRl8zbWpYcEJZcmVmNjRLa3NJYlJzd0RrQTBJRXpVSTNteWY2alBnckItWmFrdmpodTFmTW1SNTNn?oc=5",
+     "resumen": "Physical Intelligence, cerebro de robots, vale US$20.600M El Ecosistema Startup",
+     "fecha": "2026-12-30T23:51:27+00:00",
+     "medio": "El Ecosistema Startup"
+    },
+    {
+     "titulo": "Corte Suprema dicta regulación para el uso de inteligencia artificial en el Poder Judicial",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFhIdTJncWFULXdfLWdvOTNqQURrenhWaVBMcnUzVDhCM0tUWGlxN2xVcGw4UTYwUUVEeG9aenNMRDNtVTcyZllQd1k0NkN3SHhTR0dOYU9zYzhxSnI4bWVxREc3V1RNVzRvZmZYS0RBd2tzYkhzdS1XWlEzb0tIa2Q4VHJEZ0RlemJURnJRWGxxM19kMS0xcW5CLS1sM3dEUGJYOGtNWkFsVk1PTW9lUHpTLTdrUkllNzFYZEZuT3BMQWNuT2tPcWw2M2J5VGl3ZWc?oc=5",
+     "resumen": "Corte Suprema dicta regulación para el uso de inteligencia artificial en el Poder Judicial Radio Camila TV",
+     "fecha": "2026-12-30T23:48:45+00:00",
+     "medio": "Radio Camila TV"
+    },
+    {
      "titulo": "Adultos mayores de Pueblo Libre fortalecen su seguridad digital frente a estafas con inteligencia artificial",
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdDdXRGY1aExkbWdyMXNrU0ZIbVhpQTR2alhOUVg2LWJtejEzZ29HSVJUbEMtZlVNUkVxX1lHVl9YV2VKNGdPdTNGd2xuNEhWdnhxV0V4Z0UxaDZWcVlBbU9rTHgzOEd3Z1ZZMGJKQWI0aDRIRktsQWlDWWV6ZGQ4ZTdOOVJ0ZlVVQTZrcjZMQW4wRXhCbmoxVmV0TDNwckVxNl8yeHVLM0NlcktNWTVXR2VQUE1NRGtpR21sS3BIc0pNOHU1aTRNTUZmQVpkbFkxVEpUb1pkdG1DbDZnWXBGYjVB?oc=5",
      "resumen": "Adultos mayores de Pueblo Libre fortalecen su seguridad digital frente a estafas con inteligencia artificial Business Empresarial",
      "fecha": "2026-12-30T23:25:07+00:00",
      "medio": "Business Empresarial"
+    },
+    {
+     "titulo": "¿Y si le pedimos a la inteligencia artificial que se equivoque?",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2xua0dJZDZaQzZYWFpSY3FZXzhVcHJVVnlSNDFlSXpxRi14Yzg3c1NoelFMX1JBRUs4MzVtRVFCVEl6QlIxUFREMDQyQ1kxTlBPdDJ1ejc5SFplWWpIbldabExYcUZ6Ykw1SklGOXZ0a2sya0w5R1YwbGs0NkI0am9zaGtGeEl4TS04QnNWOGVOdE9YVk15dHphSTRCTzNxV0RyekdkLXk?oc=5",
+     "resumen": "¿Y si le pedimos a la inteligencia artificial que se equivoque? El Obrero",
+     "fecha": "2026-12-30T23:10:57+00:00",
+     "medio": "El Obrero"
     },
     {
      "titulo": "Top 12 de líderes que están transformando la salud en Colombia con tecnología",
@@ -430,6 +458,13 @@
      "resumen": "El director de IA de Meta, Alexandr Wang, calificó a los humanos como “retrasados” y “tontos” durante un evento privado con empresarios de Silicon Valley, donde afirmó que la IA será mejor que las personas para crear empresas y generar dinero. Sus declaraciones se dieron a conoce",
      "fecha": "2026-12-30T21:40:01+00:00",
      "medio": "Facebook"
+    },
+    {
+     "titulo": "El jefe de IA de Microsoft hizo 15 predicciones para 2027: espera un desastre y una pausa mundial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcDBFejRZSlVVMGlDUWwzdGRnN2w5SEprbEcwRHNRUnZvc3g5QTdzeVpMeGZPeFZoQUJMbHdWR293QVZRTS0zelppQ1h2ckNTNzEzcV9ZM2ZlTEViLWhBdDNQWlE3RzhuWl9EOWtKLUVVNWJTMzF1SlhKNmMtWWd2ZjhvbGpwS3hjWk5RVWE2dDVWUzdWdDdRby1iYl8tUHlBMWQ1ZHVqMzl1WURoNkozQUZOcHZ6dVJybkplQ2dDT0lKaGRxSVN6ekZvTmdod0xKTm5xcXp2VFgyRGRWM2xibNIB-wFBVV95cUxQZzFWMzNJNEZ1VnJ5U2lSRXY2MG1oYXFic09RaXE5ai04MHZQWFd1dXotREtrdEZqOThfZDFoN1pGNGJmQURXdkZCemhLMjhtWU9YU0N1R1IzcUQ3MXJTSGk2bXFzTnVseHVKU1h6SHdUWmszakVCdXRidUpsaVR4bklWMDdfRmp5NU5uUV9BUmNXd1F6UUNLV1l5Z1M1WndxbUh1SDM1WjJyX2NuRUdWT2M2RC13S05sTGQzdWZmSFhfY3NiSmdpRFd4anpIYkY4bHZFVE9NZjBWSFFTeWhVQWNhNy1IX3dPSTVCNWNDRGlFTmd3VXlfYW44bw?oc=5",
+     "resumen": "El jefe de IA de Microsoft hizo 15 predicciones para 2027: espera un desastre y una pausa mundial Infobae",
+     "fecha": "2026-12-30T21:40:00+00:00",
+     "medio": "Infobae"
     },
     {
      "titulo": "Minsa incorpora inteligencia artificial para agilizar la detección de lesiones cervicouterinas",
@@ -507,41 +542,6 @@
      "resumen": "Inteligencia artificial e ingreso básico universal: ¿quién pagará el futuro del trabajo? Howl.Link",
      "fecha": "2026-12-30T20:32:48+00:00",
      "medio": "Howl.Link"
-    },
-    {
-     "titulo": "La inteligencia artificial pasa de preocupación a herramienta de producción en Hollywood - Canal 12 de El Salvador",
-     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yWnl3VFh5SlY3d25paUNOYi1ySUhvQzhoUElXZ0o3QXBkdnhiU09SNTU5c0hwSzhnOU04?oc=5",
-     "resumen": "La inteligencia artificial pasa de preocupación a herramienta de producción en Hollywood - Canal 12 de El Salvador Howl.Link",
-     "fecha": "2026-12-30T20:32:41+00:00",
-     "medio": "Howl.Link"
-    },
-    {
-     "titulo": "Varios multimillonarios de EEUU poseen bunkers en caso de un apocalipsis de Inteligencia Artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWXNXdVExclV1WGRTMzM2NXJ0NWFGLXdaaHpxb1g0LTZNUEdzLU5hZzhRdHctR015V1VYRGlaa2FKNTF1OGJHNjg2M2NjV3NDdUI2OGM1MThIc1RzdmdNMWV6b3kwX2JXTlJjODhzdEI0ekd2cFJPVnpyRWlwVUlwQ214eHlRbmtnbVI1VGM4SENmYlRqWEF4X2xtRUxrUXNMZnNqcXRsaGFsMXFIanJEZXM1UHdQQzRHNnFaYXBEeG5UWGEtclhmTzdVWjN4X3NmU2pFdWFnczB3LXhleUVrT3c2a1BhM0hvLW5PVmdrVWxlWm5HN01z0gH3AUFVX3lxTE1neG4xWGNMR0ZhM2pHbDUwZXEyUU5SaXpXWlZEUm9QTnZLeWFrVER2R2FZM0ZyMzIwZ2RwYWd4SGRObVpCRU5vSUR2V3Q2ZzNEaVlmUlhKdVRCM3RCTHlnXzBDT3dqV01XR2N3OXc3Wi1zNHBiZEtUU2pDdmxQTUJGeTNYMHhpV2lJSFRFQU1vTHB2UUd6Qmtnam1EcUdYSU80cUkwVjQtdnlqcHVSLXZMYm4tVVdwdnhjamFDTS02RjBDY0hwdi1TVk9zdG1ENmoySzBVT1duMC1kSmxPVnVWRWZTaEJaLWhFQWtRZWtEb0U5eXBHa1E?oc=5",
-     "resumen": "Varios multimillonarios de EEUU poseen bunkers en caso de un apocalipsis de Inteligencia Artificial Antena 3 Noticias",
-     "fecha": "2026-12-30T20:22:50+00:00",
-     "medio": "Antena 3 Noticias"
-    },
-    {
-     "titulo": "¿Puede la inteligencia artificial evitar que Irapuato se quede sin agua? Esto dicen los especialistas",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTWl1QUc1VXRaVGdSOWxaak5wUVRBakpaXzY4bHEtUVp1TGxFVTVCVDR3YkVVcngyejBaOVRZZ1ZPdnA2a21iczR1WHE1bUlFRzR6bTE0dzdxOVdDSmRSVUNPcGRYMjc4ZTE4SFFkcDliTTdBZ01YcWhQcFVsaUFPY2JUWk16QW1kcHJEM0xDSUU4X1IwSnRBdjh1V2lrLWo0VE5CemM2RGRIZngzd0F6blJoRkNqMzNET18wUVo4bVJGa3JieTFZOVpGNU15cnpKV2VRdDc1Q01qbUxNVTJnYTRuaw?oc=5",
-     "resumen": "¿Puede la inteligencia artificial evitar que Irapuato se quede sin agua? Esto dicen los especialistas El Sol de México",
-     "fecha": "2026-12-30T20:21:52+00:00",
-     "medio": "El Sol de México"
-    },
-    {
-     "titulo": "Lexpad llega al sector legal con una plataforma de inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU2ZvTG5HTWkyZnRwbTBndVEtZUZoM25oWDlqdTJLdi0tOTVzZVJuUWxhbkhFVXl1MGFGeTJaNTh2eU5raEMxNFdxMGZjNlRKV0taQXpTV21BY29LU2Z4RlNpbzJReUludkhHcXdrZ3RISGV1bEFkZXFTMFNPOU9KZUJ0Vzl1U01GODRWSmJvaDREWWhRTHRtNFVHWHhiSkVjY0tORmtraDdoX1gtUllVSWdhaGRYVl9vX3ZKQ192VzhpdzZ3Q1lVcWRMaEFOQ2c?oc=5",
-     "resumen": "Lexpad llega al sector legal con una plataforma de inteligencia artificial Revista PYM",
-     "fecha": "2026-12-30T20:19:43+00:00",
-     "medio": "Revista PYM"
-    },
-    {
-     "titulo": "Elements of AI en español, la guía del curso y del certificado",
-     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjE0YlROamdodXVsTnp5cHc5OGJQbXplR2R5M3Q4djVWVGRKcHVHeFFUU05FOUFxX1BTQXVkY2R1TjdZZ1lKcXpnblJPeXlqSDFqQ1ctamIzdktDT1NsR203UHQzeFRFSWlJcF9Vb25iUXZKUDZPRVBtN0xITzh5UTNPV1dUZjJKbmx3Y2tOQTU?oc=5",
-     "resumen": "Elements of AI en español, la guía del curso y del certificado Pasquale Pillitteri",
-     "fecha": "2026-12-30T20:18:20+00:00",
-     "medio": "Pasquale Pillitteri"
     }
    ]
   }
