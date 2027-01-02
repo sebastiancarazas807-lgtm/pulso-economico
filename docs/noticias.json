@@ -1,11 +1,81 @@
 {
- "generado": "2027-01-01T19:23:35.314389-05:00",
+ "generado": "2027-01-01T23:44:07.204327-05:00",
  "saludo": "Sebastián, tus noticias del día son…",
  "secciones": [
   {
    "id": "peru",
    "titulo": "🇵🇪 Economía del Perú",
    "noticias": [
+    {
+     "titulo": "Precio del dólar en Perú del sábado 2 de enero: conoce cuál es el tipo de cambio",
+     "enlace": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-2027-cuanto-esta-el-tipo-de-cambio-del-sabado-2-de-enero-tipo-de-cambio-sunat-ocona-compra-y-venta-dolares-sbs-cotizacion-noticia/",
+     "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, sábado 2 de enero de 2027. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+     "fecha": "2027-01-02T04:16:11+00:00",
+     "medio": "El Comercio"
+    },
+    {
+     "titulo": "El Niño amenaza la agroexportación de palta peruana en 2027, según Moody’s",
+     "enlace": "https://gestion.pe/economia/fenomeno-el-nino-amenaza-la-agroexportacion-de-palta-peruana-en-2027-segun-moodys-noticia/",
+     "resumen": "El Fenómeno El Niño de magnitud extraordinaria será uno de los principales factores de riesgo para la agroexportación peruana de palta en 2027, según un informe de Moody’s Local Perú.",
+     "fecha": "2027-01-02T03:50:00+00:00",
+     "medio": "Gestión"
+    },
+    {
+     "titulo": "Hidrocarburos: Perú no es competitivo para atraer inversión",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObk9pOV9qcXI5bk50RTQtRjk0X09KSG5uVElpTFoyeDQyTUxMemxPNHFLZVpYY01UOFhTTUpHZmJwQUpONkhUa3RQNnd6YkQzY2hLaWJneDJHYldrN3lkRWFnaDBrYkRPZnpPZ3JwejV5Y0c2YldIeHBfS2FRNjBOdmNsT20tWXFHZXdmcFZ3QTVBUmg3ZGlibmc2THZUSVdNSGfSAbYBQVVfeXFMTmh6QS1kdTQ5LVN2bmkybjZvQWRCS2gtX21pWHdRRlVQa1pWdXhWamVsemRZWVZDY2pwa3BPamFrYmN5SktnMEprQ2FybWRGVFpiZElnVDQyb0E5VzdOVjhadUdoWTZfNnBVNER6cDdyMUN6bWtyaDNHZXNxSEhKZDBqMDJDS0hrRGVHbkR4Rng3US15Mkl3TENELWNxSElyM3VDSmoyWWFYc3hZNzNoS2VLbzMxMkE?oc=5",
+     "resumen": "Hidrocarburos: Perú no es competitivo para atraer inversión Diario Correo",
+     "fecha": "2027-01-02T03:37:02+00:00",
+     "medio": "Diario Correo"
+    },
+    {
+     "titulo": "Inflación en Lima se situó en 7,46% al cierre del año, la más alta desde mayo del 2023: papa, pescados y transportes presionaron",
+     "enlace": "https://elcomercio.pe/economia/peru/inflacion-cerro-el-2026-con-un-crecimiento-de-746-en-lima-metropolitana-noticia/",
+     "resumen": "El aumento de precios en Lima Metropolitana superó incluso la expectativa del Banco Central de Reserva que proyectaba un avance de 6,8%.",
+     "fecha": "2027-01-02T02:30:00+00:00",
+     "medio": "El Comercio"
+    },
+    {
+     "titulo": "Perú recibiría 3.4 millones de turistas internacionales al cierre de 2026, según IPE",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMUQ0Y3NWM3U4Mm9LOEZHZTFPTmdiNldUcTB1UDJ6c2hHMGxFWVM5Zzd5TkxvX2wzQVhScjBtWk1vYzBnQ0pCUmJycXRRNGZ5bndUeFN6dmJTRlZTVnhsS1BBRE9QeTE2SVl0RmpxVTRuNElxRTVMQjhzWEthR1llWmlWdmpuZUhfcWdQcjF0TlZWRkxjWVFDZ2tIc3BEZmY4QzRwbWY0SkNRbnNOdUtpbEF2N19vczVadmFCOG1wWWk?oc=5",
+     "resumen": "Perú recibiría 3.4 millones de turistas internacionales al cierre de 2026, según IPE Agencia Andina",
+     "fecha": "2027-01-02T01:27:12+00:00",
+     "medio": "Agencia Andina"
+    },
+    {
+     "titulo": "📊 Inflación en Perú cerró el 2026 en 7,5 %, su nivel más alto desde el 2022",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTkzNmw4dUw2X2o2TERQLVdydHUtQThEcG5YeDRBakFMYlVDR0ZOcWkzR0RyTWgxaUwybVFqbkgxZHVfTVBVSDZFUmVtV1pjRkRkbGdMR1NGekFKbEN5RmxHZUZxTlZDNHRDOF8yLUh2elgxQUlwTGJmOEFIRmtOSjlSNTY3bTBEdTlFZHB0OWd0Tjd2OFJlRUR5TEZqeHFKSXk1SmN0eTdxNVcy?oc=5",
+     "resumen": "📊 Inflación en Perú cerró el 2026 en 7,5 %, su nivel más alto desde el 2022 www.apnoticias.pe",
+     "fecha": "2027-01-02T00:50:16+00:00",
+     "medio": "www.apnoticias.pe"
+    },
+    {
+     "titulo": "Ministro Shinno identifica transformadores eléctricos con cierto recalentamiento en algunos distritos",
+     "enlace": "https://elcomercio.pe/economia/ministro-guillermo-shinno-identifica-transformadores-electricos-con-cierto-recalentamiento-en-algunos-distritos-noticia/",
+     "resumen": "El ministro de Energía y Minas apuntó que hay zonas de San Juan de Lurigancho, San Martín de Porres y en Villa El Salvador con cierto recalentamiento de los transformadores eléctricos.",
+     "fecha": "2027-01-02T00:30:00+00:00",
+     "medio": "El Comercio"
+    },
+    {
+     "titulo": "El tipo de cambio entre el dólar y el sol sigue como referencia en Perú",
+     "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OZ0t4VHgwZGZ4SnlGXzhCWTdYOW1UbEFqdW8zeVlkeThrM1AtMF9udmo5Ul9IYjBaM1YyQlJhbmpZVFI5NzNPeXJpM1lEeEV1enh2WG9GSnJvTzZJdnMydg?oc=5",
+     "resumen": "El tipo de cambio entre el dólar y el sol sigue como referencia en Perú Diario Satélite",
+     "fecha": "2027-01-02T00:20:58+00:00",
+     "medio": "Diario Satélite"
+    },
+    {
+     "titulo": "Pesca cayó 69,43% en noviembre de 2026 y registró la mayor contracción, según el INEI",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWFNTWhzUmtTVnNkNHFOZEJONzZZUVpUNHk1bVR1a1VLejJ3WGFrQXN0MXNfV2RnZHljSERjUTJNY2dlSlRQaUV2cHdFdExkOVo3MWFFM2JidUdxdm9tX0k4Zmx5aEVta2F3eHpYNGRBeVhuMjZkd1V3QjlLSTFoLUsyY1FHUkVDb05NNTBrMFdYZ3RkdFhvamxVblNiUWZBUjRLQThud1ZLN0w0MTR3cA?oc=5",
+     "resumen": "Pesca cayó 69,43% en noviembre de 2026 y registró la mayor contracción, según el INEI altavoz.pe",
+     "fecha": "2027-01-02T00:19:23+00:00",
+     "medio": "altavoz.pe"
+    },
+    {
+     "titulo": "Perú tardaría hasta 2031 en recuperar la llegada de turistas extranjeros previa a la pandemia",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcGl5TjA0d3YybGlIUHE1NE5DMjF4X2pzZ1JSakNBR1IzMzNGbE9tV0FTLUxfbFZ0cU1XQUtocVV1eTBYOTdPN0xPTFVTM3RYU2FZZHdoQW53b0JHd18wVHR3UE00UmlreUZMVnBJdmdLaWVYc3V3S091dURNdXNaWUlLYkMtNl9GRWNHbnoyY085OUFjaFhxbEMxSzJMU29EUnBxY3ozNlpHQ0h4dFRRb0xpeDAtQVJMUXMzdkE3VVZPSEhHVVFKWXFOLW9wX2VmNGxLYXpaSWFwQQ?oc=5",
+     "resumen": "Perú tardaría hasta 2031 en recuperar la llegada de turistas extranjeros previa a la pandemia La República",
+     "fecha": "2027-01-02T00:17:49+00:00",
+     "medio": "La República"
+    },
     {
      "titulo": "Papa, bonito, poro y zanahoria: los alimentos que más subieron de precio en Perú durante 2026",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGtYZV9iWUZVZ1BiLVNLaS1VWE1QMVB6ZFJWdVQyUG4wczZsOTNwOVA1UzBJdHlmNjRoUEdKMGsydmd4S0tUWGFlWFJiRUtCeEVDaUQ5MUF2d3dWSk80akh0Mk10MUZkVXdIN05iQzN1QzRQblNQQnp1ZktQcUpBQ1N6WlJjTlNhaTVFamdnNDJPQzgtbFkyMWRwMUlmOGJ3UFVsV1hUWHM3VlVYZWZGSnRENlR5ZnBLSlhZ?oc=5",
@@ -22,7 +92,7 @@
     },
     {
      "titulo": "Ventas del comercio minorista en Perú crecieron 10,5% en 2026 y superaron los S/ 58.000 millones",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnRDUHRxa2EtZ1pzSENYN0dhS3NzX21XQXY3RUpQSWNVcmNxdW5MczB3MjRndU52a2I5UXpFTFNIUFg1WURqWWFBendKc0puRC1yUDBIbWt6ZWZBdEluNnhMQW41cGkxSko1aDVBRW53VmV0TEp0V095QmRpdWdlbjlvdjJWZ2cxMDBaU1RZSFhlZ1FjTGJ3d2NCYjNURTZpVkk1ZzhwcFVYY0w2ckJqVmpXWEhGWURLeXM0YVU1TVA2eTFsTl9zM2VkQXdmdw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMnRDUHRxa2EtZ1pzSENYN0dhS3NzX21XQXY3RUpQSWNVcmNxdW5MczB3MjRndU52a2I5UXpFTFNIUFg1WURqWWFBendKc0puRC1yUDBIbWt6ZWZBdEluNnhMQW41cGkxSko1aDVBRW53VmV0TEp0V095QmRpdWdlbjlvdjJWZ2cxMDBaU1RZSFhlZ1FjTGJ3d2NCYjNURTZpVkk1ZzhwcFVYY0w2ckJqVmpXWEhGWURLeXM0YVU1TVA2eTFsTl9zM2VkQXdmd9IB6AFBVV95cUxQX2hpWng0OWNTTTJ1My1Va0lCeEkwYjJDaGNWdmhoMHJ2ajdPd3gzeTJtRy11RjFNWWVkellpUHVWeG1UWmtNeW9jZzN4Q3F6SHF0NFMxeDIxUXNNQjlBaWh3UWpQeGNuaTJ6bS1VblNuNVl0VVc4c3dDeUZtaC1DbUFva2VfU1FTVWJPckluclZxQUFZczRhd0o5RXFXMGZWRWxyZEN1ZFZRRHIyM1ZsNEJVWVBmOXMtZmRVa3p2SDFJY1hreTUyTGcxWjEwM2JMN0FWUXdaNXNfMkxmU3hId0RPUEo5TXFW?oc=5",
      "resumen": "Ventas del comercio minorista en Perú crecieron 10,5% en 2026 y superaron los S/ 58.000 millones Infobae",
      "fecha": "2027-01-01T23:54:00+00:00",
      "medio": "Infobae"
@@ -42,6 +112,13 @@
      "medio": "Revista Economía"
     },
     {
+     "titulo": "Perú cierra 2026 con una inflación récord que supera todas las previsiones",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDlGVWR1M2hRb1h2SUl4djA0emxtMklaa05iNm1lc0dGM2pSNENrX2ZhMFVOeVN1Y2JGMGppRWYyR1dydjVSWlRVLWpEUUhvQlkwamVKbjBsbURVbmpSU0tqdXpvQlhvT202Skx1aHJDcnFyZE5qSHlYV2JrZzF5TWY2R29kUkFkcVc0azlDY0hFVi1OSkR6bHRyZ0xkeVZacEotMng0Z1MtNWlyMTFBUjdobGV5Uy1F?oc=5",
+     "resumen": "Perú cierra 2026 con una inflación récord que supera todas las previsiones La iguana TV",
+     "fecha": "2027-01-01T23:23:08+00:00",
+     "medio": "La iguana TV"
+    },
+    {
      "titulo": "Áncash: producción de 536 mil semillas de ostra del Pacífico abre nuevas oportunidades para la acuicultura peruana",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRTdwUDRlUzZOZ1plRUxGRVBjUUt5QVZmRW5kZmxuSEtpYXBpMjc0Vl9IZmVOS1dleUg3MTVYOG9JaF9sZjZNNlFvVDZja2djM1hHeVRWWk80amt6ZDRxRG5PWkhmbDZrc2Z6TmwxRUlBZUtSdWRRYzZVaTk2SnJsV1hIS1c2czlGR3hKWDEyWU1ZLWNVM0hYS1pzbEVteUlvZmJFbUsyZTFyQ1duazFudmljQmd6cmFMSHVsTXdDd3dBYXBTYkVXQ0tid09Sdms0OVdHVlRRZjAyRDA4Sjlv?oc=5",
      "resumen": "Áncash: producción de 536 mil semillas de ostra del Pacífico abre nuevas oportunidades para la acuicultura peruana Revista Economía",
@@ -49,7 +126,7 @@
      "medio": "Revista Economía"
     },
     {
-     "titulo": "Precio del dólar en Perú hoy 1 de enero: esto cuesta comprar y vender dólares en pleno feriado",
+     "titulo": "Precio del dólar en Perú del 1 de enero: esto cuesta comprar y vender dólares en pleno feriado",
      "enlace": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-2027-y-a-cuanto-esta-el-tipo-de-cambio-el-viernes-1-de-enero-segun-el-bcrp-sunat-ocona-compra-y-venta-dolares-sbs-cotizacion-noticia/",
      "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 1 de enero de 2027. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
      "fecha": "2027-01-01T23:00:00+00:00",
@@ -103,83 +180,6 @@
      "resumen": "La economía peruana se prepara para recibir el verdadero golpe por el fenómeno de El Niño (FEN) más severo en décadas; un evento que ya golpeó a diversos sectores, pero que no ha impedido que la actividad siga en expansión al cierre del 2026 –aunque a menor ritmo–. En esta entrev",
      "fecha": "2027-01-01T22:10:50+00:00",
      "medio": "El Comercio"
-    },
-    {
-     "titulo": "Del adiós de Johnny Rockets a la llegada de Kiko Milano: ¿por qué unas marcas se fueron del Perú en 2026 mientras otras apuestan por entrar?",
-     "enlace": "https://elcomercio.pe/economia/johnny-rockets-bodytech-y-las-marcas-que-salieron-del-mercado-peruano-por-que-se-fueron-y-que-otras-firmas-llegaron-al-pais-el-2026-noticia/",
-     "resumen": "",
-     "fecha": "2027-01-01T22:10:31+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Perú tuvo 900 sismos durante 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbzI3LW96X2lGVnEtRzF5NTR2ZlU3T1RiSy02Z0UwZWhuVHViZDZpMU1uSkdQYmp2MU5YVFBtZDJGYmc4endnOGZQejVNbHkwbld3TTk4dmZyMGtLb3Y0N1UzMlVIMmVHYlY0NVpB?oc=5",
-     "resumen": "Perú tuvo 900 sismos durante 2026 Diario EP",
-     "fecha": "2027-01-01T22:09:24+00:00",
-     "medio": "Diario EP"
-    },
-    {
-     "titulo": "Perú recibió la visita de unos 3,4 millones turistas internacionales en 2026: 500 mil fueron chilenos",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWFVraDZyZG9GMWVwQ2Z0T0VOWFFrOFhVTzlneXJKcFNVaWYtQ0Vsd3RFMXZXRE5Mbi1SZUxyX25WTnZQVFRjYy0xYjZhcWRtaTA0RldSakw5c3czS211eUpSd08wNmQyMjFEQVhROEJsUURYNl9VTXZfTU8tWjFMd0hiZ2VHOVlncENQaWROMWFKZWZZR3h5ZVBzVFJCaWlzQkJ3MnBQN25NN2phczBpc0dVeHhqTmdpNmNSZFE4OVplNjZVMmF3N0pFUHhGcHRFeXhmMEh6Y9IB8gFBVV95cUxQakRab3djWGhCbnp0S3RQc3M3dHhIdlNsYnRnTl8yV1hxTU5rdU8zeDRkOXhWQlVJcFdMWWVHak5RYk9tdXRSbTQ2b0FpSjBtR0JXUzJ5dDMxb3A5SXlfMmpzRmRydG9KYnRKczdUOWZTd184UUpGNzVJT0FzTzFXNXF6WVpXVVF6cGdibGh0ZjZQb1AxY3kzcmdNR0tob3lXVkVieEtlMVZNRjUtQ0Y2LWFhWnlmclNMNDU1QlJFQTJzTl9kQjRkcURWeEJramcxVTBGd2RuSWRUV0tKSEFLRUt2MGNnbk4xeEpkQ3c0MjctUQ?oc=5",
-     "resumen": "Perú recibió la visita de unos 3,4 millones turistas internacionales en 2026: 500 mil fueron chilenos Infobae",
-     "fecha": "2027-01-01T22:04:00+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Dólar hoy en Perú, 1 de enero: el 2027 comienza con una caída en la cotización oficial",
-     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94TzNjQ0hrYnkxRFlDY0RqMmlJdm4zZDlOOGx6NWoxb202V2pjSzB0UU9WVGhMdDdjX2hZaWxkNTlkOVFMNEd6NVZvcUY0bjhNckZpbXllZmJQR1gxUzBqS0hRT0dUeUctSm03WjYyTTZBWkdYWnY1WXRORQ?oc=5",
-     "resumen": "Dólar hoy en Perú, 1 de enero: el 2027 comienza con una caída en la cotización oficial DSN Noticias",
-     "fecha": "2027-01-01T22:03:47+00:00",
-     "medio": "DSN Noticias"
-    },
-    {
-     "titulo": "El Niño amenaza la agroexportación de palta peruana en 2027, según Moody’s",
-     "enlace": "https://gestion.pe/economia/fenomeno-el-nino-amenaza-la-agroexportacion-de-palta-peruana-en-2027-segun-moodys-noticia/",
-     "resumen": "El Fenómeno El Niño de magnitud extraordinaria será uno de los principales factores de riesgo para la agroexportación peruana de palta en 2027, según un informe de Moody’s Local Perú.",
-     "fecha": "2027-01-01T21:50:51+00:00",
-     "medio": "Gestión"
-    },
-    {
-     "titulo": "Ministro Shinno identifica transformadores eléctricos con cierto recalentamiento en algunos distritos",
-     "enlace": "https://elcomercio.pe/economia/ministro-guillermo-shinno-identifica-transformadores-electricos-con-cierto-recalentamiento-en-algunos-distritos-noticia/",
-     "resumen": "El ministro de Energía y Minas apuntó que hay zonas de San Juan de Lurigancho, San Martín de Porres y en Villa El Salvador con cierto recalentamiento de los transformadores eléctricos.",
-     "fecha": "2027-01-01T21:41:15+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "El tipo de cambio entre el dólar y el sol sigue como referencia en Perú",
-     "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OZ0t4VHgwZGZ4SnlGXzhCWTdYOW1UbEFqdW8zeVlkeThrM1AtMF9udmo5Ul9IYjBaM1YyQlJhbmpZVFI5NzNPeXJpM1lEeEV1enh2WG9GSnJvTzZJdnMydg?oc=5",
-     "resumen": "El tipo de cambio entre el dólar y el sol sigue como referencia en Perú Diario Satélite",
-     "fecha": "2027-01-01T21:09:08+00:00",
-     "medio": "Diario Satélite"
-    },
-    {
-     "titulo": "ANIN: renuncian tres funcionarios en medio de la emergencia por el Fenómeno El Niño",
-     "enlace": "https://elcomercio.pe/economia/anin-renuncian-tres-funcionarios-en-medio-de-la-emergencia-por-el-fenomeno-el-nino-autoridad-nacional-de-infraestructura-ultimas-noticia/",
-     "resumen": "Los cambios en la Autoridad Nacional de Infraestructura entraron en vigencia desde el 1 de enero de 2027 e involucran áreas de planeamiento, abastecimiento y contrataciones.",
-     "fecha": "2027-01-01T20:54:54+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Caja Piura captará más de US$35 millones para financiar a pequeños negocios",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeE1KUWJCemdlRnVwYVRxbUxzVW1IQlRObHFxeUZuaE1NeldtMEwzb3JYaTlWeVVlN1RHRkJ6cVRXam14aFV2NG9WTjRoZWs4VjRwc1NLbDNjRU4zVG5iSXhfSkZHSThQSUFOUG1XNHRnbUM4OXpRM1J2ZzlxTEpmcXFpRTlzYzBkcVV2NUZ2NnR1SXhOblFEVWk0V1BiVDlLdFl4dnNZYWNGbF9wOUZEcQ?oc=5",
-     "resumen": "Caja Piura captará más de US$35 millones para financiar a pequeños negocios Perú 21",
-     "fecha": "2027-01-01T20:47:55+00:00",
-     "medio": "Perú 21"
-    },
-    {
-     "titulo": "Mypes Unidas: “Esperemos que el ahorro de energía no sea una excusa para reformas o medidas que no necesariamente ayuden a las empresas”",
-     "enlace": "https://elcomercio.pe/economia/director-mypes-unidas-nuevo-horario-laboral-ahorrar-energia-esperemos-no-sea-una-excusa-para-hacer-reformas-que-no-necesariamente-van-a-ayudar-a-sostenibilidad-de-las-empresas-ultimas-noticia/",
-     "resumen": "El especialista indicó que el año pasado han cerrado casi 400 mil Mypes.",
-     "fecha": "2027-01-01T19:15:43+00:00",
-     "medio": "El Comercio"
-    },
-    {
-     "titulo": "Ruta aérea Lima-Rosario de Latam será suspendida desde el 2 de mayo",
-     "enlace": "https://elcomercio.pe/economia/latam-airlines-informa-que-ruta-aerea-lima-rosario-sera-suspendida-desde-el-2-de-mayo-noticia/",
-     "resumen": "La empresa sostuvo que ello se debe al desempeño comercial y los itinerarios proyectados en la ruta.",
-     "fecha": "2027-01-01T18:55:05+00:00",
-     "medio": "El Comercio"
     }
    ]
   },
@@ -187,6 +187,90 @@
    "id": "mundo",
    "titulo": "🌎 Economía internacional",
    "noticias": [
+    {
+     "titulo": "Espléndidos Ingresos Mexicanos",
+     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BSE1zS1lzVWtldENUOXJVbDdZWmNjN1ExYXJtZ3FMMHM0WnRkUUI5TXZFRXJyY2pFbXV0N1VFMEYwZ0t3eTNGNzF3MllaRVhuaDNJMGF0b0ZQeE1YdEVjX2R3Rnc4WV9fRFA5VTIxaWQ?oc=5",
+     "resumen": "Espléndidos Ingresos Mexicanos La Verdad de Tamaulipas",
+     "fecha": "2027-01-02T04:33:39+00:00",
+     "medio": "La Verdad de Tamaulipas"
+    },
+    {
+     "titulo": "El bum de los trasteros o la cara b de la crisis de la vivienda: pagar hasta 100 euros mensuales por cuatro metros cuadrados",
+     "enlace": "https://elpais.com/economia/negocios/2027-01-02/el-bum-de-los-trasteros-o-la-cara-b-de-la-crisis-de-la-vivienda-pagar-hasta-100-euros-mensuales-por-cuatro-metros-cuadrados.html",
+     "resumen": "La necesidad de espacio de particulares y empresas impulsa un sector todavía poco desarrollado en España",
+     "fecha": "2027-01-02T04:30:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Se busca conductor: miles de puestos y pocos candidatos",
+     "enlace": "https://elpais.com/economia/negocios/2027-01-02/se-busca-conductor-miles-de-puestos-y-pocos-candidatos.html",
+     "resumen": "Con más de 35.000 posiciones sin cubrir, los transportistas por carretera, de taxi y VTC piden mayor reconocimiento profesional y menos burocracia para acceder a la actividad",
+     "fecha": "2027-01-02T04:30:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Marruecos se abre al mar con sus megapuertos",
+     "enlace": "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html",
+     "resumen": "El país magrebí pone en marcha la instalación de Nador West Med, creará una tercera terminal de Tanger Med y ultima una salida al Atlántico para los países del Sahel",
+     "fecha": "2027-01-02T04:30:00+00:00",
+     "medio": "El País"
+    },
+    {
+     "titulo": "Cómo ha pasado el euro de preocupar por su fortaleza a sufrir su peor año en una década",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa1pqYmlqSkpOUDRaeU1wVW9uUXdRTko2R2tWUDlXbVZRMTkwdlB6X1NsdGVVQmhIMlRGSjhNRkVpSjhwaW5UY1NPVm9URFhaTXo2OC1ibkVmVFhmNDgwT1N2am1nQ0RSd2E4OURxTTNPSVN3R1lWMnI0amZXN3pfQ3NjVnRrXzQzR01QU3VYeXhSYk9NRkVlV2xNNlIzRUNJVlBrR2JGY2NFenROb2ZZWExPWmtkRnI3UmZlS2xvLXV3bmU1TW1lbnFCY2p5ZGY0a205STM1VzhRbGxCM2xQT3JuT0c?oc=5",
+     "resumen": "Cómo ha pasado el euro de preocupar por su fortaleza a sufrir su peor año en una década 20 Minutos",
+     "fecha": "2027-01-02T04:00:00+00:00",
+     "medio": "20 Minutos"
+    },
+    {
+     "titulo": "2027: en manos de la Reserva Federal",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWtzWDVyZzR6RnpvRFlTNW9ab2dwWl9MSnNKRFI3VEwtREktZnFMZHZsMVE2a296RzRHN3ViVVVQSkdidW5MaXAzenI3RFpBcmNBNGExakl4NkNSRVVYZVpJQThhLWl6YTZabEVQTGwzTEdiamM3MF8weHI5T3ZpY29PS2lKRlQ1M2NZUWR0dFhoMnEzdHVn?oc=5",
+     "resumen": "2027: en manos de la Reserva Federal Diario de Sevilla",
+     "fecha": "2027-01-02T02:05:43+00:00",
+     "medio": "Diario de Sevilla"
+    },
+    {
+     "titulo": "Chile anuncia probable negociación con EE.UU. sobre arancel al cobre",
+     "enlace": "https://www.dw.com/es/chile-anuncia-probable-negociación-con-ee-uu-sobre-arancel-al-cobre/a-80334281?maca=spa-rss-sp-eco-1009-xml-mrss",
+     "resumen": "El ministro chileno de Minería, Daniel Mas, llamó a la \"calma\" ante la medida impuesta por Washington y que comenzó a regir este viernes.",
+     "fecha": "2027-01-02T01:55:00+00:00",
+     "medio": "DW"
+    },
+    {
+     "titulo": "Crecimiento lento, El Niño y ajuste fiscal: siete desafíos que pondrán a prueba la economía colombiana en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTDJnTnlvcHpyM0VLRWt5bjI2aTA3YzVybzZlc0NtbU9wa0daMDNKWHEtMlZ0aDROQ2tjdmk5RlBsMzJlU0dlRmpMQ2o2Q1pIUEVlNS1UVDkwc2hBckxrZE9UaTJfbFRaajhCX1dJbnM5Wm1mRVA1REY0T0FFUi1taXJXYUZvd0NyN0V2dVdTVURJV2JLTkxqOWN3Y1o0a2daQVA5U3BEMXZsLUxkZGduRVdvNldhTVNTVmtjQmVNNzZuUlUxTUZsS1Z3ZFcyVkxxRENWazZRaHhibkJuRWNoMWpGSQ?oc=5",
+     "resumen": "Crecimiento lento, El Niño y ajuste fiscal: siete desafíos que pondrán a prueba la economía colombiana en 2027 Diario La Libertad",
+     "fecha": "2027-01-02T01:22:35+00:00",
+     "medio": "Diario La Libertad"
+    },
+    {
+     "titulo": "La inflación en 2027 y su impacto en la economía global.",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc1VjbkJ6YTY1YnhmTFFRTFViT1ZSUEJyclVxa3FCZFJReVRkUF9nclMtSmNnRzVXZEZqclZRTWg4TTNTQUVqZDh5ZVNhRkJuaTF1cHdqV3VYSkFodTJYRHlYdHJ5M3FDdEs0WjdsRnRnemRFSGk5ZW5nM05zSlJxUm5KWQ?oc=5",
+     "resumen": "La inflación en 2027 y su impacto en la economía global. Vietnam.vn",
+     "fecha": "2027-01-02T01:11:16+00:00",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "Estados Unidos e Israel desatan una nueva ola de bombardeos sobre Irán",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUFnWGc1dmV6UVVuU0FjeDAxZl8yNFl4RXlGeDBhYUVKZEJSY0ZGTFZNTGZkYjYtZTRTMGpsUGlHNloyeHRBVnhRTzhvR0ctX0d6YW5mRnR0YVNVZ3hXRXN0ZFhId3ZkZzJybnNkcm96MFlacDhOVEtZa3ZlX1U0MC1ROG5sbk1NdXlteDBlcmtzV0lCdDlWYWl6MUViTGExcVNjRGlyM2s?oc=5",
+     "resumen": "Estados Unidos e Israel desatan una nueva ola de bombardeos sobre Irán Análisis Urbano",
+     "fecha": "2027-01-02T01:07:13+00:00",
+     "medio": "Análisis Urbano"
+    },
+    {
+     "titulo": "Economía colombiana en 2027: siete factores que pondrán a prueba el crecimiento, el empleo y el bolsillo de los hogares",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSzZqY1YzSFBpZHk3SFBaR0tOTjFnanJpMzRpcWw5bktTM3Jla1dFNVVvVDJVTExYRkZrZlRUOEk2MnVJMGl1aWpFOHBXdG15blRPNGRWMWJzYUdGZTVFZFlrcHptc20wZlFMRVYzVjBoSGdjOVI0U0FCd0kzQmhZNmtFcGNydTdfa1hwSkhHdVdmeU1PcDhXMTVBS09xNTVFS2F1dXRCdE5lMk93cjVpejRhZzdieHNqYVQxMTFqdl9SMTN4dXhlWkxzbWdLT1R4WmpVT3Z6dm51TTNFdUZ6bElXdC1jeW95LTRXd1E0SQ?oc=5",
+     "resumen": "Economía colombiana en 2027: siete factores que pondrán a prueba el crecimiento, el empleo y el bolsillo de los hogares Diario La Libertad",
+     "fecha": "2027-01-02T00:59:54+00:00",
+     "medio": "Diario La Libertad"
+    },
+    {
+     "titulo": "Precios del oro hoy, 2 de enero: Han perdido más de 2.000 dólares desde su máximo, pero se espera una recuperación.",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1JVQWFuQ0hyZHpGUUhtZ3pCVWhmQ0pmaXhvTjFZY2lCNHVuRXdmNURnVHEzMDQ4N1AwMTFzV1l5SGR4Y1hEcV9HVUVJU2dWS3NSY0dTUW95dDFfMnhTdnhHM3FPeFFoeFkzbi1xbFcwSlJneld6SkUta1N6aEhib0owMmNyQ01LUVhPam9QMXZYa0U?oc=5",
+     "resumen": "Precios del oro hoy, 2 de enero: Han perdido más de 2.000 dólares desde su máximo, pero se espera una recuperación. Vietnam.vn",
+     "fecha": "2027-01-02T00:27:41+00:00",
+     "medio": "Vietnam.vn"
+    },
     {
      "titulo": "Desde una crisis financiera provocada por la IA hasta el desplome del petróleo: los riesgos de Wall Street para el nuevo año",
      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yeGNxZ0hQVlNNRXpPOXpoaWV3ODJWa3l2S3hyV2dNUFBOVHphdy1uWmVFVlNxYXVKQzJYdEdpU2owOTFneHRVV1NtakZpZExaclJSbFNybXkwbTc3elR0Ujdn?oc=5",
@@ -253,9 +337,9 @@
     {
      "titulo": "Javier Milei arrancó el año con un periodista militante y prometió ganar las elecciones sin un \"plan platita\"",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaWN1aU5zNWQwaGp4V1pPOGtmbUpzRGIxT3RHdnhReVRZcUhOZzJraHdXczNzTGs2WTc3Y0tzeWhoX2VSckd2WFJvdWxmTk1wVVk1NmF1UjFLd0RBai05ZDJPd2N2QWo3M0pBb09reFViMXMxckw4OHNCYjI5ZXBLNFJLTHVuU1ZSSTkzZGRFdXNlNHdUeFRUNXdJbE05V1piR3ZGNDVTeHZQQlJOdnJCZFBXNndZeDBfZ2l4d3FUT2hfd1JWMXBGLTFET01QUV93dWI0NURkdWJSeUnSAdsBQVVfeXFMTmljdWlOczVkMGhqeFdaTzhrZm1Kc0RiMU90R3Z4UXlUWXFITmcya2h3V3Mzc0xrNlk3N2NLc3loaF9lUnJHdlhSb3VsZk5NcFVZNTZhdVIxS3dEQWotOWQyT3djdkFqNzNKQW9Pa3hVYjFzMXJMODhzQmIyOWVwSzRSS0x1blNWUkk5M2RkRXVzZTR3VHhUVDV3SWxNOVdaYkd2RjQ1U3h2UEJSTnZyQmRQVzZ3WXgwX2dpeHdxVE9oX3dSVjFwRi0xRE9NUFFfd3ViNDVEZHViUnlJ?oc=5",
-     "resumen": "Javier Milei arrancó el año con un periodista militante y prometió ganar las elecciones sin un \"plan platita\" MinutoUno",
+     "resumen": "Javier Milei arrancó el año con un periodista militante y prometió ganar las elecciones sin un \"plan platita\" Minutouno",
      "fecha": "2027-01-01T18:04:00+00:00",
-     "medio": "MinutoUno"
+     "medio": "Minutouno"
     },
     {
      "titulo": "Economía de México 2027: Cepal ve 2.3 % y analistas 1.98 %",
@@ -277,90 +361,6 @@
      "resumen": "Dónde fallaron las mayores predicciones sobre las criptomonedas en 2026 TradingView",
      "fecha": "2027-01-01T17:13:39+00:00",
      "medio": "TradingView"
-    },
-    {
-     "titulo": "La Fed anticipa nuevas subidas de tipos ante la persistencia de la inflación",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMWdnYldzRW5OU0xBdXloWFFiZWxTTVBVcXAyWEluN29sbWttSW1jY0g0VVhwSDNEcUZrcTRtU0t0bmZjU21iNHc3U1dneWJpdVB0cmI1N3RfLVdIVHJlUjk1MWwzTUxoVmFOQ0dEWGdPVVRXTmdLMlFuSHNMdEZ2R3dQVE1QZ0wwY3N0Q1FxUTVpRFnSAZgBQVVfeXFMUHN4NGQ5ejlDNXZUWjMyWEttcms1N0FkeTF2MnVSNG0wTXllT3BHWDFvZWgydGJsMGVhQ21OTWEwSkV6eVlGekN0Z2dhb1BlMjZOME02TmxnNlQtVlVEb2V3OF9Ca0JGdV9xbUh3R1duMFNhNFZmNVZSekhkOGtXT0ZfVmNYblZfenZubm5vTkNCNVM5TzJFU3o?oc=5",
-     "resumen": "La Fed anticipa nuevas subidas de tipos ante la persistencia de la inflación El Conciso",
-     "fecha": "2027-01-01T17:12:38+00:00",
-     "medio": "El Conciso"
-    },
-    {
-     "titulo": "Las ideas de Warsh son adecuadas para este momento",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnFlb3N1a1BFVFgtWUd4R3UydFN0VDBzM0JEUl9FRXc5VjMtVThaTmFTaXJuTmNtbnQzSWNVRzQ1aDZPSjJsZExlZXVrOHZaOTZac2pxd3V0azVNY3RHSHM0dk80ZWx2a2RUSzZTUE82THRTVzRYS01lSktCZmpvNlhWUWRlN0kxN21aZzFR?oc=5",
-     "resumen": "Las ideas de Warsh son adecuadas para este momento Asociación Almendrón",
-     "fecha": "2027-01-01T17:10:58+00:00",
-     "medio": "Asociación Almendrón"
-    },
-    {
-     "titulo": "El oro retrocede mientras la postura restrictiva de la Reserva Federal de EE. UU. y la fortaleza del dólar siguen en el foco",
-     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVhYc0xja05zd0wwZHJNTDZoNWtTYWFsZW9nRWpTRWF5ZFV2NG0wTmFBdzNMWFprdHFrUEhuTTd6dDM5cEFwV1dXRHpoeTJnUk1pRFVLeS1ZMDlzZnJKZDJ2dnB3d3lYTUVGcmFTeVZVUkY4c2ZPYW5zSmRSczJWbXdJZWZWZU55b3ZNenZMVFE?oc=5",
-     "resumen": "El oro retrocede mientras la postura restrictiva de la Reserva Federal de EE. UU. y la fortaleza del dólar siguen en el foco Traders Union",
-     "fecha": "2027-01-01T17:07:35+00:00",
-     "medio": "Traders Union"
-    },
-    {
-     "titulo": "El endurecimiento sincrónico de los principales bancos centrales queda atrás este 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcF9kY0xENjhyYlREaDRTNm1NZ3ctdFQ3Z1B2ZEM1NVhDb1FEam1lNjNfUGhfeF9RUktqTEpVU1FDM1RFaENPakpCczd4NjlSZm5xeXUxYzR5SUY1VDdGLWVBWGRweTZPQjZnUFhLYVlMWXBraHAyYXh4NmRSUzV0WkVJNWhnSWtILXVYZGJ6NEdBWlFpT19USlFBUURxUVNsWWphaWx1YlB5RjY5YjdQNVQweGdGVTFyU19kRzM1NUdPOXhrakNTWlh0LUxTY0I2?oc=5",
-     "resumen": "El endurecimiento sincrónico de los principales bancos centrales queda atrás este 2027 LatinUS",
-     "fecha": "2027-01-01T17:04:07+00:00",
-     "medio": "LatinUS"
-    },
-    {
-     "titulo": "Lo que los pronósticos esperan en 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVg5YlRHSUt2UHlReW8wNHhCNVdYNHF1bGpjWTJQM2gxR2M0aDV6elpYY3VFMFhZV0xObTBtT2x0YkNPdTM5VnF0QTlDZ1JrOG9rNmNXbTRncXNnSmhvSFpnVFNDYm5tWll1NzhFU3FmajJhZE9NQzBsRWxQZ21aNWdYU09MWUU0a29Va3ZBaFRWMkNMa2fSAZsBQVVfeXFMTUFqTHVjNmlMVXdST0IweDNiNlZ4WGh6SGFaMnc0LWVsdzFwSWs3cnNfblBtbmFnX1c2bTBNQmxLT2l2cE1nTFcyN3ZsQm1aYTUydXhVSElFaXJsU3YxSnowRVQwZ3RsRWVUbjQzeW1jQ1M5TnhmV3BlQWhaNmJoT0pKODVkMEF6QS1melJmSVF3UXJOOWpOc3FYREU?oc=5",
-     "resumen": "Lo que los pronósticos esperan en 2027 El Economista",
-     "fecha": "2027-01-01T16:50:00+00:00",
-     "medio": "El Economista"
-    },
-    {
-     "titulo": "Milei habló una hora en un streaming de Año Nuevo, elogió a Pedro Rosemblat y aseguró: “Vamos a ganar la elección sin tener que hacer plan platita”",
-     "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYkVCQ3JIM29UUWVicW44d3lTcmVySV9LOTRhOXJTTDZCa01BM1dMazVNRU1wdnBmZEhxLTlSUnpaTzVEQVdOTU05YUxHMGdtOXVqWC1Id3NoQkJxZ0l6ZjV1N3RmaXlfMktEdnZOYllyc0ZTQ1ozZGlHTENDaThjc0RUZ1IxczZWdE1pajRVVFVLektxS0VXS041YW1PRjdhWmxidGQ5TkRUWUdJUmwtNjc4ZVhvdXduc01vV045OFJ2U0JWMkNYR1BlX1R2NHdzN2k2U0oyYS1rNFpOcEZ4eFlCUWc3VFBCTzNmaVpWUlpaVG5mdUxWMWNRVUtfenlzeXFXaWNKUnBkcWJvSFVGWVpXQk1NV1nSAbICQVVfeXFMTkh4RjNla2puYWd4cDdIa0Q4dVpQNHVLQVJVN0Q5emV4aXUwSlM2aFVzN2ppWk4tU2VBaG9Xb3BveTZCa1pSUjR0MmNVbmRDVEF1RjMzei1JVmo3YnJhX0R1cmdkRVV4QUlRZTBiMVV3bDA4aTZCQWx6UW9xN3h0WmZOeVJsRVA1bFRVWS16WEloQ0NhdDUtUDJFZnlaUFkycVpqeWI0TnF5QmpyRFQ5Z3l1a1diRzI3N3p6eTlweThOeTBuS05IRFdjdDZ1N3BKOFNnSkpHTjIzMFcyTGZSclBwV200RHFha2ZKYVFYVjB0VnAyZkFTWExsWkx5OVRBYUY3TmY2WExMM1NMSEsxNlRiVC15aWgtV0Z3Rlk1a0pxME1DVVFZdVBiUWlhSlk4RlRn?oc=5",
-     "resumen": "Milei habló una hora en un streaming de Año Nuevo, elogió a Pedro Rosemblat y aseguró: “Vamos a ganar la elección sin tener que hacer plan platita” Infobae",
-     "fecha": "2027-01-01T16:08:34+00:00",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Riesgos que podrían cambiar el rumbo de los mercados financieros.",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRk9vX2NfNHB6bmNfclhFU3k2Mmx0TTRjbXBfNkdrTjk0RGdUa29aZDNBaVVoRFRBVDlLNk9MS2xSYVJMNzJjOFowWmVHM1doRy1fVzFFU3ZNMUlDMjNSMGFXWTNKaGVmdWM3MkRPRmVmbzFZVWlsNTVpTDVCZXBERWJaTFEtcDg?oc=5",
-     "resumen": "Riesgos que podrían cambiar el rumbo de los mercados financieros. Vietnam.vn",
-     "fecha": "2027-01-01T15:44:19+00:00",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Previsión para 2027: Riesgos que podrían revertir la situación del mercado financiero.",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTFhRUthUHNVYVFYN0h2MGR2VGpENzFqaS14VzRYNGZpeGVON1pJcURfcVNxN0UzOGhaQXRMNWZicHB0RkdBeHBjcHJQa194S2ZWdzRjVk00ZTBGTF9zbEtfb29IM0pZOEpLWDBOLVNMZUxlc1VUcXZqMElrUmtrZ2FNbW1TRDl3b3lSR1RHWXFRZ1hfUGZz?oc=5",
-     "resumen": "Previsión para 2027: Riesgos que podrían revertir la situación del mercado financiero. Vietnam.vn",
-     "fecha": "2027-01-01T15:44:16+00:00",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Wall Street cierra 2026 en positivo en un año marcado por la guerra y la IA",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONTNvV2tZXzRjNUJ1cXd0a3VRNG9ldkpwRFVNT29uajk4VG9ZVEdERjN2Z0xPZTg5alg4RHl1Zm9zMmQ0YUNTV283dEZxNnhOVUNpSWRMVUdnZmZuTC10T3J2LTQxOTh4NHZqOGJ3Z0hoRlVqQ01CRmkyQzBZM1VaLWlwUFZtZUVtajdSd2p3N0swdUNFNlVuSkxKRU9vUGFQMUFIWWxCMkgtd2tTU1F4eHVtZ095X1BTUUVlbW5tVFRmcWFxU19Oel9qTXdIOTgz?oc=5",
-     "resumen": "Wall Street cierra 2026 en positivo en un año marcado por la guerra y la IA La Prensa Gráfica",
-     "fecha": "2027-01-01T14:53:00+00:00",
-     "medio": "La Prensa Gráfica"
-    },
-    {
-     "titulo": "Así inicia el precio del dólar en Colombia en 2027: ¿es recomendable comprar divisas?",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVhKeXp1LVpGUncyUzlFNG9EMWROT2VqMW55dVV0SThObDlYWDh3dFhYZGJNdHRJTTlQaXpfNjA5d1pBbXJSd1FiZXlObVB4R0NjeW16eDJyRVdyLVhUOF8xem42VWREeG9KOVliSGdtVzRiNC1GdVQ1b1Q2Z0Y5NFdtMXdUM2ZNUDJSX1cxby12T2h1eVpFWlFSNlVYcXUzM2tnQnR1YkQ0ckJoU0YtYTBpZ2Vhc2ZubGNUZFNHaWxlSDN6eVdWV0wwT1NZRnNaWVJZ?oc=5",
-     "resumen": "Así inicia el precio del dólar en Colombia en 2027: ¿es recomendable comprar divisas? Hoy Diario del Magdalena",
-     "fecha": "2027-01-01T14:52:00+00:00",
-     "medio": "Hoy Diario del Magdalena"
-    },
-    {
-     "titulo": "Dólar hoy 1 de enero de 2027: sube frente al peso mexicano y arranca el año fortalecido",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFJyYUs1OFprVTJKTThrdUVvQzdJMENHMGM1UHRwcFQtRXN6QlFXU1pQc0dsX21EZWd0ZzdNWGt5M2h6eV9aN0VzN1dNT3B2STRCU3FtQnNlUFJrdUg1UXV0TmlMUUlEV3ZheVhUQmJLazVUWmNwZGZDd242MTJMSExGVTBWVzNQLUx2aG45UmJDMjdzX2ZhSDhJRU5fUXZQanI5S3VUYzg4SEtZOV9ZRkRvRmVqd1hIUHFjVGZrVkY1U1Byd2xSS0tvd0l6VnpTcDlCMkFZUQ?oc=5",
-     "resumen": "Dólar hoy 1 de enero de 2027: sube frente al peso mexicano y arranca el año fortalecido Debate",
-     "fecha": "2027-01-01T14:38:17+00:00",
-     "medio": "Debate"
-    },
-    {
-     "titulo": "Inversionistas encaran 2027 ante riesgos de guerra, ciberataques y tensiones por la IA",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNmVreWl0YjlDRkhNMDQ3eVpPZlQxZWtkWGdoOWwtM1RPU0ttZzRiZWlyVHM2d3FmTFNGYzdEZTNHNXZhcnk5cnZSMGRZaHRiNTRwbmNlbEUySXNVV3VDdElCMjNZMmhBSHI5QzBsNUdMdTNlZ0QyLUFpZHJLQlo2OGVPRVJmUl9GRkN5em5JS2tOenZOak5fcnNiXzhTZVhrZXRPbkdFcWs0MFA4MHkwNWttRHE2cmlWcnk5cEZrYjJla0d1dUxYbDB6V083TEJHVGtiNms4TQ?oc=5",
-     "resumen": "Inversionistas encaran 2027 ante riesgos de guerra, ciberataques y tensiones por la IA La Jornada",
-     "fecha": "2027-01-01T14:10:00+00:00",
-     "medio": "La Jornada"
     }
    ]
   },
@@ -369,179 +369,179 @@
    "titulo": "🤖 Inteligencia artificial",
    "noticias": [
     {
-     "titulo": "Parlamento chino plantea una ley para impedir que la IA escape al control humano China propuso una nueva normativa para exigir a las empresas de inteligencia artificial (IA) que eviten que sus tecnologías queden fuera del control humano o manipulen a lo",
-     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WcVVranRPRWZvZFYzZ2hsbnJDdVFVd05pUHQ5Q1lPRy1LaGxWb25rMHhveTN1RmxuWVVBakFERmJzVzJIQ2dpVHhPR3IwY21Jcnc?oc=5",
-     "resumen": "Parlamento chino plantea una ley para impedir que la IA escape al control humano China propuso una nueva normativa para exigir a las empresas de inteligencia artificial (IA) que eviten que sus tecnologías queden fuera del control humano o manipulen a lo Instagram",
-     "fecha": "2027-01-02T00:12:57+00:00",
-     "medio": "Instagram"
+     "titulo": "Aprender como un niño",
+     "enlace": "https://elpais.com/opinion/2027-01-02/aprender-como-un-nino.html",
+     "resumen": "Las máquinas desarrollan el lenguaje como los bebés, si se eligen bien las condiciones",
+     "fecha": "2027-01-02T04:30:01+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "Pickle se mantiene como la aplicación de agentes de IA más utilizada en Corea del Sur con más de 3 millones de usuarios",
-     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqOWNKVEJmWTMxd2hfYWl5SkV4cW1hTkZIVDJKNnFYcVJsaXVmQmx4R1ZVemhYWk9zYmRmUjFYd2JUUDAzS0FTaXBCSGdCbEtoblFxVk9zczRySUIxRmg4Y1lYRzUtcXM2azJHVkNoUDZ1NGFRM01fM3Rvcw?oc=5",
-     "resumen": "Pickle se mantiene como la aplicación de agentes de IA más utilizada en Corea del Sur con más de 3 millones de usuarios Agencia de Noticias Yonhap",
-     "fecha": "2027-01-02T00:00:06+00:00",
-     "medio": "Agencia de Noticias Yonhap"
+     "titulo": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+     "enlace": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+     "resumen": "La lista está ampliamente dominada por todo lo relacionado con la inteligencia artificial",
+     "fecha": "2027-01-02T04:30:01+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "Salario mínimo, Medicaid e inteligencia artificial: cambios legales en EEUU para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnFHZ3BKNXN1WGRvZGR3ZmtMZ044aV9ZY2cxejY1RGdmbHczWVZOb2dwZHV0YkpPVk1lX2p1cTVMcVFsWnFRRUZJQ1gydDJpSVFMUnU0cnJDV1JtdzkyNHpzd0loYlF0eE8zbmZMUnZhWHNmNUlvaVFnamxwVE9CV3RSV3RRRGFnYnYwQ0xQQTVwbkVVVlQzNkhBOUlxUG1ZWE92OG1QWFNqTGptYmFocGlUWlU0WXR4ZUt1ZEU5SnZiTE9TQkZBeW96Nk1NMVlqdVc2a2JaMGQ?oc=5",
-     "resumen": "Salario mínimo, Medicaid e inteligencia artificial: cambios legales en EEUU para 2027 Univision",
-     "fecha": "2027-01-01T23:46:00+00:00",
-     "medio": "Univision"
+     "titulo": "Objetivo 2027: leer mejor que la IA que alimentas",
+     "enlace": "https://elpais.com/ideas/2027-01-02/objetivo-2027-leer-mejor-que-la-ia-que-alimentas.html",
+     "resumen": "No hay que ser un lince para saber que no vamos por el buen camino. Pero si leemos podemos entrenar la empatía con quienes no somos nosotros",
+     "fecha": "2027-01-02T04:30:00+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "Desarrollador de Microsoft asegura que la IA dejó obsoleta gran parte de las habilidades de los programadores: \"Terminé con el software\"",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGpGd2ZvWHRlWmtiUEJNLUZEZUltR0VpdEVoYVdxNEVETjkzUDZtd2lxOUVkVlQtYkw1dVBmN0tkUnF0a0ZUQjBzQ1dZbDM0SkphQmdkNXZ6c1JPMG9tZFMxeUhKWmN6THM2MlVCTm9iVGFUZnFxeHpGalBGVVpnM25ZMnQxN2JtWFk2ejBRVHRycHBOeWNHOTF4TXo?oc=5",
-     "resumen": "Desarrollador de Microsoft asegura que la IA dejó obsoleta gran parte de las habilidades de los programadores: \"Terminé con el software\" Tarreo",
-     "fecha": "2027-01-01T23:30:58+00:00",
-     "medio": "Tarreo"
+     "titulo": "Ignacio Sánchez-Cuenca, politólogo: “La gente hoy está mucho más insatisfecha que en los años ochenta, y no está peor”",
+     "enlace": "https://elpais.com/ideas/2027-01-02/ignacio-sanchez-cuenca-politologo-la-gente-hoy-esta-mucho-mas-insatisfecha-que-en-los-anos-ochenta-y-no-esta-peor.html",
+     "resumen": "El ensayista, especialista en la historia de la democracia, publica un libro sobre liberalismo y señala que ganan peso quienes piden más poder para el individuo frente al Estado",
+     "fecha": "2027-01-02T04:30:00+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "Impulsan la digitalización del abastecimiento minero en el Perú con inteligencia artificial y más de 250 mil productos y servicios para la industria minera",
-     "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWWRIcFk1MWlmUXNzYl9FMFVxSHVXbHVPNmp2TVJISURLaUdGa2VZaXhFbHpPY1B3SFV0ckRmdlpJZzJJR2JBQVRXSVFHZm1ZcVR2MmlwbjJRbm44VFVqVG9NcE1ueE9WaE02R2JhTzJXOGlhMGZLN3JtVkE4cG53c2hNR0JzVzNDX2kxVXhXSTY4SzdXczZ4VDJwRzVYcFBQd2ZIRVI3cXFBU205UmMwaWRRZTYtaGpVdzRfQ25sTVVBOE9INElLdjBOSDdHZGREQ1Fla25NMkJ2YjM3OGt3d3RLR3ByNDJrQ0JubmRka0ZrN1N1dkpuX1F3aGE2clgyZW1FbVY2c0tlTktPcEFyVUtRR1BEdGM?oc=5",
-     "resumen": "Impulsan la digitalización del abastecimiento minero en el Perú con inteligencia artificial y más de 250 mil productos y servicios para la industria minera Revista Economía",
-     "fecha": "2027-01-01T23:28:13+00:00",
-     "medio": "Revista Economía"
+     "titulo": "2027: ¿el principio del fin de la impunidad?",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmpuSlR2LW5KQWNhVUtBQTIwMGtiS3l6TDJzdVJ3SDJINk9SaTY3RXZuNFZzSi1XZVNUMzBISmgzS1pBbmh6SWN4bUtYOXpiV2V1X1NzNV8wNXhwakFjV0UzWTVYOVpFMDJxZFhqc0xFb0dyMTR2WWV3ejFrYnlVV3JXbF9fam9IYU9YamI2cTcyc2NrWjlDLU83NA?oc=5",
+     "resumen": "2027: ¿el principio del fin de la impunidad? El Nacional.cat",
+     "fecha": "2027-01-02T04:30:00+00:00",
+     "medio": "El Nacional.cat"
     },
     {
-     "titulo": "Inteligencia artificial, creación digital y los desafíos globales de la convivencia: los ejes de la participación de la UNESCO en Congreso Futuro",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPLXlxZnM0RVkwcmtlYVNqNVl3aklhb0V6bDFzUGlXUndrY3h4Q2ZNS0xWYk1QMmxkdGdIdENXMlBtU2R4QzFSOEVLM3VsajFkYnlWcmI2akUxeGcxamVPUEJHY2ZXU0l3Ym41eUhqS3h4bXRkMG9ZUFVDUzhfU3U2RndkNDZlMXFoOHpXTHhjU1F0TWRNdTlmQWVNNjVwU2FNN095SEZGNmJTUjNoNUd4TEg5R1Y2VmtRQTdxa3NQTUdON0FiSTdVRFFvcUpMT2JvT1ZtVlVuOTNrSEtCSkxoc3FWdjNoNDVfcWdCV2x1dWI0cV9LQWpnZHg4WGhDaW1vbnhVVVNR?oc=5",
-     "resumen": "Inteligencia artificial, creación digital y los desafíos globales de la convivencia: los ejes de la participación de la UNESCO en Congreso Futuro Siempre!",
-     "fecha": "2027-01-01T23:19:00+00:00",
-     "medio": "Siempre!"
+     "titulo": "Leyes de IA 2027: nuevas normas en cuatro estados",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tQlRZbHVBNi1QX3Y3anZIYm9tcGM1Z0lEd0wtdkhfejZJSWgtN0NaME9BQnp5NHlycWQ5TmNSR21mbHdyNUFZU0lBME9YcWwyczZOY2pscDN0NEl1ZVdPYS05VEk3YlBFWDlPX1c1cElReVhLM1p0ZzJHUQ?oc=5",
+     "resumen": "Leyes de IA 2027: nuevas normas en cuatro estados veredictum.cl",
+     "fecha": "2027-01-02T04:29:27+00:00",
+     "medio": "veredictum.cl"
     },
     {
-     "titulo": "La inteligencia artificial gana terreno y transforma los puestos más buscados en la tecnología",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVpqcGpwaWJDZHJJWXR1WVVSQzF2eGJYV1JPaWlCMUFGRUR5YzdtUmtwazNGOU9mNDItRUNUWWZqVUpxZUVnZ3BiaWRLdUdOWEZjRkxiQWxqSzdqVnlQYTFDeTdYT3RiN2d2aEZuZkVzYmJHM3I5QUV5S1lkcHdlOWtQTWhEZzlVRXYwLWFKNVlpVXVOc083aWh5d3ViMlFIV2lrN3ZOaW9fOEI5SFctY05GTncxOEU?oc=5",
-     "resumen": "La inteligencia artificial gana terreno y transforma los puestos más buscados en la tecnología Ecos Diarios Necochea",
-     "fecha": "2027-01-01T23:18:08+00:00",
-     "medio": "Ecos Diarios Necochea"
+     "titulo": "La ansiedad del urbanita",
+     "enlace": "https://elpais.com/espana/catalunya/2027-01-02/la-ansiedad-del-urbanita.html",
+     "resumen": "“¿Se me notará en la cara el miedo?”, se pregunta el capitalino mientras recorre las calles del pueblo",
+     "fecha": "2027-01-02T04:15:00+00:00",
+     "medio": "El País"
     },
     {
-     "titulo": "La inteligencia artificial podría resolver en 2027 todos los problemas matemáticos del milenio",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFQ2QU5Rd1JlZkhfUWNMcFpCcFU3NEZkbjNESHhLSjdYeDR2WFFvTzZOWHJuYUd2aENLVnNON2Z1dEVaQjZtYkdlMmo2TVNuUmhkb095ZEt5V08yeGM3UThWamNtTWxvSXRBTExBbGZlUGxLcTFaWEFHLTNMZUk3OVNwUFdsank1TGtWXzhLRzdSdW5xUi1VMzI5cGxwd01EaWtmaE5fZlg0eXdMMHhjZ1JveUFEU05qQVR0VEFOdFhvZlFvTXdIYWlVTmdkd3haYWs4NzVIWkREd9IB3wFBVV95cUxPb0x5b1lqRXNXdzBWeDVzRDV0dUlCT05mbmNGWDlqWXlSYzVWWUExR2FPS1dFdzh5amhieDMzYW5sZjlLaVIta2RNZkdGU1NpWGhOTjNPVTQ2eEw1Y19HTGQtZ0U1Z2VlX3RFb3ZKWHNRd1psLWx0MHN3OG85R0hBMVV1MlVkSHE0TnlPcEJQcGxfcFcta2NUbGpIQ0ExSWc4djMwRkhySGpJWEVzOFV1N2VfTFNhVW81dlVfeHp2dVpSQUtXeTZWdWtYRHlDQlVRSmtLVUxfRjk3Z3Zrd3dJ?oc=5",
-     "resumen": "La inteligencia artificial podría resolver en 2027 todos los problemas matemáticos del milenio Diario Las Américas",
-     "fecha": "2027-01-01T22:52:00+00:00",
-     "medio": "Diario Las Américas"
+     "titulo": "Nueva ley en China busca impedir que la inteligencia artificial manipule a los humanos",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcW1UNmZtQ1ZYQmdMTmhUSG5iajZ6UGhObldPaDFBaXdLNmtxblR4UHlzWHoyd2NoMWIwVlpfaVJzSmo2bWdTbFJieXFzR1I3dk00UGMtNzlRZTJkM2NSVWZXdWhaSWJyV0g3cDBLdjZodUF3c2k4MnhCcnVNTFI5LVpTNEhGV1p5bUtJTlpFdEdFME9xU191Wkx6MHFkMkJYSC12S29EcGFNZWg5dEFQemRTUWhtYlozX1Q2MGh3Tm12MDI2S1hlcVlvSWRwWmFEZTdJ?oc=5",
+     "resumen": "Nueva ley en China busca impedir que la inteligencia artificial manipule a los humanos Debate",
+     "fecha": "2027-01-02T04:10:28+00:00",
+     "medio": "Debate"
     },
     {
-     "titulo": "La FAA podrá comprar acciones de ASI, la empresa de IA de Boston que organiza vuelos",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHJqU0NWbEM5eklCaVczTmxyeW8tcnhVRXBPWFRiZHlSOGFTSElLQXNLT2EzZ21HV08xUlhLVlJISkVfdTh3VldpX21DYmVIcFo4U0FyamdXamFkVmYtSnowSGFadGhUc0lMR2ZFRWFHZTMzRk5CZkhkVmhhUld1RTBScmJfbzUxRFZEak10MVl2X3M5elpJSDZ1c0tTTzVJbE1yNTI5YXIzTFBKUTRmbmxnam8zMmxubEpGNnE0R3dKdy05RENBWkdxeGF3aTFw?oc=5",
-     "resumen": "La FAA podrá comprar acciones de ASI, la empresa de IA de Boston que organiza vuelos El Planeta",
-     "fecha": "2027-01-01T22:50:02+00:00",
-     "medio": "El Planeta"
+     "titulo": "Tecnología: la inteligencia artificial cambia la contabilidad",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVlLVi1FNUNyM0VTX2pFbG5IdlVZenAzNl81THcwNk12TDZLVWhnelVjQTRQN0VYT3FYWmVOSS1lTzBicGszUVZoXzNfYUlNZ01QbzZuU1gzaVpwTXNxNGpVMTd2Y3EyTmRsZnRXSTU4NTBUYUc0NDB1eEl4ckxOLVFfekplVGFNWkFiNDFIRmVISGhMMlZHeEktYjV2U3NNWnpERU1UdjRIUQ?oc=5",
+     "resumen": "Tecnología: la inteligencia artificial cambia la contabilidad Los Andes",
+     "fecha": "2027-01-02T04:05:00+00:00",
+     "medio": "Los Andes"
     },
     {
-     "titulo": "LEAPWATT presenta Vesper L1, un robot con inteligencia artificial que graba automáticamente momentos familiares",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb202N054VHZ1d2Y0MDJiWDdsYkdmdmpGaS1qTW5GZkhhN3hLZEhkWFN2cUdCMTRqS0lmZElHMVppNk1UUXdMQnhDc09yc3hzS3ZrNEdUQUZqbFBxRmxfRWFvTnJuWlpubkxkczJlZEVwTG1fbTRJaUg0ci1iYVA5QkdxdWNPLVhacHBxdV9qNEU2RWwweFVlYnRseVBmak53RG1sN2ZIRnFZcC1vOTYyY19Ra2E5UTJ0VEgtek90ZlNPOTRnQXEtbGtNZko1LUR1dnR6S1hjMHFDdWc?oc=5",
-     "resumen": "LEAPWATT presenta Vesper L1, un robot con inteligencia artificial que graba automáticamente momentos familiares tecnautas",
-     "fecha": "2027-01-01T22:49:55+00:00",
-     "medio": "tecnautas"
+     "titulo": "En la era de la Inteligencia artificial: oda a los humanos",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHBwMmFzWHpybW41dFFWVy1Cc1RSS0Q4eVlXX1ZNOHl6bHhFT0dJNnZmZF9SZGVoeG5pTVJFRmhCTmFWeHlScFZHYjM2dFcyRUMwb1MzUkdXdkszRXB5SWNOb1RqRXBUU0tMQWIzRENxUVRDZ0plWGRtQU5pbktEbVVHY094N3VjbDVjdktFVkR6RVdpb3ZKZk9rbElGeWlvWVhDZHc5SHZoQzc2TjlRc0hyYXZiVjRfZFhZUjNMMA?oc=5",
+     "resumen": "En la era de la Inteligencia artificial: oda a los humanos El Mostrador",
+     "fecha": "2027-01-02T04:02:12+00:00",
+     "medio": "El Mostrador"
     },
     {
-     "titulo": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzh0aUduRk9yWXRWTFFJVXRqVDVidG16cFVjWDZUT1dHR2Q0VU5iZUFuMFE0dUQwc1lZYnpaTEpvdU54NWt0U3MyOEpMeGtmUEFOamg1T20xcG5QTjRGQ2M0Yi1hamJtM2hzZnhsSW9ybGdVRGJHVnhaZVdZdzhzRENrTk92TXNPMmJDck5GV2JCYzhhdTZhMThJRTM3dXhjR050SFZ3Q2czcm41Y0FnMmZpUQ?oc=5",
-     "resumen": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año Clarin.com",
-     "fecha": "2027-01-01T22:47:00+00:00",
-     "medio": "Clarin.com"
+     "titulo": "El gráfico viral que nos da un pequeño respiro y que muestra una de las grandes batallas de la IA en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR1VfdXp5YjVaamRLemotVzF3M0FRSkM5UXlHR2l6SWtpdTlUVENUYmpBZzJiQl9aX2RuLVc0NTVWdFA2T3NVUS11S2owODNLd2ZEd2FhSlBhTjkwNXpJM1JDR2lsSkw3aEJ2MEdjTWZaQW9INkVZZ3pKYUNWUGZrdGZxTERaYzlDdHQ4eUZBZlBRNkdDSVpNQWx1V2g?oc=5",
+     "resumen": "El gráfico viral que nos da un pequeño respiro y que muestra una de las grandes batallas de la IA en 2027 El Confidencial",
+     "fecha": "2027-01-02T04:00:00+00:00",
+     "medio": "El Confidencial"
     },
     {
-     "titulo": "El director de inteligencia artificial de Meta pide disculpas tras llamar \"estúpidos\" a los humanos",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVlBsTVBOZFJBSHBUYUhZd29RWmNGa3YzM0NUNkNSREZ0dlo4YjJGR3B6SmlfajUtSE1QaHdCbzJBU1lGeVZyWkxSTmlBLWEwRXc1WS1VVGZCeEp3SjVfcGxKem5XaF8zdGhZdHh6NUNiV3JmOWgwY25ReERHRXlOenFoSXU4aWVOSXktRzR3NXQ3UzJ2d19lOExCVDk1aEN3Z3lzaVVDM2hNNm5wRVJTVkpUYmRMaUltdTdiZ0NkVVBXVzk5bDdr?oc=5",
-     "resumen": "El director de inteligencia artificial de Meta pide disculpas tras llamar \"estúpidos\" a los humanos IFM Noticias",
-     "fecha": "2027-01-01T22:30:00+00:00",
-     "medio": "IFM Noticias"
+     "titulo": "La industria de Defensa ante la IA: digitalizar rápido, proteger mejor",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeGE1S3JoT1FsdzhTTVBKVlktMmRuNVBPd3lBMEZUYW5aTFJ4UlR5cFQyNXVPZkxBbHEzSmZ6WEpHdXhvN3NlY0tTaVNrczA5ZlJicGJYRUFHZlEyclpuX092WXhnYVY4aDlING90VzAydGdtaW4xMzUtSG1fQ2JQSV9Sd2E1eTFTUDdHd19HS1gtNnpRWFFmcENKa1p5ZGZ2UlNIU2tZTmJTNTA0UGJkY0Z0ZEhCalVnblVHeHlkdFRpaFdXUmpJRUVXSTjSAdIBQVVfeXFMT2wtTUZXblpnMXgybk5zNXpMOXNBdFFxVGZBclN5Rl9XMzBPdS1sNzVhQkE4bjdlWVhtUjZkTjZvVnVpS0thQzNYLVliR214Z0wtek5FWmRzS0FwQURrUXF5R0NobXdReV9xWFJGb3JVTmw1SjhjaHpTOUJTbDc4dFlFcURjMDNFQXBya3ZCUlFha3RXdDFwSlNPZkFDdV81NHNaQUxoOXg2bDV2ZDBiQ1M2dGR3cmtnWW9LbmpwMVNndTdGdTVTT3UzckIyVktkb3N3?oc=5",
+     "resumen": "La industria de Defensa ante la IA: digitalizar rápido, proteger mejor El Español",
+     "fecha": "2027-01-02T04:00:00+00:00",
+     "medio": "El Español"
     },
     {
-     "titulo": "Ahorrar tiempo con inteligencia artificial no garantiza aumentos ni estabilidad laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWdrVmZiOUxWZzhuVmcxZjJFYTZVdlQ3MmRQX1hJMnRfX09vTk1VN2oyTm9JX2o2U0cyRF95M1AtbEN3YVozbVozUlNESzRMX1RqOUhjT0RBWDNoX0V4WFZXME5obU1rSGpzZUtyV1pyaHlyNGI0MFA0M0VpSGk1TjY0bEJLdlpqSUp5V0VyN0dNVXFBUFRJT3FKaDdfaEpYX1BhbzdKYUZNLTjSAbABQVVfeXFMUEo1cUJVSHdxNC1ULTVqcmFrRlRhQ1JfTnFhNm14WWU3N0FZLWJFUERsMTdPODN2WmloTWYxRC1fMFFxNFpyVWowS3BGZ2tGVXl5TW40U0R4NnRjeDRnMWQtSjRWNTQzSVRYdGI2N1JUZWszSXhCUmZpM0FkN1M0NHJEbEhZOXpfVGdrbWZOZUhnbXg1UExQSzJlOWJfSUhPZkZnQXNvM3hwZWEySVJfZUU?oc=5",
-     "resumen": "Ahorrar tiempo con inteligencia artificial no garantiza aumentos ni estabilidad laboral PasionMóvil",
-     "fecha": "2027-01-01T22:16:45+00:00",
-     "medio": "PasionMóvil"
+     "titulo": "De la inteligencia artificial a la superinteligencia: el horizonte que dibujan sus creadores para 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMlVoU2xEUkFmYTF3NU93MFRsWFI2Y0c2VnBUSEhvQjdTT1dPamJlUU14REJIZGhJeTI5V3g2eUoyc01sbVIzU2kwS21vZl9md0xqR2VkSGYtRlU2UTFfWXV3dHFuTGlFZ0RQRjhCRTE1cW8zN1FIWDk5TkFkOXdnTkhOOGtkRnI0MmcxSDlhRzRGRjZoYU9kSDc4UmdRLXVYWXpjNU5wbVhIYlIxWE5hX0RBcDFRZzg4NFVwbl82YmNNNGFuRlF4Q2NEcjFvQ0EzT0JUeTJnYk1DVXPSAeABQVVfeXFMUDMyVFZNY2REZWQycUxqN3NKckdzVW1fNFpHeVBLVzlWajR1bU5CR3NTUS1FYWJZTklwMllLeEwwOE1WRWpGdG96WnI3dEJnTHllTnUySXNHS1h0SlI5ekZqVDdWSGpoX2pnMFFGMmM2MzljNUE3d0NDVjNUamFUbi1lQnl1ZnlZUkRSQWlfcnRtdm9pQXdYRXVYNExjVzlzY2VMdnc0N2w4QWp2bFB0allBdG5yNGtTRXl3NEZGcXVtTVN2RHA5eHlwRUxXNno0a3VXUmxFSzRvZThzMUFjbDE?oc=5",
+     "resumen": "De la inteligencia artificial a la superinteligencia: el horizonte que dibujan sus creadores para 2027 Vozpopuli",
+     "fecha": "2027-01-02T03:45:00+00:00",
+     "medio": "Vozpopuli"
     },
     {
-     "titulo": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb3RKYTBJTHlQZUZCQXcteTFfQkx6ZXNXVnppeWVQZlF0Q2NZOEhkMWhKQXdtbFVLUS1uQXhBQ0xuS2NfbXpudmVDdlpYNWJPWTdQcUNVVEw2ZjN4QnRiVVNFTkVDNWtCSWFhZHcxYzFLWUtZcjE3cm9CeG5hRzNVd0J1bkJBYUszQW43TWJ6eWo1eTY4MnN1SkhwMDVwc3lUaHBVRWlSMngwbldaMW5pY2dpcUc4Tnl5SVFYOG9jNkthc0JxWW14Q0hmNHItUUF2eGlTY1hMc1otYUVPT1dXaFlTb2JGdHE5eTRhc0tMYTRKUQ?oc=5",
-     "resumen": "El futuro de la IA en 2027: robots, empleos automatizados y riesgos para la humanidad Ovaciones",
-     "fecha": "2027-01-01T22:11:00+00:00",
-     "medio": "Ovaciones"
+     "titulo": "Las 5 tendencias que más impactarán los negocios y la creación de empleo en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTEI1MnduckszNklBSDdZYjlkQjN4Mloyc29KYXBHNEVoeVplVTBGbzBfRWc3WmRpTFd5RkdtTE5ZaTNYVGpQOUs0Wi1pRTJsU0JHZ1hJZWxoV1k4Z3RFZDRJQzl5WjNQTVc5NzJzNmUwLXNUTk80amtTdmxEWVg1T25sMlQ5NmdKWnR1dlV5UlVpaW14OVhNTmU0dy1BR0E0VTV2UUZ2ZjZoVU1BNjZIcFR1MVAyajDSAbwBQVVfeXFMT3ZIZ0JpLThMQjlTWXpLdmtWS3B3eWh6R3MxaW5YcmcyNXV1SXpWMTNsTGNuUnluN0hJb3pYNWRibTVSR0hjX0V6Nm1rZjNkRlRWeG9ZM0NQUFo3RFdiRFIwVURsZU9TaW94YzhEMEo3OWd5VkkwUngtLWwwVlBtZDZJVzR5OXFjbEtFaXQwSTVaRlZid0g3VWtvczlCTDllbjc5UTVGVXV5UU1xR2RTZVhXZ0tsbDViR0lPUEo?oc=5",
+     "resumen": "Las 5 tendencias que más impactarán los negocios y la creación de empleo en 2027 El Economista",
+     "fecha": "2027-01-02T03:44:02+00:00",
+     "medio": "El Economista"
     },
     {
-     "titulo": "¿Está la IA generando nuevas ideas? Incluso los escépticos ahora dicen que podría ser así.",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdW43OU9pX19LT21IODFVU1FPTnpMYldZYjEzS01kVzJ6VmQzZm5ZTGtkdHFJSnBQQVBKdDhWcmpMc0ZQMXVGVFZ5c0hQM2tPUDhVbXdBSFpLSE5SSkswZjZRd3d6X3B1c2NWUXhyM2Q0NlVLSTd2M2pqX25HOGNUSUJ5eHdGZWlCbF9ZV3daNkxRdGd4U0tRU0djeFdOLUN5MDdNdnlIOGM2VEI3dG9DaTk5RkQ1a0YzX0pFdDFSTERZUWhQNUZBamt2YV9pVzRvYnotU1FhWW9Hak9tbzVaSzI1bUjSAf8BQVVfeXFMUHdiQVdDUHRtTDhsSXN4MVpVbzg2d1JtWGkyeEJoTVFEcGdhQjFYYmE4RXBRQ1cxRnkzMjFDLXVyZU5RVVdjOGk4TFU1SDdIWnBZeHVRdDVRSlg2dlQ2LVBuNXVhNm1lclJXRl9YM28tUmJHWndydW53Qy1ISklaMklubE5XbWkwVzVMWS1tTHN2WkJfWVo2V2QwT1pXeGMzQ2RENTZLRk1XSnNQNlBKMllkVWpzejR4S3lTZEFPdTZKclpjTVpKQkpaejBOMEhldkxza3p5a1huUFQxNkVpc2R0VXlrQ3RpN1Y1cHczMFFPM1hHSlFaYS11dTFyX3ZZ?oc=5",
-     "resumen": "¿Está la IA generando nuevas ideas? Incluso los escépticos ahora dicen que podría ser así. Infobae",
-     "fecha": "2027-01-01T21:15:00+00:00",
-     "medio": "Infobae"
+     "titulo": "¿Quién gobierna a la inteligencia artificial?",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWt0X0UzbHcwNld0YlJBQ3lkeEd0U2ExeDZaTnhyVzdxTFNqcE84UFJzOGpKN2g2a01uV1VjcHEzZkpFMmZGcVgtV1dKTElLSnMzN2tnSl92UzgwMFJod1A1ZGwzWEhpb3hCWGQ2OFV4eld4ZVUxN0hhU2k3b3Z3NWNRbno0Y3N5ZF9vb2tNVjRzWFNac0FFaWhhVUJNQmZBMkpLcHdNZGNPdw?oc=5",
+     "resumen": "¿Quién gobierna a la inteligencia artificial? El Mostrador",
+     "fecha": "2027-01-02T03:34:51+00:00",
+     "medio": "El Mostrador"
     },
     {
-     "titulo": "¿Vas a hacer una videollamada con los Reyes Magos? Esto debes revisar antes de instalar una app",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdVVBVGVWeDhBa29kMElIQmpYbXQyWndmd0NVcDBqVHZiLWIya3BCMENVbG5jRDhmbE5sRDQ5Z1d6SG9JTmM4QW5CTEphM054M0loXzRiMmUtU0FvT2NUQWRlTXBBTkg2MGpXbnpNbUJFUHRDVTVLWDIybDl1WWw0THFZTVdCYU9LZlI1MVFXckJSRjBXc3dGRHFHV1V6eXhxR2NzRzJYN2hOOUcxdzZfdlZwRVRXeTJTNGhVZU41UFhPVFg5QVR0cDhJcDBhdW9G0gHrAUFVX3lxTFBDRWhYdnlIcGtfemJqRWVFdWlWb09SU1lxRF9hV2pHTjhQNEUxcXBTcTFKRUlmZ1BxTTJRdFYzaWJabUtjSzdaVjBXNkJqZklsUWxlN19NNXlKWE9HQlhCei0wRmFRZ2Uxb2duMXFHdXFCc25HZGFJWm1NQ0dXVkdsdFJVU21UVXE0ZlppSHFtbHlxeG1UbHo1Y1NlNzNFUDNPc0swVUdGZHg5SmtDV0dPbHN5cERzSVRwa1hydEtzZjJCb2VMblJZNmt4VXZIMmNYWlphS2ludkNBd2ZnZUpoUG9NTXVRTHpWSUU?oc=5",
-     "resumen": "¿Vas a hacer una videollamada con los Reyes Magos? Esto debes revisar antes de instalar una app Infobae",
-     "fecha": "2027-01-01T21:02:00+00:00",
-     "medio": "Infobae"
+     "titulo": "La inteligencia artificial ya tiene manos. ¿Quién las dirige?",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEI3bF9ZTExsdXptRmM1MDhjQUlqQlhXZHYxWHFSNnQydU5JUFBkajhGZ0ZHS1lmeS1xeEtfWDNlLXNUcTNSa2xkajh0cjVhYjV6Vkt2ZFh2Z3paQmdDaVpYbVZEdTN0NVp1RlA5Ukk2MDF0bHgxZjRDZXYwdGxiZVg1T1VfbmlQZ1lFczQwcTZHTXpCd0JfMl9CUVcyRjV2eU1zUWtR0gGrAUFVX3lxTE00bklUMkZkWjFuWEJMT20teVpHUTEySUk3NlpYdGQxVHZ4bEgteDZXZlZTM2I2andCOVJocUdET2RBd1ZEUEt2ZUhja3ZUQkpISmt2VE1mbzFNN21ZN3NOVjVFZzdfdmVjbTJ3YWd5RUVMaC04VkxqZi01d19MWkhzS1YwS3JkNW10T2otcU4yUjdnN0xLQnRNejJwOGFJaGNiU1RSdFBacGtyWQ?oc=5",
+     "resumen": "La inteligencia artificial ya tiene manos. ¿Quién las dirige? El Debate",
+     "fecha": "2027-01-02T03:30:00+00:00",
+     "medio": "El Debate"
+    },
+    {
+     "titulo": "La IA no siempre gana: fracasos tech del año",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLURmblNlQ0RZZUVlNVl5VF9xa3FoRnV5ZlBRa0wtS3Q4UHVPVHZkd2tMSFhjMXZNN3NMRkVxdVBQZjRqNktpalQtZ1NQaXFhbUd5QnZOQXVrcDJHbVd6cUlGLVE0Q0FRMjFSVUF1WFBmeEwybkxybXcxOWxia1NIOGlQMUJXYTVQUzhDTHRYTDZlSnplUHo5SNIBngFBVV95cUxOVmFjNVRIc3VGUG9oeFdxUElZVHdsSFE1aHFHMEVnMFloRVd6VWJjWHlJVzdJRVhWREtuXzJWOXRIc19zNlhWcGVRQWRxVDY1TElTb19Dd3UwYkF5c2dLZ0dXTHB5VnZOZFZnN1VsTzMwNkpPMm9nM28zeGZPVV84V3pkbnJQR1hHQUJJWkcxSjZVaDRyZUVYaU1MYVRadw?oc=5",
+     "resumen": "La IA no siempre gana: fracasos tech del año El Debate",
+     "fecha": "2027-01-02T03:25:00+00:00",
+     "medio": "El Debate"
+    },
+    {
+     "titulo": "La inteligencia artificial, el elefante del mundo audiovisual",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFM1OUh5UmxYenYtanpleU5RUWJQU2lMN3F3eHk2Y1dOeW4zOWFPTW1HVXV5ZTlKNkNPczFxeW1ZY2pUei1DZlFuSUhuM2NpcDU0QlZIalQ1dXlWNjlIV0JUd2FibFhDcE1yMXp4Q2dSS2VWOU5PZW9PMkxWZFZFekNzTUpXc19HYVhKblZ1dlBvZ3FJQjFhWWdFbkloS0FSdlE?oc=5",
+     "resumen": "La inteligencia artificial, el elefante del mundo audiovisual Página|12",
+     "fecha": "2027-01-02T03:16:59+00:00",
+     "medio": "Página|12"
+    },
+    {
+     "titulo": "La democracia, la IA y el big bang",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbldwbFhtSGZkM0s2YlhDeUZOakRYMzVyYkxIT3ozVkNwWEloZ1Q2X25fNW1hNFMtZy1udEFpZDZqc3N6ZnprZ1R5dlBEbHJqWWVHaTRaOFBSa1dlMUVFSndmU0FwaTRUZVdaVlJ6M1owVTJ0Y2QxZG5taTcwejhleHdaTkNGUThoNlE?oc=5",
+     "resumen": "La democracia, la IA y el big bang La Nación",
+     "fecha": "2027-01-02T03:15:00+00:00",
+     "medio": "La Nación"
+    },
+    {
+     "titulo": "Tecnología y sociedad. La IA en 2027: ¿pincha la burbuja o habrá superinteligencia?",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlk5YW4ybl94Q2xJbHFSNVpxY21yb29FM1d1LW4wdnB6cUM4YkxQdUhFcEE3OWh6WE5MQnlEWXR6LWZUbTI2S01zQVVWNWJ6VU0tSE9uZENMNk1teUZISXljNkhOVG1nMG5SZkpOZUpMWHRVc1dMZXRWZVVvU0tfZmE0TGgzLUt6dGdkenA4MzVvU3VEb1E?oc=5",
+     "resumen": "Tecnología y sociedad. La IA en 2027: ¿pincha la burbuja o habrá superinteligencia? La Voz del Interior",
+     "fecha": "2027-01-02T03:10:13+00:00",
+     "medio": "La Voz del Interior"
+    },
+    {
+     "titulo": "Norbert Wiener y el “efecto pata de mono” de la lógica algorítmica",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDNUNkp2bU4zdjVpN3lQLThhLU92V1NoOHRSRWpDVkZLUnFEbkxWUHp2RjNLdzB1QUczTFA2ZTN2azNueWxaV19BbUZEZzFXa0swekJ1QWR0MkU1TWVyb1FWMlJrWGVVVjJvY1ZReV81WTVRc1FTSHdRcEJPR2lNUlNZMHJjaHVLNlRheG5MZnVpM2tGRWpqeVF3?oc=5",
+     "resumen": "Norbert Wiener y el “efecto pata de mono” de la lógica algorítmica La Nación",
+     "fecha": "2027-01-02T03:02:47+00:00",
+     "medio": "La Nación"
+    },
+    {
+     "titulo": "Management. Poner inteligencia artificial sobre el caos solo hace que las empresas fallen más rápido",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHZtVHdlMk9GQ1ExXzFrNUpQSEFON1liUEZtWXl1YlV0YWFzOVNkREx3blZyclQyb2lSYTBKcTFmMjJ5NC1sRzNsa3lqaWdqb2l4bEZQYUNBU1FvNmhXd2lpNm94UXpCQlUybzlMT2wwUUtvQTdTbmdEeTBEb2dfdTAtX1BUbm5vN0lfdjNqZjg2THJoZ0VFMFFnVngtWHFWalpKUXViRlZpWUh0MWtUaFpMS24yMHdUM2V3?oc=5",
+     "resumen": "Management. Poner inteligencia artificial sobre el caos solo hace que las empresas fallen más rápido La Voz del Interior",
+     "fecha": "2027-01-02T03:02:12+00:00",
+     "medio": "La Voz del Interior"
+    },
+    {
+     "titulo": "La Inteligencia Artificial te hará reír con La Teoría del Gran JA!",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmpNcXRENVFMWmZNNzBQLXFZRGNwYWpEUTk2LUs0UG1nVXdSNlJoS2FkVVNTZ2dOczZUalR5RjdtYXFTeDRHRWlsbTU5a0tNZURaelhMQ1lFcGQ5OVd4OFdfa0k4cUgweUtEVW9FZFZGWWhYVWVYMmFMN0pVY3ZVZ1E3SWVfN01sVDVBMmRWSFhSTTdWREU1cWh5aWZkZ1JweDRmNkdCRzdmWjk1MHRz0gG0AUFVX3lxTE1vRTFxRW1xaFFNVHMxb2hIRncxMGhIWkJmOGxVaFVieHNhQlVRRWtXOUlOVDhVTVdhT1dTbTBYRG1Yc2wtTGVPYVYxdEZqZVFJLUxBOVdjeWlETFhWQlQwNTlSMFhIMTRTT2F1dWFSbW5oTTNQR0l5YlNwbUFMV3JuVS1XeVRrcFZPS0RHNzZtcFE2X1pHa2FhYklCSHdrYTA3OEE3SWhJNm9ySHA5eFhJRE1lMg?oc=5",
+     "resumen": "La Inteligencia Artificial te hará reír con La Teoría del Gran JA! La Gaceta",
+     "fecha": "2027-01-02T02:56:39+00:00",
+     "medio": "La Gaceta"
     },
     {
      "titulo": "Advierte cardenal de Guadalajara sobre el uso de la inteligencia artificial con fines bélicos",
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPamlSeW9IcVZGTnppYWFIZ0pnbFJHN1JOcXZGaHR1YlVsZkhaQ1lHRlJTb1JvcDdtV2szVUdqNF8tUGJ3RUxaTk5paDhSSnRqdTFlUGtxcGJReDNBRjdKak13OU5PRVEyTG43bVBkZHRITXpqdDdmdm9TZ2gtT3ZuNXRwWDhFY25YY2ZrZy0tY2tUMTVGX2VMSjZwVVlXZzNYRWdBd0VDdm1UY0Fpa2NqdXozYkdYRllNaGxrUHFrMlc4YVBtR0N2WnR4S245S0dTVzVET1RxYw?oc=5",
      "resumen": "Advierte cardenal de Guadalajara sobre el uso de la inteligencia artificial con fines bélicos El Sol de México",
-     "fecha": "2027-01-01T21:01:55+00:00",
+     "fecha": "2027-01-02T02:48:45+00:00",
      "medio": "El Sol de México"
     },
     {
-     "titulo": "Escándalo literario: Galardonado escritor australiano es acusado de haber usado inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZkEzRWttTjRkUXRVaHpxdjJOSFd1VDF6T0hCVHhvQktlS0NRVVl4eWk3MC1aa2NzMkNXbFA5QlRGV3NTSno5M092Mm1zdEhNYm5kNl9JQi1fTnZXVi00SC1WaWVuY3NmYm5fVDFmLVVQM0k4cVdybjNKb3FoUWtKZE5La0RZTXNNUnR5ZVdPWUZ6TFR3Q2V0TnlmeEJYQW5RaHFreThHa25LMXlEVXNxZ1JtZG95dHBhTXNHb3hmZkZFb2xMVi1Vclp4dy1zalZYd3lkNmtuZHJSWVQyS3daYVFCUUhxZw?oc=5",
-     "resumen": "Escándalo literario: Galardonado escritor australiano es acusado de haber usado inteligencia artificial unitel.bo",
-     "fecha": "2027-01-01T20:54:40+00:00",
-     "medio": "unitel.bo"
-    },
-    {
-     "titulo": "Inteligencia artificial: el precio de no quedarse afuera",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFZhYVhsZnJLZDdyanIwbHRQMjJVRUpGVG4tMGoxZEg4Z2oxbElkd0E2ci1ISTJ6MTBzbjZ0Z25Nd01Lb0lBeXc5M1FxTzVTYnRFVFNUZGdMY0gwUGVveTNsOW9EdUNySTFlSnJWZ2w2MWZZZGVlSFgyaTN6SUtwYXRaMnZTT3hCbUk2N0VWdnJnLUhMbkFOMzlsZEVnRzNaZFF5RHBaUHlQM3BfcnRnekhKWUhyVzlKUXB3M1gxOENEYkdkZnU4?oc=5",
-     "resumen": "Inteligencia artificial: el precio de no quedarse afuera Data Diario",
-     "fecha": "2027-01-01T20:45:24+00:00",
-     "medio": "Data Diario"
-    },
-    {
-     "titulo": "PAN propone regular algoritmos de inteligencia artificial para evitar la discriminación en México",
-     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTdzBLajMxbU1fYUwwYTdXbHhncmwycDN2aGRTT21rYTdBd1BNeVBpMVp0MDJfLXRJbm5z0gE7QVVfeXFMUFN3MEtqMzFtTV9hTDBhN1dseGdybDJwM3ZoZFNPbWthN0F3UE15UGkxWnQwMl8tdElubnM?oc=5",
-     "resumen": "PAN propone regular algoritmos de inteligencia artificial para evitar la discriminación en México Howl.link",
-     "fecha": "2027-01-01T20:16:18+00:00",
-     "medio": "Howl.link"
-    },
-    {
-     "titulo": "De aprender a usar Buscyl a manejar la inteligencia artificial con los cursos gratuitos de la Junta",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdC1IMkZiTGFKbHVmbkRZRkhuOEsyWFMyU3FxQTJTTVFlcGxBYlhwNVFZYlNjTnVxNllzM25oNnlWMkVNWnN4cGRqb0d6dlp3NEJ2dnlPbkNZX240RjR4TmVSblR4dlpBTzJhYUVqdXZvdmtpQTVneE8wQlpkUEhpbm5Ma3hydFhjMWNkbmNfR3E0MmxqcWlnVGhOXzdxYXB4UVdDODd5SnUtem92cms2T1JzQkxtTVZISHA1RGwteGpsSDBUQ1pWRnFUdjhqdHhvR3FQWng4R3VORTlXVS1WSXVn?oc=5",
-     "resumen": "De aprender a usar Buscyl a manejar la inteligencia artificial con los cursos gratuitos de la Junta Tribuna de Salamanca.",
-     "fecha": "2027-01-01T19:59:00+00:00",
-     "medio": "Tribuna de Salamanca."
-    },
-    {
-     "titulo": "Por qué las empresas deben prepararse ya para una amenaza cuántica que aún no ha llegado",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzNxN0c3ZHR6cEdIUXBNVDdmZWc2UE96Y216VHoxVFhUbkoxWEszTW5WR2lrSjVucHMxamZoQVJ1a0I5R0xHR3lydmVqOXJHT051OEpLOEdhbkoxc2NnSVV2anE5MnFQZmVIb1JzbUdSVE1hYTFLOHFqQl82cE1scEJINzBxZHUzRnV2LWkxMFNaVVJzQThkSjRFRV9SVnB4S1BqWHpjZmNITXPSAasBQVVfeXFMUHExNGJIeWhUNmItb2JzNzVmRFJKLVhZRkNBV3JJN1VJamJJSmJTajNSd1lQOWtqb2xuWHBUSmxjMng2Q3Znbm04N3lzZzZDRlZZZEtmcHJ0YlhiZzlyM1IxcUtxdDl0OXRaMjFkUDl0a2tqNmRLYUtTZ3RyVzFFREtwODIxS09DTm40X19DTVFEMjVxMlo4dy1oV0U2NVhDMjZidEtSLUVYdXZr?oc=5",
-     "resumen": "Por qué las empresas deben prepararse ya para una amenaza cuántica que aún no ha llegado Expansión",
-     "fecha": "2027-01-01T19:45:10+00:00",
-     "medio": "Expansión"
-    },
-    {
-     "titulo": "Aprende a implementar proyectos de IA en el sector público con Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmdtWmstUUFnRUx1VE1UNExQZzRfeUU5RU1nNnBWeEtnWUJOU0VVaktKYnRldURvOU8wdFlyYVItUnFTcTBGUXRybmowdldQUHUxcnBXWWwzbTNtN3FlQmVja1FiczFQMmk1RnFNdFJKeHItZVJKWE5Rclc4ZnYwUWtjNUhaRUg3Y1FweGdXbE5zZnlCbGRFMGJHTUdLUUt5ak5VeWMzcVIxV2NLX2FDOFgtc2wyUQ?oc=5",
-     "resumen": "Aprende a implementar proyectos de IA en el sector público con Chile Bogota.gov.co",
-     "fecha": "2027-01-01T19:34:49+00:00",
-     "medio": "Bogota.gov.co"
-    },
-    {
-     "titulo": "Papa León XIV llama a poner la tecnología al servicio de la paz y advierte sobre los riesgos de la inteligencia artificial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZjktcXh1RUNkMWpNa01iSW9vVFA1MkNjVU5IbWEyd2hfNzlDZDJuMW1TUDhEczRKVTc0OWgtekE4RHBwaWVNS3RYU0UyZWM3Rm95Wk9TaXlxWnNsamF6TUx6REFoSTV0blJKTWh1OS1ES21OeUk0aFJvQnc0RV9jNHpPX2VxbVpNaWs3YzR5bzkyX1JyQkEtbTN6eDg0bEZjSmw5aEEwS1dhR3Y3Q0JMOXpZbWFiWWVHZWRXM3diY2k3Q3VRNmh1X0E1MjQ4RjVfM3I3OHNja3hzNlBJSlY2YWJaMA?oc=5",
-     "resumen": "Papa León XIV llama a poner la tecnología al servicio de la paz y advierte sobre los riesgos de la inteligencia artificial Radio Onda Azul",
-     "fecha": "2027-01-01T19:04:26+00:00",
-     "medio": "Radio Onda Azul"
-    },
-    {
-     "titulo": "Dos robots Optimus de Elon Musk ya juegan fútbol como si fueran humanos",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQk5wNGQ5Z0hhdExUcHF0SVpjTGhNTHNpNXVjaU1nTExKNkRCSC1BbHI3VFQ0Wk9ITUJJRFdRVWNqOHFpMDdRTVdZeVM3SXNac1VNY2U0WGZoN2xzUzkyZ05ldGxiaTFOTmFJT0tJUDM2akk2N1Uyd0pja2g1dDc4RXg3UnoyNzNLSldoRE5mRS03cWE1ZnB1TlQzSUc2Z1djcUlWaGY0TlNpRkVHZlFLSXFMd9IBzgFBVV95cUxOSkxPX0pOZW1Pdl9CS0FnRFVIMjdCM2toZ1VtcWtoU092dW9tTFFjeWpVTDZOLWdtOTdYS2F6X09BNUwzMzRXVkJwZ0RnZUFld3FwSXJSTU1oeDNUSDV1Z1BzR09sTnlnMExIVURXcHROQWxmSjdvaUZqSjZhc3BwR0pHQWJTaHJNRGMwaG00bkR2dEV3Z0l4OG5OdU9UallfQmRHQ0lSaUZvTDItRW1VX3lKQUZ4dTlVOFZPSFhoSGtqQkhjbVNMazNGN0t2UQ?oc=5",
-     "resumen": "Dos robots Optimus de Elon Musk ya juegan fútbol como si fueran humanos Infobae",
-     "fecha": "2027-01-01T19:00:00+00:00",
-     "medio": "Infobae"
+     "titulo": "Inteligencia artificial podría transformar 834 millones de empleos en el mundo",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM05ZMXczY2tqWmQ3YTBPYWhObVNENEU5c3dCa2p0X3RmV1FXRWpKeTFhUmhPc01pMkYtS0VNdnFEbF9DbWZvYW1IRnM0b19NZXFaOU5ua1RiWDBFUTJrUmFJcTdNYkNTZ3QtdXhUUzdMRm1mdGU3bUJ6ZS0zU3ItaFF2R1V0NV9GaTY2X09YZ3hSWjMtUEFKVGp2LUFiM0o3OTJLdXJDV1d4RWlFWXBvUHN1QmFycHVJU2lZ?oc=5",
+     "resumen": "Inteligencia artificial podría transformar 834 millones de empleos en el mundo Univision",
+     "fecha": "2027-01-02T01:35:00+00:00",
+     "medio": "Univision"
     }
    ]
   }
